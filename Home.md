@@ -7,5 +7,5 @@
 ***
 ## SunoikisisDC 2017-2018 Courses (Fall 2017 and Spring 2018)
 
-* Fall 2017: Digital Ancient History and Archaeology
-* Spring 2017: Sunoikisis Digital Classics
+* Fall 2017: Sunoikisis DCH (led by Gabriel Bodard, Tom Elliott, and Rada Varga)
+* Spring 2018: Sunoikisis Digital Classics (led by Monica Berti)
