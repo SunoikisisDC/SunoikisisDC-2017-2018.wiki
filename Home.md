@@ -7,5 +7,5 @@
 ***
 ## SunoikisisDC 2017-2018 Courses (Fall 2017 and Spring 2018)
 
-* Fall 2017: Sunoikisis DCH (led by Gabriel Bodard, Tom Elliott, and Rada Varga)
+* [Fall 2017: Sunoikisis DCH (led by Gabriel Bodard, Tom Elliott, and Rada Varga)](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Fall-2017:-DCH)
 * Spring 2018: Sunoikisis Digital Classics (led by Monica Berti)
