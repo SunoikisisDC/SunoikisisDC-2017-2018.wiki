@@ -4,10 +4,12 @@ Title
 
 Convenors: 
 
-Seminar reading:
+Outline: 
 
-Other resources:
+Seminar reading: 
 
-Essay title:
+Other resources: 
 
-Exercise:
+Essay title: 
+
+Exercise: 
