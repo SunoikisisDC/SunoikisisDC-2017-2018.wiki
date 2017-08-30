@@ -1,15 +1,25 @@
-Date
+**&lt;date&gt;**
 
-Title
+**&lt;title&gt;**
 
-Convenors: 
+**Convenors**: ...
 
-Outline: 
+### Outline
 
-Seminar reading: 
+...
 
-Other resources: 
+### Seminar reading
 
-Essay title: 
+...
 
-Exercise: 
+### Other resources
+
+...
+
+### Essay title
+
+...
+
+### Exercise
+
+...
