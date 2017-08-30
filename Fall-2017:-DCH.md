@@ -2,7 +2,7 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw).
 
-1. Sep 14. Define "cultural heritage"; overview programme
+1. Sep 14. [Overview, cultural heritage and digital humanities]() (Gabriel Bodard, Tom Elliott, Simona Stoyanova, Rada Varga)
 2. Sep 21. Portable antiquities scheme
 3. Sep 28. Forensic imaging
 4. Oct 5. Geo (Pelagios+Recogito)
