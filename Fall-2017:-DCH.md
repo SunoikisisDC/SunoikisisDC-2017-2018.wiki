@@ -1,6 +1,6 @@
 ## Draft programme
 
-All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursday 16:00-17:00 GMT
+All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursdays 16:00-17:00 GMT
 
 1. Sep 14. [Overview, cultural heritage and digital humanities](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Overview,-cultural-heritage-and-digital-humanities) (Gabriel Bodard, Tom Elliott, Simona Stoyanova, Rada Varga)
 2. Sep 21. [Crowdsourcing archaeological data: Portable antiquities scheme](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Crowdsourcing-archaeological-data:-Portable-antiquities-scheme) (John Pearce)
