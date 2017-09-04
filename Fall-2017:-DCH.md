@@ -4,7 +4,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 
 1. Sep 14. [Overview, cultural heritage and digital humanities](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Overview,-cultural-heritage-and-digital-humanities) (Gabriel Bodard, Tom Elliott, Simona Stoyanova, Rada Varga)
 2. Sep 21. [Crowdsourcing archaeological data: Portable antiquities scheme](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Crowdsourcing-archaeological-data:-Portable-antiquities-scheme) (John Pearce)
-3. Sep 28. Forensic imaging (tba)
+3. Sep 28. [Forensic imaging](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Forensic-imaging) (tba)
 4. Oct 5. Geographic annotation and visualisation (Paula Granados García, Valeria Vitale)
 5. Oct 12. Geographic Information Systems I: encoding geographic data (Tom Elliott, Chiara Palladino et al.)
 6. Oct 19. Geographic Information Systems II: interpreting geographic data (Tom Elliott, Chiara Palladino et al.)
