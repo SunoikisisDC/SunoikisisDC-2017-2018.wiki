@@ -1,8 +1,8 @@
-**&lt;date&gt;**
+**Thursday September 21, 2017, 16h00-17h15 British Summer Time**
 
-**&lt;title&gt;**
+**Crowdsourcing archaeological data: Portable antiquities scheme**
 
-**Convenors**: ...
+**Convenor**: John Pearce (King's College London)
 
 ### Outline
 
