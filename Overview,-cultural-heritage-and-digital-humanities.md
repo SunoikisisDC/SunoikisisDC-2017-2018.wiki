@@ -1,14 +1,14 @@
-**&lt;date&gt;**
+**Thursday September 14, 2017. 16h00-17h15 British Summer Time**
 
-**&lt;title&gt;**
+**Overview: Cultural Heritage and Digital Humanities**
 
-**Convenors**: ...
+**Convenors**: Gabriel Bodard, Tom Elliott, Simona Stoyanova, Rada Varga
 
 ### Outline
 
 ...
 
-### Seminar reading
+### Seminar readings
 
 ...
 
