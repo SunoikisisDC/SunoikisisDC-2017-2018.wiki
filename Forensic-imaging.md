@@ -1,6 +1,6 @@
 **Thursday September 28, 2017, 16h00-17h15 British Summer Time**
 
-**Forensic Imaging**
+**Session 3: Forensic Imaging**
 
 **Convenors**: tba
 
