@@ -13,7 +13,7 @@
 2. Digital approaches to cultural heritage (Simona Stoyanova)
 3. Relevance of Digital Humanities for historical research (Rada Varga)
 
-### Seminar readings
+### Suggested readings for semester
 
 - _BICS 59-2: Digital Approaches and the Ancient World_ (Bodard/Broux/Tarte, 2016)
 http://onlinelibrary.wiley.com/doi/10.1111/bics.2016.59.issue-2/issuetoc
