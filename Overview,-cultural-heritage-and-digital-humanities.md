@@ -2,16 +2,16 @@
 
 **Overview: Cultural Heritage and Digital Humanities**
 
-**Convenors**: Gabriel Bodard, Tom Elliott, Simona Stoyanova, Rada Varga
+**Convenors**: Monica Berti, Gabriel Bodard, Simona Stoyanova, Rada Varga
 
 **YouTube link**: https://youtu.be/zhopWh6M0mo
 
 **Slides**: tba
 
 ### Outline
-1. Overview of the Sunoikisis Fall 2017 semester: Monica Berti, Gabriel Bodard
-2. Definition cultural heritage: Simona Stoyanova
-3. Relevance of Digital Humanities for historical research: Rada Varga
+1. Overview of the Sunoikisis Fall 2017 semester (Monica Berti, Gabriel Bodard)
+2. Digital approaches to cultural heritage (Simona Stoyanova)
+3. Relevance of Digital Humanities for historical research (Rada Varga)
 
 ### Seminar readings
 
