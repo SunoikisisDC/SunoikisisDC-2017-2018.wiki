@@ -29,7 +29,7 @@ https://www.routledge.com/Digital-Research-in-the-Study-of-Classical-Antiquity/M
 - Changing the Center of Gravity: Transforming Classical Studies Through Cyberinfrastructure (Crane/Terras, 2009)
 https://www.gorgiaspress.com/changing-the-center-of-gravity
 
-- "Though much is taken, much abides" (Bodard/Mahony in Digital Medievalist 4, 2008)
+- Digital Medievalist 4: "Though much is taken, much abides" (Bodard/Mahony, 2008)
 https://journal.digitalmedievalist.org/articles/10.16995/dm.17/
 
 ### Other resources
