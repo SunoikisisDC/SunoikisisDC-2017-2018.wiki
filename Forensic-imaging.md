@@ -4,6 +4,10 @@
 
 **Convenors**: tba
 
+**YouTube link**: https://youtu.be/Ps-Te4bbZEo
+
+**Slides**: tba
+
 ### Outline
 
 ...
