@@ -4,6 +4,10 @@
 
 **Convenor**: John Pearce (King's College London)
 
+**YouTube link**: https://youtu.be/honu24cV7fs
+
+**Slides**: tba
+
 ### Outline
 
 ...
