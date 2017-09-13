@@ -4,6 +4,10 @@
 
 **Convenors**: Gabriel Bodard, Tom Elliott, Simona Stoyanova, Rada Varga
 
+**YouTube link**: https://youtu.be/zhopWh6M0mo
+
+**Slides**: tba
+
 ### Outline
 1. Overview of the Sunoikisis Fall 2017 semester: Monica Berti, Gabriel Bodard
 2. Definition cultural heritage: Simona Stoyanova
