@@ -7,6 +7,7 @@
 **YouTube link**: https://youtu.be/zhopWh6M0mo
 
 **Slides**: tba
+**UNESCO cultural heritage definition page**: http://www.unesco.org/new/en/culture/themes/illicit-trafficking-of-cultural-property/unesco-database-of-national-cultural-heritage-laws/frequently-asked-questions/definition-of-the-cultural-heritage/ 
 
 ### Outline
 1. Overview of the Sunoikisis Fall 2017 semester (Monica Berti, Gabriel Bodard)
