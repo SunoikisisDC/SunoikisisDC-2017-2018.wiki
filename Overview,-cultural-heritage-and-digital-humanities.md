@@ -34,5 +34,6 @@ https://journal.digitalmedievalist.org/articles/10.16995/dm.17/
 
 ### Other resources
 
-...
+- Digital Classics projects: https://wiki.digitalclassicist.org/Category:Projects
+- Digital Classics tools: https://wiki.digitalclassicist.org/Category:Tools 
 
