@@ -2,11 +2,15 @@
 
 **Linking text and image**
 
-**Convenors**: Charlotte Roueché (King's College London), Simona Stoyanova (University of London)
+**Convenors**: Gabriel Bodard, Simona Stoyanova (University of London), Charlotte Roueché (King's College London)
+
+**YouTube link**: https://youtu.be/FQV8fOtZlWE
+
+**Slides**: tba
 
 ### Outline
 
-...
+This session will introduce some of the reasons for reading text and visual or physical materials together, including the fact that texts are generally written/inscribed on 3-dimensional objects. We will discuss some of the digital methods that can help with associating text and image, and give a practical demonstration of image annotation tools enabling the mark-up of parts of images, that can then be cited and associated with text and other structured data.
 
 ### Seminar reading
 
@@ -14,7 +18,10 @@
 
 ### Other resources
 
-...
+ * [Recogito](http://recogito.pelagios.org/)
+ * [Perseids](http://sites.tufts.edu/perseids/)
+ * [Digital Resource for Palaeography](http://www.digipal.eu/)
+ * [Chinese Text Project](http://ctext.org/)
 
 ### Essay title
 
