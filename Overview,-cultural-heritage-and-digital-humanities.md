@@ -1,6 +1,6 @@
 **Thursday September 14, 2017. 16h00-17h15 British Summer Time**
 
-**Overview: Cultural Heritage and Digital Humanities**
+**Session 1: Overview: Cultural Heritage and Digital Humanities**
 
 **Convenors**: Monica Berti, Gabriel Bodard, Simona Stoyanova, Rada Varga
 
