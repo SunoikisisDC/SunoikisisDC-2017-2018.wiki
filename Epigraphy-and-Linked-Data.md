@@ -18,7 +18,11 @@ The current session focuses on digital representations of epigraphic texts. Whil
 
 ### Other resources
 
-...
+Online epigraphic databases:
+- Clauss Slaby: http://www.manfredclauss.de/ 
+- EDH: http://edh-www.adw.uni-heidelberg.de/home?lang=de
+- Eagle repository: https://www.eagle-network.eu/
+- PHI: http://inscriptions.packhum.org/allregions
 
 ### Essay title
 
