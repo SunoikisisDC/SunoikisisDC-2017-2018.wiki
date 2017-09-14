@@ -6,7 +6,7 @@
 
 **YouTube link**: https://youtu.be/zhopWh6M0mo
 
-**Slides**: tba
+**Slides**: https://goo.gl/RNeSZQ
 
 **UNESCO cultural heritage definition page**: http://www.unesco.org/new/en/culture/themes/illicit-trafficking-of-cultural-property/unesco-database-of-national-cultural-heritage-laws/frequently-asked-questions/definition-of-the-cultural-heritage/ 
 
