@@ -10,7 +10,7 @@
 
 ### Outline
 
-...
+This session will focus on structuring and querying data in order to extract information, and on visualization possibilities and employments in historical and classics research. We will present some of the data formats and visualization tools generally employed in digital classics, the issues raised by them and the suitability of each of them for the study of various aspects of the ancient world. 
 
 ### Seminar reading
 
