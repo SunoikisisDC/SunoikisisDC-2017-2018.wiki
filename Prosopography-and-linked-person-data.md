@@ -10,7 +10,7 @@
 
 ### Outline
 
-...
+This session will introduce students to the digital structuring of person-data for the attested historical (ancient, but not exclusively) population. We will opt for a practical, hands-on approach, indicating the tools and resources which allow us to query data on ancient people, disambiguate characters and reconstruct biographical and prosopographical information. 
 
 ### Seminar reading
 
@@ -18,7 +18,11 @@
 
 ### Other resources
 
-...
+PIR online - http://pir.bbaw.de/
+Trismegistos People - http://www.trismegistos.org/nam/list_all.php
+SnapDrgn Cookbook (G. Bodard, H. Cayless, M. Depauw, L. Isaksen, F. Lawrence, S. Rahtz 2014). Available - http://snapdrgn.net/cookbook
+TEI Personography module -  http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ND.html#NDPERSE
+Romans1by1 - http://epdb.romans1by1.com/
 
 ### Essay title
 
