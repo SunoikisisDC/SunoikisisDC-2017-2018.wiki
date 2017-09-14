@@ -17,8 +17,11 @@ In this class we shall discuss the Portable Antiquities Scheme (PAS) as a case s
 Read the papers by Bland (2008, 2013) and Gill (2010) and consider the following questions:
 
 a)	Why is the Portable Antiquities Scheme (PAS) an important initiative in the sphere of cultural heritage and its public dissemination?
+
 b)	What are its key achievements?
+
 c)	What are its weaknesses?  
+
 d)	What is the significance of its digital components for the successes and weaknesses of the PAS? 
 
 Please also make sure you browse the PAS website (www.finds.org,uk) in advance of the class. An exercise is suggested below
@@ -53,7 +56,6 @@ Reports, reviews and related documents
 - Portable Antiquities Scheme. Advice for Finders of Archaeological Objects, including Treasure, British Museum, 2006 (available online at: http://finds.org.uk/documents/advice.pdf
 - DCMS. The Treasure Act 1996. Code of Practice (Revised) England and Wales. London, 2002. (Available online at: http://www.finds.org.uk/documents/treasure_act.pdf
 - Robbins, K 2014. Portable Antiquities Scheme: a guide for researchers, http://finds.org.uk/documents/guideforresearchers.pdf
-
 - Cf. Barford, P. Portable Antiquity Collecting and Heritage Issues http://paul-barford.blogspot.com/ [critique and polemic from a long-standing critic of the PAS]
 
 Case Studies
