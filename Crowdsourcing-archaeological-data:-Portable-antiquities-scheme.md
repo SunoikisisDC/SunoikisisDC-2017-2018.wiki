@@ -24,7 +24,7 @@ c)	What are its weaknesses?
 
 d)	What is the significance of its digital components for the successes and weaknesses of the PAS? 
 
-Please also make sure you browse the PAS website (www.finds.org,uk) in advance of the class. An exercise is suggested below
+Please also make sure you browse the PAS website (www.finds.org.uk) in advance of the class. An exercise is suggested below
 
 Bland, R. 2008. ‘The development and future of the Treasure Act and Portable Antiquities Scheme’, in S Thomas and P Stone (eds.), Metal Detecting and Archaeology, Woodbridge: Boydell Press, 63-85 https://britishmuseum.academia.edu/RogerBland
 
@@ -74,7 +74,7 @@ Do the Treasure Act and the Portable Antiquities Scheme protect or erode the UK�
 
 ### Exercise
 
-1. To develop your familiarity with this material, please make sure you browse the PAS website (www.finds.org,uk) in advance of the class. 
+1. To develop your familiarity with this material, please make sure you browse the PAS website (www.finds.org.uk) in advance of the class. 
 2. As an exploration of the data, its potential and its constraints, I suggest you undertake a trial ‘advanced search’, using records of brooches of Roman date from Greater London.
 3. Follow the link to the ‘Database’ from the homepage (https://finds.org.uk/database/search). From the database page, select ‘Advanced search’. Using the dropdown menus, enter ‘brooch’ under Object type, ‘Roman’ for Broad Period and ‘Greater London’ for Spatial Data / County.
  4. What kinds of insights might be possible from data of this type? What constraints operate on the data available to you, and why? Why are limited geographical data available to unregistered users?
