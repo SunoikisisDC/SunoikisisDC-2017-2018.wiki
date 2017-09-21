@@ -6,7 +6,7 @@
 
 **YouTube link**: https://youtu.be/honu24cV7fs
 
-**Slides**: tba
+**Slides**: https://drive.google.com/drive/my-drive
 
 ### Outline
 
