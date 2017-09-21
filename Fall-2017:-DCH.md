@@ -16,7 +16,6 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 12. Dec 7. [3D printing](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-printing) (Gabriel Bodard, Philip Carter, Tyler Jo Smith)
 13. Dec 14. [Network analysis and visualisation](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Network-analysis-and-visualisation) (Yanne Broux, Ryan Horne)
 14. Jan 11. [3D environments and virtual reality](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-environments-and-virtual-reality) (Gabriel Bodard, Matthew Nicholls, Valeria Vitale)
-15. Jan 18. [Epigraphy and Linked Data](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Epigraphy-and-Linked-Data) (Gabriel Bodard, Tom Elliott)
 
 ## Description
 
