@@ -34,7 +34,7 @@ This session will introduce some of the reasons for reading text and visual or p
 
 ### Essay title
 
-...
+Discuss the elements that make a presentation of an inscription valuable. Compare at least two publications and consider the nature of the objects, the medium, and the audiences.
 
 ### Exercise
 
