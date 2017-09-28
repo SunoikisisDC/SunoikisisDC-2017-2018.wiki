@@ -22,7 +22,8 @@ This session will introduce some of the reasons for reading text and visual or p
 
 ### Seminar reading
 
-...
+ * Roueché C.M. 2007. 'Written Display in the Late Antique and Byzantine City.' In: _Proceedings of the 21st International Congress of Byzantine Studies (2006)_ Pt. 1, p. 235-254. Available: https://www.researchgate.net/profile/Charlotte_Roueche/publication/265936391_WRITTEN_DISPLAY_IN_THE_LATE_ANTIQUE_AND_BYZANTINE_CITY/links/5534fec60cf2df9ea6a4156f/WRITTEN-DISPLAY-IN-THE-LATE-ANTIQUE-AND-BYZANTINE-CITY.pdf
+ * Almas B. & Beaulieu M. 2016. 'The Perseids Platform: Scholarship for all!' In: Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Available: https://doi.org/10.5334/bat.j
 
 ### Other resources
 
