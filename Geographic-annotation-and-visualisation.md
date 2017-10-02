@@ -36,9 +36,12 @@ This session aims to provide a framework about techniques and software available
 
 
 ### Essay title
+Discuss how spatial annotations may change the study and understanding of an historical source, and what is the benefit of sharing such annotations in a standard format.
 
-...
 
 ### Exercise
+Create an account on [Recogito](http://recogito.pelagios.org) and upload one source file (either in text or in image format). Perform at least 100 place annotations, and any number of person and event annotations, if relevant. Be sure to use tags and comments to refine your annotations. If you are working collaboratively with other students and colleagues, discuss your rationale and the common guidelines before starting the annotation process. Look at your annotations on the map view and discuss with your colleagues or with your instructor what information can be derived from the cartographic visualisation.
 
-...
+Optional 1: Draft a new research question that is stimulated by the outcome of your annotation exercise. What new insight have you gained about the text?
+Optional 2: Download your annotations in CSV format. Open the CSV in a suitable application (for example Excel, Google Sheets, Numbers). What can you see? Describe all the columns that have been generated and what is the origin of the information they show.
+Optional 3: Download the annotations in CSV format. Upload the file as a layer in [Google MyMaps](https://www.google.com/maps/about/mymaps/). Try different kinds of visualisations (for example, according to tags, or to place-type).
