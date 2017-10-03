@@ -14,7 +14,7 @@
 
 ### Seminar reading
 
-...
+* Jentery Sayers, Devon Elliot, et al. (2016). "Between Bits and Atoms: Physical Computing and Desktop Fabrication in the Humanities." In _A New Companion to Digital Humanities_, ed. Schreibman, Siemens, Unsworth. Available: http://onlinelibrary.wiley.com/doi/10.1002/9781118680605.ch1/pdf
 
 ### Other resources
 
