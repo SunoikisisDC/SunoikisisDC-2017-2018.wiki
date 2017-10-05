@@ -14,10 +14,13 @@ This session will introduce the syntax and some uses of the Python programming l
 
 ### Seminar readings
 
-...
+* Seth van Hooland, Max De Wilde, Ruben Verborgh, Thomas Steiner, Rik Van de Walle, 'Exploring entity recognition and disambiguation for cultural heritage collections', _Literary and Linguistic Computing_, Volume 30, Issue 2, 1 June 2015, Pages 262–279. Available: <http://freeyourmetadata.org/publications/named-entity-recognition.pdf>
 
 ### Other resources
 
+* Teodora Petkova, ' Semantic Information Extraction: From Data Bits to Knowledge Bytes', _Ontotext_ blog post, 22 June 2017 https://ontotext.com/semantic-information-extraction-data-bits-knowledge-bytes/
+* Stephen Brown, 'Words, words. They’re all we have to go on: Image finding without the pictures', _Digital Scholarship in the Humanities_, Volume 31, Issue 4, 1 December 2016, Pages 671–688, https://doi.org/10.1093/llc/fqv018
+* Suleiman Odat, Tudor Groza, Jane Hunter, 'Extracting structured data from publications in the Art Conservation Domain', _Literary and Linguistic Computing_, Volume 30, Issue 2, 1 June 2015, Pages 225–245, https://doi.org/10.1093/llc/fqu002
 * [NLTK](http://www.nltk.org/) and [CLTK](http://docs.cltk.org/en/latest/)
 * Learn more Python with: [Codecademy](https://www.codecademy.com/en/tracks/python); [Python Programming for the Humanities](http://www.karsdorp.io/python-course/); [Programming Historian](https://programminghistorian.org/lessons/?topic=python); [Python for Everybody](https://www.py4e.com/).
 
