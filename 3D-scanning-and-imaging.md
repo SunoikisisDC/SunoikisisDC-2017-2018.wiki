@@ -1,6 +1,6 @@
 **Thursday November 23, 2017, 16h00-17h15 Greenwich Mean Time**
 
-**Session 11: 3D scanning and imaging**
+**Session 10: 3D scanning and imaging**
 
 **Convenors**: Graeme Earl (King's College London), Simon Trafford, Valeria Vitale (University of London)
 
