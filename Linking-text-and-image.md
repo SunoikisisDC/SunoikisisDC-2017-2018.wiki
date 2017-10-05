@@ -1,6 +1,6 @@
 **Thursday November 9, 2017, 16h00-17h15 Greenwich Mean Time**
 
-**Session 9: Linking text and image**
+**Session 8: Linking text and image**
 
 **Convenors**: Gabriel Bodard, Simona Stoyanova (University of London), Charlotte Roueché (King's College London)
 
