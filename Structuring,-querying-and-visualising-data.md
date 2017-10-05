@@ -18,7 +18,7 @@ This session will focus on structuring and querying data in order to extract inf
 
 ### Other resources
 
-...
+* Christof Schöch, 'Big? Smart? Clean? Messy? Data in the Humanities', Journal of Digital Humanities, vol. 2, no. 3 Summer 2013 http://journalofdigitalhumanities.org/2-3/big-smart-clean-messy-data-in-the-humanities/
 
 ### Essay title
 
