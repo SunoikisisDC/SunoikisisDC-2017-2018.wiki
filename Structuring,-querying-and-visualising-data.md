@@ -19,6 +19,7 @@ This session will focus on structuring and querying data in order to extract inf
 ### Other resources
 
 * Christof Schöch, 'Big? Smart? Clean? Messy? Data in the Humanities', Journal of Digital Humanities, vol. 2, no. 3 Summer 2013 http://journalofdigitalhumanities.org/2-3/big-smart-clean-messy-data-in-the-humanities/
+* Tufte, Edward R. (20??). "PowerPoint Does Rocket Science: Assessing the Quality of Credibility of Technical Reports." Available: http://www.edwardtufte.com/bboard/q-and-a-fetch-msg?msg_id=0001yB 
 
 ### Essay title
 
