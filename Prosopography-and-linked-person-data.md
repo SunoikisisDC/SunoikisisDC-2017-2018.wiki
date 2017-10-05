@@ -1,6 +1,6 @@
 **Thursday November 16, 2017, 16h00-17h15 Greenwich Mean Time**
 
-**Session 10: Prosopography and linked person-data**
+**Session 9: Prosopography and linked person-data**
 
 **Convenors**: Gabriel Bodard (University of London), Rada Varga (Cluj Napoca)
 
