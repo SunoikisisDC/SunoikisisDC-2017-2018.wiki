@@ -1,6 +1,6 @@
 **Thursday November 2, 2017, 16h00-17h15 Greenwich Mean Time**
 
-**Session 8: Data transformation with python and regular expressions**
+**Session 7: Data transformation with python and regular expressions**
 
 **Convenors**: Matteo Romanello (Deutsches Archäologisches Institut), Simona Stoyanova (University of London)
 
