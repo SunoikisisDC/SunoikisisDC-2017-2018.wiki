@@ -44,5 +44,4 @@ For this exercise, you will have to use a free visualization tool (QGIS, Carto.c
 You can use your own dataset or one of the following: 
 * List of Roman amphitheatres and their locations, compiled by Sebastian Heath. https://github.com/sfsheath/roman-amphitheaters/blob/master/roman-amphitheaters.csv (CSV format)
 * Mapping Spartacus: https://pleiades.stoa.org/news/blog/mapping-spartacus (KML format) 
-* Itinerarium Antonini on Trismegistos: http://www.trismegistos.org/geo/georef_list_fullview.php?referral_page=authors_allgeoref_list&tm=215&order=  (CSV format) 
 Upload the dataset on the chosen tool, and play around with different visualization options. What is the difference between them, and how do they help your understanding of the data? Do they provide new research questions, which you did not think of before? 
