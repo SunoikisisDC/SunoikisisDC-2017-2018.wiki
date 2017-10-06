@@ -31,8 +31,7 @@
 
 
 ### Other resources
-
-...
+* A [scary DH-words vademecum](http://commons.pelagios.org/groups/pedagogy-working-group/forum/topic/its-here-scary-dh-words-vademecum-add-and-comment/) (for complex GIS-related terminology) 
 
 ### Essay title
 
