@@ -21,9 +21,9 @@
   * 4. Basic Elements of Map Composition
   * 5. The Cartographer's Palette: The Semiotics of Cartography
 * Kenneth E. Foote and Donald J. Huebner, ‘[Error, Accuracy, and Precision](http://www.colorado.edu/geography/gcraft/notes/error/error_f.html)’, _The Geographer’s Craft_, 1995 (with subsequent revisions).
-* Elton Barker, Leif Isaksen et al. (2013), '[On using a digital resources for the study of an ancient greek text: the case of Herodotus’ Histories](http://oro.open.ac.uk/34498/8/Barker_etal2013_Hestia_BICS.pdf), in Stuart Dunn and Simon Mahony (eds.), The Digital Classicist 2013. 
-* Ryan Horne, '[Beyond Maps as Images at the Ancient World Mapping Center]'(http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/horne/), ISAW Papers 7.9 (2014). 
-* Leif Isaksen, '[Ptolemy's geography and the birth of GIS]'(http://www.dh2012.uni-hamburg.de/conference/programme/abstracts/ptolemys-geography-and-the-birth-of-gis.1.html)
+* Elton Barker, Leif Isaksen et al. (2013), [On using a digital resources for the study of an ancient greek text: the case of Herodotus’ Histories](http://oro.open.ac.uk/34498/8/Barker_etal2013_Hestia_BICS.pdf), in Stuart Dunn and Simon Mahony (eds.), The Digital Classicist 2013. 
+* Ryan Horne, [Beyond Maps as Images at the Ancient World Mapping Center](http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/horne/), ISAW Papers 7.9 (2014). 
+* Leif Isaksen, [Ptolemy's geography and the birth of GIS](http://www.dh2012.uni-hamburg.de/conference/programme/abstracts/ptolemys-geography-and-the-birth-of-gis.1.html)
 
 ### Further reading 
 * Stuart Dunn, 'Space as an Artefact: a perspective on "Neogeography" from the Digital Humanities', in Gabriel Bodard et al. (eds.), 'Digital research and the study of Classical Antiquity', Routledge 2010.
