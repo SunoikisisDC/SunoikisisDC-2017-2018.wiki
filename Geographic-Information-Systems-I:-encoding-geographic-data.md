@@ -2,7 +2,7 @@
 
 **Session 4: Geographic Information Systems I: encoding geographic data**
 
-**Convenors**: Tom Elliott (NYU), Chiara Palladino (Leipzig/Bari) (et al.)
+**Convenors**: Chiara Palladino (Leipzig/Bari) & Tom Elliott (NYU)
 
 **YouTube link**: https://youtu.be/6WGpnJD0TiM
 
