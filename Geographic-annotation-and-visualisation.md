@@ -6,7 +6,6 @@
 
 **YouTube link**: https://youtu.be/vVS4jde6yWs
 
-**Slides**: tba
 
 ### Outline
 This session aims to provide a framework about techniques and software available for geographic annotation and visualisation. We will start with an introduction to semantic annotation and Linked Open Geodata to later focus on disambiguation, geo-referencing, list of authorities, and geo-data visualisation. We will discuss how LOD and semantic geo-annotations can enhance academic research and how they can be used to discover and investigate connections. The practical exercise will focus on the annotation of text and images through the free, online platform Recogito, developed within the Pelagios Commons project. We will present the process of annotating digital classical sources, to finally give an overview on the various export data formats available and the different tools and applications for the visualisation of spatial data retrieved from textual annotations. 
