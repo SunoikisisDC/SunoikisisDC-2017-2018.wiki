@@ -10,7 +10,11 @@
 
 ### Outline
 
-...
+- Introduction on GIS and digital mapping
+- Geo-encoding techniques and formats 
+- GIS data tipes: raster, vector, tabular data
+- Visualization: overview and tutorial of Antiquity a la Carte and Geocollider  
+- Some advanced mapping applications. 
 
 ### Seminar readings
 
