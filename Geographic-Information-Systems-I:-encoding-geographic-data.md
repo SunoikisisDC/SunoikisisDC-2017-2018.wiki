@@ -43,9 +43,6 @@
 * The Ancient World Online: [roundup of resources on ancient geography](http://ancientworldonline.blogspot.com/2012/09/roundup-of-resources-on-ancient.html)
 * [A gentle GIS introduction](http://docs.qgis.org/2.14/en/docs/gentle_gis_introduction/) 
 
-### Essay title
-
-...
 
 ### Exercise
 
