@@ -49,5 +49,6 @@
 For this exercise, you will have to use a free visualization tool (QGIS, Carto.com, Google My Maps, Leaflet, etc.) to visualize different categories of geographical data. 
 You can use your own dataset or one of the following: 
 * List of Roman amphitheatres and their locations, compiled by Sebastian Heath. https://github.com/sfsheath/roman-amphitheaters/blob/master/roman-amphitheaters.csv (CSV format)
-* Mapping Spartacus: https://pleiades.stoa.org/news/blog/mapping-spartacus (KML format) 
+* Mapping Spartacus: https://pleiades.stoa.org/news/blog/mapping-spartacus (KML format)
+
 Upload the dataset on the chosen tool, and play around with different visualization options. What is the difference between them, and how do they help your understanding of the data? Do they provide new research questions, which you did not think of before? 
