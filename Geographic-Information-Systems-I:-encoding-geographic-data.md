@@ -6,8 +6,6 @@
 
 **YouTube link**: https://youtu.be/6WGpnJD0TiM
 
-**Slides**: tba
-
 ### Outline
 
 - Introduction on GIS and digital mapping
