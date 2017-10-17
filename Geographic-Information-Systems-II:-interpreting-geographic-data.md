@@ -10,7 +10,7 @@
 
 ### Outline
 
-...
+This session will focus on different ways to interpret geospatial data from historical documents, through several visualization options. We will focus on the possibilities offered by various geospatial tools, to explain how visualization and mapping is a part of the interpretative process, and how it can contribute to a new understanding of historical sources. 
 
 ### Seminar reading
 
@@ -19,12 +19,16 @@
 
 ### Other resources
 
-...
+* Antiquity á la Carte: http://awmc.unc.edu/wordpress/alacarte/
+* Orbis: http://orbis.stanford.edu/ 
+* al-Turayya: https://althurayya.github.io/ 
 
 ### Essay title
 
-...
+Discuss how different techniques of mapping and visualization could contribute to a better understanding of the historical context and implication of an ancient source, providing examples from the resources presented during the session. 
+Focus on why there is no "gold standard" for visualizing geospatial resources, and how different visualization options can be either complementary or a hindrance to the understanding of the "bigger picture". 
 
 ### Exercise
 
-...
+Use Orbis or al-Turayya to draw a short itinerary (20 places max) of a text of your choice. Investigate how different settings and conditions in the pathfinding provide different insights into the route described, and how the same route can lead to different visualizations according to the settings you chose. 
+For example, you can use the text of the Vicarello Goblets, available in text format in the Clauss-Slaby database: 3693 (http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=en&p_belegstelle=CIL+11%2C+03281&r_sortierung=Belegstelle); 3694 (http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=it&p_belegstelle=CIL+11%2C+03282); 3695 (http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=it&p_belegstelle=CIL+11%2C+03283); 3696 (http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=it&p_belegstelle=CIL+11%2C+03284). 
