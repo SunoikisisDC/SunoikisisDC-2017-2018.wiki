@@ -16,7 +16,7 @@ This session will focus on different ways to interpret geospatial data from hist
 
 * P. Jaskot, A. Knowles, A. Wasserman, S. Whiteman and B. Zweig, “[A Research-Based Model for Digital Mapping and Art History: Notes from the Field](http://docs.lib.purdue.edu/artlas/vol4/iss1/5/),” *Artl@s Bulletin 4* (2015).
 * P. Murrieta-Flores, C. Donaldson and I. Gregory, “[GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature](http://www.digitalhumanities.org/dhq/vol/11/1/000283/000283.html),” Digital Humanities Quarterly, 11 (2017).
-* M.G. Schmidt, "A Gadibus Romam: Myth and Reality of an ancient Route", BICS 54.2, 2011. [Available on Jstor](www.jstor.org/stable/43694089)
+* M.G. Schmidt, "A Gadibus Romam: Myth and Reality of an ancient Route", BICS 54.2, 2011. [Available on Jstor](http://www.jstor.org/stable/43694089)
 
 ### Other resources
 
