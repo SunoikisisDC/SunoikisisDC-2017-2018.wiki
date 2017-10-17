@@ -15,6 +15,7 @@ This session will introduce the syntax and some uses of the Python programming l
 ### Seminar readings
 
 * Seth van Hooland, Max De Wilde, Ruben Verborgh, Thomas Steiner, Rik Van de Walle, 'Exploring entity recognition and disambiguation for cultural heritage collections', _Literary and Linguistic Computing_, Volume 30, Issue 2, 1 June 2015, Pages 262–279. Available: <http://freeyourmetadata.org/publications/named-entity-recognition.pdf>
+* Giovanni Moretti, Rachele Sprugnoli, Stefano Menini, Sara Tonelli (2017), "ALCIDE: Extracting and visualising content from large document collections to support Humanities studies." _Science Direct_ 00 (2017), 1–19. Available: <https://drive.google.com/file/d/0B-Y9d701jA5WeTJ3dDJKY3NQanc/view>
 
 ### Other resources
 
