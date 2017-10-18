@@ -30,11 +30,12 @@ This session will focus on different ways to interpret geospatial data from hist
 
 ### Other resources
 
-* Antiquity á la Carte: http://awmc.unc.edu/wordpress/alacarte/
-* OpenRefine: http://openrefine.org/
-* Orbis: http://orbis.stanford.edu/ 
-* Pleiades: https://pleiades.stoa.org
-* Pleiades Geocollider: https://pleiades.stoa.org/news/blog/introducing-geocollider
+* Ryan Horne, et al., [Antiquity á la Carte](http://awmc.unc.edu/wordpress/alacarte/), Ancient World Mapping Center, University of North Carolina at Chapel Hill, 2012-.
+* "[CSV, Comma Separated Values (RFC 4180)](https://www.loc.gov/preservation/digital/formats/fdd/fdd000323.shtml)" in Sustainability of Formats: Planning for Library of Congress Collections, Library of Congress, 2017. 
+* David Huynh, et al., [OpenRefine: a free, open source power tool for working with messy data and improving it](http://openrefine.org/), 2010-.
+* Walter Scheidel, et al., [ORBIS: The Stanford Geospatial Network Model of the Roman World](http://orbis.stanford.edu/), 2012-2013. 
+* Roger Bagnall, et al. (eds.), [Pleiades](https://pleiades.stoa.org), New York University and the University of North Carolina at Chapel Hill, 2006-.
+* Ryan Baumann, Pleiades Geocollider, Duke University and New York University, 2017. See: Tom Elliott, "[Introducing Geocollider](https://pleiades.stoa.org/news/blog/introducing-geocollider)," Pleiades News Blog, June 8, 2017. 
 * al-Turayya: https://althurayya.github.io/ 
 * “Using OpenRefine with Pleiades,” Horothesia, October 13, 2017: http://horothesia.blogspot.com/2017/10/using-openrefine-with-pleiades.html
 
