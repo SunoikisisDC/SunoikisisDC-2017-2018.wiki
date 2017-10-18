@@ -35,8 +35,8 @@ This session will focus on different ways to interpret geospatial data from hist
 * David Huynh, et al., *[OpenRefine: A Free, Open Source Power Tool for Working with Messy Data and Improving It](http://openrefine.org/),* 2010-.
 * Walter Scheidel, et al., *[ORBIS: The Stanford Geospatial Network Model of the Roman World](http://orbis.stanford.edu/),* 2012-2013. 
 * Roger Bagnall, et al. (eds.), *[Pleiades](https://pleiades.stoa.org),* New York University and the University of North Carolina at Chapel Hill, 2006-.
-* Ryan Baumann, *[Pleiades Geocollider](http://geocollider-sinatra.herokuapp.com/),* Duke University and New York University, 2017. See also: Tom Elliott, "[Introducing Geocollider].(https://pleiades.stoa.org/news/blog/introducing-geocollider)," *Pleiades News Blog,* June 8, 2017. 
-* Masoumeh Seydi, et al., [al-Ṯurayyā Project](https://althurayya.github.io/), 2013-. 
+* Ryan Baumann, *[Pleiades Geocollider](http://geocollider-sinatra.herokuapp.com/),* Duke University and New York University, 2017. See also: Tom Elliott, "[Introducing Geocollider](https://pleiades.stoa.org/news/blog/introducing-geocollider)," *Pleiades News Blog,* June 8, 2017. 
+* Masoumeh Seydi, et al., *[al-Ṯurayyā Project](https://althurayya.github.io/),* 2013-. 
 * Tom Elliott “[Using *OpenRefine* with *Pleiades*](http://horothesia.blogspot.com/2017/10/using-openrefine-with-pleiades.html),” *Horothesia,* October 13, 2017.
 
 
