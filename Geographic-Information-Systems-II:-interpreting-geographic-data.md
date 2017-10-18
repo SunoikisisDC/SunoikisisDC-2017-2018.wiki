@@ -12,6 +12,13 @@
 
 This session will focus on different ways to interpret geospatial data from historical documents, through several visualization options. We will focus on the possibilities offered by various geospatial tools, to explain how visualization and mapping is a part of the interpretative process, and how it can contribute to a new understanding of historical sources. 
 
+* From textual source to mapping data: the Vicarello Cups 
+* Using Latin place-names with OpenRefine 
+* Alignment of place-names with Pleiades using GeoCollider
+* Visualizing geographical data: mapping a simple itinerary
+* Visualizing geographical data/II : interpreting geospatial data from visualization 
+* al-Thurayya II : a sophisticated approach to mapping 
+
 ### Seminar reading
 
 * P. Jaskot, A. Knowles, A. Wasserman, S. Whiteman and B. Zweig, “[A Research-Based Model for Digital Mapping and Art History: Notes from the Field](http://docs.lib.purdue.edu/artlas/vol4/iss1/5/),” *Artl@s Bulletin 4* (2015).
