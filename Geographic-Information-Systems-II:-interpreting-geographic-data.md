@@ -30,7 +30,7 @@ This session will focus on different ways to interpret geospatial data from hist
 
 ### Other resources
 
-* Ryan Horne, et al., [Antiquity á la Carte](http://awmc.unc.edu/wordpress/alacarte/), Ancient World Mapping Center, University of North Carolina at Chapel Hill, 2012-.
+* Ryan Horne, et al., *[Antiquity á la Carte](http://awmc.unc.edu/wordpress/alacarte/)*, Ancient World Mapping Center, University of North Carolina at Chapel Hill, 2012-.
 * "[CSV, Comma Separated Values (RFC 4180)](https://www.loc.gov/preservation/digital/formats/fdd/fdd000323.shtml)" in Sustainability of Formats: Planning for Library of Congress Collections, Library of Congress, 2017. 
 * David Huynh, et al., [OpenRefine: a free, open source power tool for working with messy data and improving it](http://openrefine.org/), 2010-.
 * Walter Scheidel, et al., [ORBIS: The Stanford Geospatial Network Model of the Roman World](http://orbis.stanford.edu/), 2012-2013. 
