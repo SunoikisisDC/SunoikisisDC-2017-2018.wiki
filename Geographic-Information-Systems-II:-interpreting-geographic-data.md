@@ -31,8 +31,13 @@ This session will focus on different ways to interpret geospatial data from hist
 ### Other resources
 
 * Antiquity á la Carte: http://awmc.unc.edu/wordpress/alacarte/
+* OpenRefine: http://openrefine.org/
 * Orbis: http://orbis.stanford.edu/ 
+* Pleiades: https://pleiades.stoa.org
+* Pleiades Geocollider: https://pleiades.stoa.org/news/blog/introducing-geocollider
 * al-Turayya: https://althurayya.github.io/ 
+* “Using OpenRefine with Pleiades,” Horothesia, October 13, 2017: http://horothesia.blogspot.com/2017/10/using-openrefine-with-pleiades.html
+
 
 ### Essay title
 
