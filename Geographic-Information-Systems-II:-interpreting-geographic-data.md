@@ -2,7 +2,7 @@
 
 **Session 5: Geographic Information Systems II: interpreting geographic data**
 
-**Convenors**: Chiara Palladino (Leipzig/Bari), Tom Elliott (NYU)
+**Convenors**: Chiara Palladino (Leipzig/Bari) & Tom Elliott (NYU)
 
 **YouTube link**: https://youtu.be/4SkgPQpd0xs
 
