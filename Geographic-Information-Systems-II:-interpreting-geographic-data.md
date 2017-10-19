@@ -44,9 +44,13 @@ Discuss how different techniques of mapping and visualization could contribute t
 
 Focus on why there is no "gold standard" for visualizing geospatial resources, and how different visualization options can be either complementary or a hindrance to the understanding of the "bigger picture". 
 
-### Exercise
+### Exercise/ Option 1
+
+Follow the instructions of this session to create your own map visualization of one of the Vicarello cups. Prepare a csv file with data concerning the places mentioned in the source, and match it against Pleiades using GeoCollider (for more information about GeoCollider, see the [previous session](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Geographic-Information-Systems-I:-encoding-geographic-data); if you are not able to retrieve some coordinates automatically, try searching for the single places manually. After you have retrieved all possible coordinates and identifications, upload your data in any mapping tool, for example QGIS. 
+ 
+You can retrieve the text of the Vicarello Cups, in the Clauss-Slaby database: [3693](http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=en&p_belegstelle=CIL+11%2C+03281&r_sortierung=Belegstelle); [3694](http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=it&p_belegstelle=CIL+11%2C+03282); [3695](http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=it&p_belegstelle=CIL+11%2C+03283); [3696](http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=it&p_belegstelle=CIL+11%2C+03284). 
+
+### Exercise/ Option 2
 
 Use Orbis or al-Turayya to draw a short itinerary (20 places max) of a text of your choice. Investigate how different settings and conditions in the pathfinding provide different insights into the route described, and how the same route can lead to different visualizations according to the settings you chose.
- 
-For example, you can use the text of the Vicarello Cups, available in text format in the Clauss-Slaby database: [3693](http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=en&p_belegstelle=CIL+11%2C+03281&r_sortierung=Belegstelle); [3694](http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=it&p_belegstelle=CIL+11%2C+03282); [3695](http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=it&p_belegstelle=CIL+11%2C+03283); [3696](http://db.edcs.eu/epigr/epi_einzel.php?s_sprache=it&p_belegstelle=CIL+11%2C+03284). 
-You may want to check the places mentioned in the Vicarello Cups against Pleiades, to retrieve their canonical names and coordinates. If you want to do it automatically, you can use GeoCollider (http://geocollider-sinatra.herokuapp.com/): we explained its functioning in the [previous session](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Geographic-Information-Systems-I:-encoding-geographic-data)
+
