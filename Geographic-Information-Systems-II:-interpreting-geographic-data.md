@@ -24,13 +24,10 @@ This session will focus on different ways to interpret geospatial data from hist
 * P. Jaskot, A. Knowles, A. Wasserman, S. Whiteman and B. Zweig, “[A Research-Based Model for Digital Mapping and Art History: Notes from the Field](http://docs.lib.purdue.edu/artlas/vol4/iss1/5/),” *Artl@s Bulletin 4* (2015).
 * P. Murrieta-Flores, C. Donaldson and I. Gregory, “[GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature](http://www.digitalhumanities.org/dhq/vol/11/1/000283/000283.html),” Digital Humanities Quarterly, 11 (2017).
 
-### Further reading
-
-* M.G. Schmidt, "A Gadibus Romam: Myth and Reality of an ancient Route", BICS 54.2, 2011. [Available on Jstor](http://www.jstor.org/stable/43694089)
-
 ### Other resources
 
 * Ryan Horne, et al., *[Antiquity á la Carte](http://awmc.unc.edu/wordpress/alacarte/)*, Ancient World Mapping Center, University of North Carolina at Chapel Hill, 2012-.
+* M.G. Schmidt, "A Gadibus Romam: Myth and Reality of an ancient Route", BICS 54.2, 2011. [Available on Jstor](http://www.jstor.org/stable/43694089)
 * "[CSV, Comma Separated Values (RFC 4180)](https://www.loc.gov/preservation/digital/formats/fdd/fdd000323.shtml)" in *Sustainability of Formats: Planning for Library of Congress Collections,* Library of Congress, 2017. 
 * "[JSON, JavaScript Object Notation](https://www.loc.gov/preservation/digital/formats/fdd/fdd000381.shtml)" in *Sustainability of Formats: Planning for Library of Congress Collections,* Library of Congress, 2017. 
 * David Huynh, et al., *[OpenRefine: A Free, Open Source Power Tool for Working with Messy Data and Improving It](http://openrefine.org/),* 2010-.
