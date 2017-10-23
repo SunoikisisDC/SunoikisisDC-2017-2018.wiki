@@ -10,7 +10,11 @@
 
 ### Outline
 
-This session will focus on structuring and querying data in order to extract information, and on visualization possibilities and employments in historical and classics research. We will present some of the data formats and visualization tools generally employed in digital classics, the issues raised by them and the suitability of each of them for the study of various aspects of the ancient world. 
+This session will focus on structuring and querying data in order to extract information, and on visualization possibilities and employments in historical and classics research. We will present some of the data formats and visualization tools generally employed in digital classics, the issues raised by them and the suitability of each of them for the study of various aspects of the ancient world.
+
+1. Data formats and classes of structured data (TE)
+1. Querying data: XPath, Json, Sparql (GB)
+1. Visualization (RV)
 
 ### Seminar reading
 
