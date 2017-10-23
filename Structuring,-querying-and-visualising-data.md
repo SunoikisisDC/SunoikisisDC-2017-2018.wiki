@@ -20,7 +20,6 @@ This session will focus on structuring and querying data in order to extract inf
 
 * M. Friendly, "A Brief History of Data Visualization", in _Handbook of Computational Statistics: Data Visualization_, Springer Verlag, 2006, 15-56. Available: http://www.datavis.ca/papers/hbook.pdf
 
-
 ### Other resources
 
 * Christof Schöch, 'Big? Smart? Clean? Messy? Data in the Humanities', Journal of Digital Humanities, vol. 2, no. 3 Summer 2013 http://journalofdigitalhumanities.org/2-3/big-smart-clean-messy-data-in-the-humanities/
@@ -35,7 +34,7 @@ This session will focus on structuring and querying data in order to extract inf
 
 ### Essay title
 
-...
+Are there any qualitative differences between data structuring and visualization in the digital age as compared to early modern uses of data? Discuss with reference to at least two concrete examples from each period.
 
 ### Exercise
 
