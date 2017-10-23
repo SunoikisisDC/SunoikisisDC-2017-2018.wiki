@@ -47,4 +47,9 @@ Edit the SPARQL queries on the Nomisma.org website to query numismatic data. Dis
 
 **2. Visualization**
 
-...
+Using either Raw Graphs or Tableau Public, use one of the datasets you have used previously, or one of the example datasets below, to produce at least two different kinds of visualization. Bring them to class and be prepared to discuss which features of the data each visualization highlights, and which features it obscures.
+
+_Sample data_
+
+* [yearspub.dat](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/datasets/S3-yearspub.dat)
+* [catalogue-3-cols.csv](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/datasets/S9-catalogue-3-cols.csv)
