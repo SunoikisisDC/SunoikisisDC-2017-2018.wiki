@@ -31,12 +31,20 @@ This session will focus on structuring and querying data in order to extract inf
 
 * Raw Graphs: http://rawgraphs.io/
 * Tableau Public: https://public.tableau.com/
-* Seeing Data: http://seeingdata.org/
+* Some examples: Seeing Data: http://seeingdata.org/
 
 ### Essay title
 
 ...
 
 ### Exercise
+
+**1. Querying**
+
+Edit the SPARQL queries on the Nomisma.org website to query numismatic data. Discuss the historical questions you can ask with these queries. How can you use the results of these queries in further processing or visualizations?
+* Example queries: http://nomisma.org/documentation/sparql 
+* Search form: http://nomisma.org/sparql
+
+**2. Visualization**
 
 ...
