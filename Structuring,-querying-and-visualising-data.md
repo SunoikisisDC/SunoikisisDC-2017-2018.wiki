@@ -23,7 +23,7 @@ This session will focus on structuring and querying data in order to extract inf
 * M. Nicholls, Digital Visualization in Teaching Classics and Beyond, in Journal of Classics Teaching, 17, 2016, 27-30. Available: https://www.academia.edu/25631423/Digital_Visualisation_in_Classics_Teaching_and_Beyond [Requires registration]
 * M. Friendly, A Brief History of Data Visualization, in Handbook of Computational Statistics: Data Visualization, Springer Verlag, 2006, 15-56. Available: http://www.datavis.ca/papers/hbook.pdf
 
-**Online resources:**
+**Online tools:**
 
 * Raw Graphs: http://rawgraphs.io/
 * Tableau Public: https://public.tableau.com/
