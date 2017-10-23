@@ -20,6 +20,14 @@ This session will focus on structuring and querying data in order to extract inf
 
 * Christof Schöch, 'Big? Smart? Clean? Messy? Data in the Humanities', Journal of Digital Humanities, vol. 2, no. 3 Summer 2013 http://journalofdigitalhumanities.org/2-3/big-smart-clean-messy-data-in-the-humanities/
 * Tufte, Edward R. (20??). "PowerPoint Does Rocket Science: Assessing the Quality of Credibility of Technical Reports." Available: http://www.edwardtufte.com/bboard/q-and-a-fetch-msg?msg_id=0001yB 
+* M. Nicholls, Digital Visualization in Teaching Classics and Beyond, in Journal of Classics Teaching, 17, 2016, 27-30. Available: https://www.academia.edu/25631423/Digital_Visualisation_in_Classics_Teaching_and_Beyond [Requires registration]
+* M. Friendly, A Brief History of Data Visualization, in Handbook of Computational Statistics: Data Visualization, Springer Verlag, 2006, 15-56. Available: http://www.datavis.ca/papers/hbook.pdf
+
+**Online resources:**
+
+* Raw Graphs: http://rawgraphs.io/
+* Tableau Public: https://public.tableau.com/
+* Seeing Data: http://seeingdata.org/
 
 ### Essay title
 
