@@ -18,7 +18,9 @@ This session will focus on structuring and querying data in order to extract inf
 
 ### Seminar reading
 
+* J. Drucker, “Humanities Approaches to Graphical Display,” DHQ 5 (2011). Available: http://digitalhumanities.org/dhq/vol/5/1/000091/000091.html
 * M. Friendly, "A Brief History of Data Visualization", in _Handbook of Computational Statistics: Data Visualization_, Springer Verlag, 2006, 15-56. Available: http://www.datavis.ca/papers/hbook.pdf
+*  K. Glinka, C. Pietsch and M. Dörk, “Past Visions and Reconciling Views: Visualizing Time, Texture and Themes in Cultural Collections,” DHQ 11 (2017). Available: http://digitalhumanities.org/dhq/vol/11/2/000290/000290.html
 
 ### Other resources
 
