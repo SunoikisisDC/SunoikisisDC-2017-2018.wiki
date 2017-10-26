@@ -7,9 +7,12 @@
 **YouTube link**: https://youtu.be/BLRAELO8SBc
 
 **Slides**: 
- Data formats and classes of structured data: https://docs.google.com/presentation/d/13zLai61Y2SZ2t9g2o51x6ncVE4ligiv5gkyGDg91hjQ/edit?ts=59ef3982
- Querying data: https://docs.google.com/presentation/d/1jiQNfXg_2diil7NDkaBMOTcySHCgsTQ4z3CdksYLeAk/edit?ts=59f1bb90#slide=id.p
- Visualization: https://www.docdroid.net/b2dH5gk/presentation1.pdf 
+
+ **Data formats and classes of structured data:** https://docs.google.com/presentation/d/13zLai61Y2SZ2t9g2o51x6ncVE4ligiv5gkyGDg91hjQ/edit?ts=59ef3982
+
+ **Querying data:** https://docs.google.com/presentation/d/1jiQNfXg_2diil7NDkaBMOTcySHCgsTQ4z3CdksYLeAk/edit?ts=59f1bb90#slide=id.p
+
+ **Visualization:** https://www.docdroid.net/b2dH5gk/presentation1.pdf 
 
 ### Outline
 
