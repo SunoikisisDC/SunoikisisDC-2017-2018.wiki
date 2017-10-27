@@ -2,11 +2,11 @@
 
 **Session 7: Data transformation with python and regular expressions**
 
-**Convenors**: Matteo Romanello (Deutsches Archäologisches Institut), Simona Stoyanova (University of London)
+**Convenors**: Matteo Romanello (DAI/EPFL), Simona Stoyanova (University of London)
 
 **YouTube link**: https://youtu.be/KoRMngEWbNE
 
-**Notebook**: tba
+**Notebook**: http://nlp.dainst.org:8888/notebooks/SunoikisisPython.ipynb (for security reasons, the token to access the notebook server will be given at the beginning of the lesson)
 
 ### Outline
 
@@ -31,4 +31,14 @@ This session will introduce the syntax and some uses of the Python programming l
 
 ### Exercise
 
-...
+**Ex 1**
+
+By modifying code contained in this notebook, extract all dates (e.g. "1982") from a web page of your choice (hint: you may need regexps); when done, write the extracted dates to a CSV file. 
+
+Too easy? same as above but keep track of the line number where the data occurs (hint: split the text of the webpage into lines, and then apply the regexp to each line; you many need a counter to keep track fo the lines numbers).
+
+The CSV file can have as many columns as you think are necessary.
+
+**Ex 2** (optional; difficulty=advanced)
+
+Read the CSV file produced for Ex. 1 into a dataframe and add a column indicating how many times the date  occurs in the dataframe.
