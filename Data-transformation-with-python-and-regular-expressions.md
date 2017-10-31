@@ -25,10 +25,6 @@ This session will introduce the syntax and some uses of the Python programming l
 * [NLTK](http://www.nltk.org/) and [CLTK](http://docs.cltk.org/en/latest/)
 * Learn more Python with: [Codecademy](https://www.codecademy.com/en/tracks/python); [Python Programming for the Humanities](http://www.karsdorp.io/python-course/); [Programming Historian](https://programminghistorian.org/lessons/?topic=python); [Python for Everybody](https://www.py4e.com/).
 
-### Essay title
-
-...
-
 ### Exercise
 
 **Ex 1**
