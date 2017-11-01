@@ -13,9 +13,9 @@
 This session will introduce students to the digital structuring of person-data for the attested historical (ancient, but not exclusively) population. We will opt for a practical, hands-on approach, indicating the tools and resources which allow us to query data on ancient people, disambiguate characters and reconstruct biographical and prosopographical information. 
 
 1. Prosopographical sources
-2. Demonstration of Romans1by1 and Trismegistos People (and exercise 1)
-3. Prosopographical data formats
-4. Demonstration of SNAP:DRGN using Sparql (and exercise 2)
+1. Prosopographical data formats
+1. Demonstration of Romans1by1 and Trismegistos People (and exercise 1)
+1. Demonstration of SNAP:DRGN using Sparql (and exercise 2)
 
 ### Seminar reading
 
