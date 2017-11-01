@@ -14,15 +14,13 @@ This session will introduce students to the digital structuring of person-data f
 
 ### Seminar reading
 
-...
+ * Mark Depauw and Bart Van Beek, “People in Greek Documentary Papyri. First Results of a Research Project”, _Journal of Juristic Papyrology_ 39, 2009, pp. 31-47. Available: http://www.trismegistos.org/ref/depauw_vanbeek.pdf
+ * Bradley, J. (2016), _Factoids: A site that introduces Factoid Prosopography_. King’s College London. Chapters: "[What is factoid prosopography all about?](http://factoid-dighum.kcl.ac.uk/what-is-factoid-prosopography-all-about/)" and "[FPO: Factoid Prosopography Ontology](http://factoid-dighum.kcl.ac.uk/fpo-factoid-prosopography-ontology/)."
 
 ### Other resources
 
- * Mark Depauw and Bart Van Beek, “People in Greek Documentary Papyri. First Results of a Research Project”, Journal of Juristic Papyrology 39, 2009, pp. 31-47. Available: http://www.trismegistos.org/ref/depauw_vanbeek.pdf
- * Koenraad Verboven, Myriam Carlier and Jan Dumolyn, “A Short Manual to the Art of Prosopography”. in :  K.S.B. Keats-Rohan (ed.), _Prosopography Approaches and Applications: A Handbook_, Oxford, 2007, pp. 35-69. Available: 
-http://prosopography.modhist.ox.ac.uk/images/01%20Verboven%20pdf.pdf 
+ * Koenraad Verboven, Myriam Carlier and Jan Dumolyn, “A Short Manual to the Art of Prosopography”. in :  K.S.B. Keats-Rohan (ed.), _Prosopography Approaches and Applications: A Handbook_, Oxford, 2007, pp. 35-69. Available: http://prosopography.modhist.ox.ac.uk/images/01%20Verboven%20pdf.pdf 
  * Diane Harris Cline, "Six Degrees of Alexander: Social Network Analysis as a Tool for Ancient History." Ancient History Bulletin 26, 2012, pp. 59‐69. Available: http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf
-- Bradley, J. (2016), Factoids: A site that introduces Factoid Prosopography. King’s College London. Available: <http://factoid-dighum.kcl.ac.uk/>
 - PIR online - http://pir.bbaw.de/
 - Trismegistos People - http://www.trismegistos.org/nam/list_all.php
 - SNAP:DRGN Cookbook (G. Bodard, H. Cayless, M. Depauw, L. Isaksen, F. Lawrence, S. Rahtz 2014). Available - http://snapdrgn.net/cookbook (cf. [How to find people in SNAP](https://snapdrgn.net/archives/380))
