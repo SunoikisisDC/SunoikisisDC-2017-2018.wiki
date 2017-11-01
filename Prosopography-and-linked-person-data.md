@@ -38,3 +38,36 @@ http://prosopography.modhist.ox.ac.uk/images/01%20Verboven%20pdf.pdf
 ### Exercise
 
 ...
+
+#### Example Sparql queries
+
+1)
+
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX dc: <http://purl.org/dc/terms/>
+    PREFIX prov: <http://www.w3.org/ns/prov#>
+    SELECT ?new ?old1 ?old2 ?origin1 ?origin2 WHERE {
+     ?new dc:replaces ?old1 .
+     ?new dc:replaces ?old2 .
+    FILTER (?old1 != ?old2) .
+     ?old1 prov:wasDerivedFrom ?origin1 .
+     ?old2 prov:wasDerivedFrom ?origin2 
+    } LIMIT 1000
+
+2)
+
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX dc: <http://purl.org/dc/terms/>
+    PREFIX prov: <http://www.w3.org/ns/prov#>
+    PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+    SELECT ?new ?origin1 ?origin2 ?name1 ?name2 WHERE {
+     ?new dc:replaces ?old1 .
+     ?new dc:replaces ?old2 .
+    FILTER (?old1 != ?old2) .
+     ?old1 prov:wasDerivedFrom ?origin1 .
+     ?origin1 foaf:name ?name1 .
+     ?old2 prov:wasDerivedFrom ?origin2 .
+     ?origin2 foaf:name ?name2
+    } LIMIT 1000
