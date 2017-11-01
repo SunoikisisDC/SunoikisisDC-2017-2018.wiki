@@ -22,14 +22,14 @@ This session will introduce students to the digital structuring of person-data f
  * Koenraad Verboven, Myriam Carlier and Jan Dumolyn, “A Short Manual to the Art of Prosopography”. in :  K.S.B. Keats-Rohan (ed.), _Prosopography Approaches and Applications: A Handbook_, Oxford, 2007, pp. 35-69. Available: 
 http://prosopography.modhist.ox.ac.uk/images/01%20Verboven%20pdf.pdf 
  * Diane Harris Cline, "Six Degrees of Alexander: Social Network Analysis as a Tool for Ancient History." Ancient History Bulletin 26, 2012, pp. 59‐69. Available: http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf
+- Bradley, J. (2016), Factoids: A site that introduces Factoid Prosopography. King’s College London. Available: <http://factoid-dighum.kcl.ac.uk/>
 - PIR online - http://pir.bbaw.de/
 - Trismegistos People - http://www.trismegistos.org/nam/list_all.php
 - SNAP:DRGN Cookbook (G. Bodard, H. Cayless, M. Depauw, L. Isaksen, F. Lawrence, S. Rahtz 2014). Available - http://snapdrgn.net/cookbook (cf. [How to find people in SNAP](https://snapdrgn.net/archives/380))
 - TEI Personography module -  http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ND.html#NDPERSE
 - Romans1by1 - http://epdb.romans1by1.com/
 - Nomisma SPRQL Examples - http://nomisma.org/documentation/sparql
- * [About Factoid Prosopography](http://factoid-dighum.kcl.ac.uk/) (King's College London, Department of Digital Humanities)
- * [Prosopography definition](http://prosopography.modhist.ox.ac.uk/prosopdefinition.htm) (Oxford University, Modern History Research Unit)
+- [Prosopography definition](http://prosopography.modhist.ox.ac.uk/prosopdefinition.htm) (Oxford University, Modern History Research Unit)
 
 ### Essay title
 
