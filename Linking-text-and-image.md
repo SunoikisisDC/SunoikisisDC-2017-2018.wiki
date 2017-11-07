@@ -12,13 +12,13 @@
 
 This session will introduce some of the reasons for reading text and visual or physical materials together, including the fact that texts are generally written/inscribed on 3-dimensional objects. We will discuss some of the digital methods that can help with associating text and image, and give a practical demonstration of image annotation tools enabling the mark-up of parts of images, that can then be cited and associated with text and other structured data.
 
-1. Intro (SS)
-1. What is a text? (GB)
-1. Illustrators and photographers (CMR)
-1. Image annotation environments (SS)
-1. Photography and the Internet (CMR)
-1. What is an edition? (GB)
-1. Exercise: image annotation tools (SS)
+1. Introduction
+1. What is a text?
+1. Illustrators and photographers 
+1. Image annotation environments 
+1. Photography and the Internet 
+1. What is an edition? 
+1. Exercise: image annotation tools
 
 ### Seminar reading
 
@@ -27,10 +27,15 @@ This session will introduce some of the reasons for reading text and visual or p
 
 ### Other resources
 
- * [Recogito](http://recogito.pelagios.org/)
  * [Perseids](http://sites.tufts.edu/perseids/)
+ * [Recogito](http://recogito.pelagios.org/)
  * [Digital Resource for Palaeography](http://www.digipal.eu/)
+ * [Archetype] (http://archetype.ink/)
  * [Chinese Text Project](http://ctext.org/)
+ * [Text Image Link Editor](https://wiki.de.dariah.eu/display/TextGrid/Text+Image+Link+Editor)
+ * [Text-Image Linking Environment (TILE)](http://mith.umd.edu/tile/index.html) 
+ * [The UVic Image Markup Tool](https://tapor.uvic.ca/~mholmes/image_markup/index.php)
+ * [Annotorious](http://annotorious.github.io/about.html)
 
 ### Essay title
 
@@ -38,4 +43,13 @@ Discuss the elements that make a presentation of an inscription valuable. Compar
 
 ### Exercise
 
-...
+Try out at least two of the follow image annotation environments:
+Perseids
+Recogito
+Archetype (DigiPal)
+
+Any other tools mentioned or that you come across would also be useful.
+
+* Part one: keep an account and prepare to discuss the different features that each tool allows you to annotate, and what ideas of text and image these reflect.
+
+* Part two: try to export your annotation data from both environments. What formats are supported? What could you do with this data? What features are reflected in the exported data? What other tools could you import it into? How might you transform and otherwise use this exported data?
