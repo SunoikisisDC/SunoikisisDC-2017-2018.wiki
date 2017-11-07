@@ -11,7 +11,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 7. Nov 2. [Data transformation with python and regular expressions](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Data-transformation-with-python-and-regular-expressions) (Matteo Romanello, Simona Stoyanova)
 8. Nov 9. [Linking text and image](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Linking-text-and-image) (Charlotte Roueché, Simona Stoyanova, Gabriel Bodard)
 9. Nov 16. [Prosopography and linked person-data](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Prosopography-and-linked-person-data) (Gabriel Bodard, Rada Varga)
-10. Nov 23. [3D scanning and imaging](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-scanning-and-imaging) (Graeme Earl, Simon Trafford, Valeria Vitale)
+10. Nov 23. [3D scanning and imaging](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-scanning-and-imaging) (Graeme Earl, Valeria Vitale)
 11. Nov 30. [3D modelling and design](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-modelling-and-design) (Tom Flynn, Valeria Vitale)
 12. Dec 7. [3D printing](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-printing) (Gabriel Bodard, Philip Carter, Tyler Jo Smith)
 13. Dec 14. [Network analysis and visualisation](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Network-analysis-and-visualisation) (Yanne Broux, Ryan Horne)
