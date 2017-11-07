@@ -39,7 +39,8 @@ This session will introduce some of the reasons for reading text and visual or p
 
 ### Essay title
 
-Discuss the elements that make a presentation of an inscription valuable. Compare at least two publications and consider the nature of the objects, the medium, and the audiences.
+Explore the tension between the functions of text and image. How should we evaluate, and present, the evidence from either? Discuss the elements that make a presentation of an inscription valuable. Compare at least two publications and consider the nature of the objects, the medium, and the audiences. 
+
 
 ### Exercise
 
