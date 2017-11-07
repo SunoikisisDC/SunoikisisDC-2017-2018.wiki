@@ -30,7 +30,7 @@ This session will introduce some of the reasons for reading text and visual or p
  * [Perseids](http://sites.tufts.edu/perseids/)
  * [Recogito](http://recogito.pelagios.org/)
  * [Digital Resource for Palaeography](http://www.digipal.eu/)
- * [Archetype] (http://archetype.ink/)
+ * [Archetype](http://archetype.ink/)
  * [Chinese Text Project](http://ctext.org/)
  * [Text Image Link Editor](https://wiki.de.dariah.eu/display/TextGrid/Text+Image+Link+Editor)
  * [Text-Image Linking Environment (TILE)](http://mith.umd.edu/tile/index.html) 
