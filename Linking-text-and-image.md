@@ -45,9 +45,9 @@ Explore the tension between the functions of text and image. How should we evalu
 ### Exercise
 
 Try out at least two of the follow image annotation environments:
-Perseids
-Recogito
-Archetype (DigiPal)
+* Perseids
+* Recogito
+* Archetype (DigiPal)
 
 Any other tools mentioned or that you come across would also be useful.
 
