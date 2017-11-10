@@ -2,7 +2,7 @@
 
 **Session 10: 3D scanning and imaging**
 
-**Convenors**: Graeme Earl (King's College London), Simon Trafford, Valeria Vitale (University of London)
+**Convenors**: Graeme Earl (King's College London), Valeria Vitale (University of London)
 
 **YouTube link**: https://youtu.be/NZK1yoXdAVY
 
@@ -18,7 +18,8 @@ This class will introduce 3D imaging, i.e. the process of creating three dimensi
 
 ### Other resources
 
-...
+* Romeo, E., & Rudiero, R. (2013). Ruins and urban context: analysis towards conservation and enhancement. ISPRS ANNALS OF THE PHOTOGRAMMETRY, REMOTE SENSING AND SPATIAL INFORMATION SCIENCES, 40, 531-535. Available: http://porto.polito.it/2516287/1/isprsarchives_XL_5_W2_531_2013.pdf
+* Wulff, R., Sedlazeck, A., & Koch, R. (2009). 3d reconstruction of archaeological trenches from photographs. In 2nd Scientific Computing and Cultural Heritage workshop (SCCH09), Heidelberg, Germany, November (pp. 16-18). Available: https://www.geomar.de/fileadmin/personal/fb2/mg/ajordt/3d_rec_from_photographs.pdf
 
 ### Essay title
 
