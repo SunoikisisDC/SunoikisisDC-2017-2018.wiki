@@ -14,8 +14,8 @@ This session will introduce students to the digital structuring of person-data f
 
 1. Prosopographical sources
 1. Prosopographical data formats
-1. Demonstration of Romans1by1 and Trismegistos People (and exercise 1)
-1. Demonstration of SNAP:DRGN using Sparql (and exercise 2)
+1. Demonstration of Romans1by1 and Trismegistos People
+1. Demonstration of SNAP:DRGN using Sparql (and exercise)
 
 ### Seminar reading
 
