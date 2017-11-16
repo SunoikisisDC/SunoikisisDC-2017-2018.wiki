@@ -44,7 +44,16 @@ Compare traditional print prosopographical and onomastic corpora (such as PIR, P
 
 #### Example Sparql queries
 
-1)
+(1) Give me all triples where SNAP person 1 (PIR² P 156) is the subject node:
+
+    PREFIX prov: <http://www.w3.org/ns/prov#>
+    SELECT ?orig ?p ?o
+    WHERE {
+     <http://data.snapdrgn.net/person/1> prov:wasDerivedFrom ?orig .
+     ?orig ?p ?o
+    }
+
+(2) Give me a list of the first 1000 SNAP ids that are a merge of two deprecated ids (and what their originating ids are):
 
     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
     PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -58,7 +67,7 @@ Compare traditional print prosopographical and onomastic corpora (such as PIR, P
      ?old2 prov:wasDerivedFrom ?origin2 
     } LIMIT 1000
 
-2)
+(3) Give me a list of SNAP ids that are a merge of two deprecated ids, and the names of the old ids:
 
     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
     PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
