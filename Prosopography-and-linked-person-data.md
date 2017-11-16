@@ -36,7 +36,7 @@ This session will introduce students to the digital structuring of person-data f
 
 ### Essay title
 
-Compare the research questions one can ask of digital person databases (such as Trismegistos or Lexicon of Greek Personal Names) and traditional print prosopographical and onomastic corpora (such as PIR, PCBE, PLRE). How do the approaches to research on ancient persons differ in each case?
+Compare traditional print prosopographical and onomastic corpora (such as PIR, PCBE, PLRE) and person databases (such as Trismegistos or Lexicon of Greek Personal Names). What research questions one can ask, comparatively? How do the approaches to research on ancient persons differ in each case? 
 
 ### Exercise
 
