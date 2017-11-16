@@ -40,7 +40,7 @@ Compare traditional print prosopographical and onomastic corpora (such as PIR, P
 
 ### Exercise
 
-...
+Building on your practice with Nomisma SPARQL queries [three weeks ago](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Structuring,-querying-and-visualising-data), and on the sample queries below, try to extract meaningful information from the SNAP:DRGN triplestore, using the [SPARQL interface](https://snap.dighum.kcl.ac.uk/query/).
 
 #### Example Sparql queries
 
@@ -52,6 +52,8 @@ Compare traditional print prosopographical and onomastic corpora (such as PIR, P
      <http://data.snapdrgn.net/person/1> prov:wasDerivedFrom ?orig .
      ?orig ?p ?o
     }
+
+Repeat for person 10925 (= TM 380005) and 367918 (= LGPN V4-32697, Vol IV Παρμενέα 1), to get a good sample of SNAP RDF content.
 
 (2) Give me a list of the first 1000 SNAP ids that are a merge of two deprecated ids (and what their originating ids are):
 
