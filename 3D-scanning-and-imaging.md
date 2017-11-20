@@ -23,7 +23,7 @@ This class will introduce 3D imaging, i.e. the process of creating three dimensi
 
 ### Essay title
 
-...
+Compare at least two methods for digitizing heritage objects in 3D. Consider the principal pros and cons of each method, and discuss the contexts and types of artefact for which each method would be best suited.
 
 ### Exercise
 
