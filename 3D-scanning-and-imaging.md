@@ -15,7 +15,7 @@ This class will introduce 3D imaging, i.e. the process of creating three dimensi
 1. Intro (VV)
 1. Overview of digitization methods (GE)
 1. Case study of Mayan epigraphy (CP)
-1. Photograpmmetry tutorial and exercise (VV)
+1. Photogrammetry tutorial and exercise (VV)
 
 ### Seminar reading
 
