@@ -19,6 +19,7 @@ This class will introduce 3D modelling and, in particular, the process of creati
 
 ### Further reading
 
+* Earl, Graeme (2013) Modeling in archaeology: computer graphic and other digital pasts Perspectives on Science, 21, (2), pp. 226-244. Available: https://eprints.soton.ac.uk/204315/
 * Diane Favro (2012), “Se non è vero, è ben trovato (If Not True, It Is Well Conceived): Digital Immersive Reconstructions of Historical Environments.” Journal of the Society of Architectural Historians 71.3, pp. 273-77. Available:   http://www.jstor.org/stable/10.1525/jsah.2012.71.3.273
 * Denard, H., Salvatori, E., & Simi, M. “Learning by building in Second Life: reflections on interdisciplinary and international experiences” in Giovanni Vincenti & James Braman (eds) _Multi-User Virtual Environments for the Classroom: Practical Approaches to Teaching in Virtual Worlds_ (IGI Global, 2011), 134-158: http://eprints.adm.unipi.it/1219/1/LearningbyBuilding.pdf
 * Hermon, S. (2008). “Reasoning in 3D: a critical appraisal of the role of 3D modelling and virtual reconstructions in archaeology.” in _Beyond Illustration: 2D and 3D Technologies as Tools for Discovery in Archaeology,_ BAR International Series, 36-45. Available: http://archive1.village.virginia.edu/spw4s/Beyond/BAR/Hermon.pdf
