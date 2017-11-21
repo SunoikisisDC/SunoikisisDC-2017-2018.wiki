@@ -85,3 +85,23 @@ Repeat for person 10925 (= TM 380005) and 367918 (= LGPN V4-32697, Vol IV Παρ
      ?old2 prov:wasDerivedFrom ?origin2 .
      ?origin2 foaf:name ?name2
     } LIMIT 1000
+
+(4) Written in class…
+
+    PREFIX dc: <http://purl.org/dc/terms/>
+    PREFIX prov: <http://www.w3.org/ns/prov#>
+    PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+    PREFIX snap: <http://onto.snapdrgn.net/snap#>
+    SELECT ?new ?dataset1 ?name1 ?date1 ?dataset2 ?name2 ?date2 WHERE {
+     ?new dc:replaces ?old1 .
+     ?new dc:replaces ?old2 .
+    FILTER (?old1 != ?old2) .
+     ?old1 prov:wasDerivedFrom ?origin1 .
+     ?origin1 snap:associatedDate ?date1 ;
+      foaf:name ?name1 ;
+      dc:isPartOf ?dataset1 .
+     ?old2 prov:wasDerivedFrom ?origin2 .
+     ?origin2 snap:associatedDate ?date2 ;
+       foaf:name ?name2 ;
+       dc:isPartOf ?dataset2 
+    } LIMIT 1000
