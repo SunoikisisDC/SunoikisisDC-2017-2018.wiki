@@ -2,7 +2,7 @@
 
 **Session 10: 3D scanning and imaging**
 
-**Convenors**: Graeme Earl (King's College London), Christian Prager (Bonn), Valeria Vitale (University of London)
+**Convenors**: Graeme Earl (King's College London), Sven Gronemeyer (Bonn), Valeria Vitale (University of London)
 
 **YouTube link**: https://youtu.be/NZK1yoXdAVY
 
@@ -14,7 +14,7 @@ This class will introduce 3D imaging, i.e. the process of creating three dimensi
 
 1. Intro (VV)
 1. Overview of digitization methods (GE)
-1. Case study of Mayan epigraphy (CP)
+1. Case study of Mayan epigraphy (SG)
 1. Photogrammetry tutorial and exercise (VV)
 
 ### Seminar reading
