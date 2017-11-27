@@ -23,7 +23,7 @@
 * G. Fertig(ed.), _Social Networks, Political Institutions, and Rural Societies_ (Turnhout, 2015), 281–304
 * Graham, Shawn, and Giovanni Ruffini. 2007. “Network Analysis and Greco-Roman Prosopography.” In _Prosopography. Approaches and Applications. A Handbook._ Ed. by Katherine S.B. Keats-Rohan, 325–36. Prosopographica et Genealogica. Occasional Publications of the Unit for Prosopographical Research 13. Oxford: Oxford University Press.
 * Isaksen, Leif (2008). "The application of network analysis to ancient transport geography: A case study of Roman Baetica." _Digital Medievalist_ 4. Available: <http://www.digitalmedievalist.org/journal/4/isaksen/>
-* Claire Lemercier, “Formal Network Methods in History: Why and How?”
+* Claire Lemercier, “Formal Network Methods in History: Why and How?” Available: https://hal.archives-ouvertes.fr/halshs-00521527/document
 
 ### Essay title
 
