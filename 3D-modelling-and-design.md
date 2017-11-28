@@ -34,5 +34,8 @@ This class will introduce 3D modelling and, in particular, the process of creati
 ...
 
 ### Exercise
+Build a model of the Ekklesiasterion of the Temple of Isis in Pompeii using Sketchup Make, following the details and dimensions given in the handout attached. Upload the model on Sketchfab and annotate it, as shown during the class.
 
-...
+#### Preparation
+1. Download and install [Sketchup Make](http://www.sketchup.com/download/), selecting the options **“Educational Use”** and **“Sketchup Make”** which will allow you to download the software for free.
+2. Create a free account on [Sketchfab](https://sketchfab.com/feed) to upload your 3D model.
