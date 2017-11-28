@@ -2,7 +2,7 @@
 
 **Session 11: 3D modelling and design**
 
-**Convenors**: Tom Flynn (SketchFab), Valeria Vitale (University of London)
+**Convenors**: Graeme Earl (King's College London), Tom Flynn (SketchFab), Valeria Vitale (University of London)
 
 **YouTube link**: https://youtu.be/Q7DwW2SXhQQ
 
