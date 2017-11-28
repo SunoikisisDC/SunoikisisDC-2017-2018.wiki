@@ -25,13 +25,8 @@ This class will introduce 3D modelling and, in particular, the process of creati
 * Hermon, S. (2008). “Reasoning in 3D: a critical appraisal of the role of 3D modelling and virtual reconstructions in archaeology.” in _Beyond Illustration: 2D and 3D Technologies as Tools for Discovery in Archaeology,_ BAR International Series, 36-45. Available: http://archive1.village.virginia.edu/spw4s/Beyond/BAR/Hermon.pdf
 * Beacham et al., Theatron 3 Final Report: http://www.theatron3.cch.kcl.ac.uk/fileadmin/templates/main/THEATRON_Final_Report.pdf
 
-### Other resources
-
-...
-
 ### Essay title
-
-...
+Discuss, with reference to one case study, the importance of transparency and documentation in 3D modelling of cultural heritage artefacts.
 
 ### Exercise
 Build a model of the Ekklesiasterion of the Temple of Isis in Pompeii using Sketchup Make, following the details and dimensions given in the handout attached. Upload the model on Sketchfab and annotate it, as shown during the class.
@@ -39,3 +34,7 @@ Build a model of the Ekklesiasterion of the Temple of Isis in Pompeii using Sket
 #### Preparation
 1. Download and install [Sketchup Make](http://www.sketchup.com/download/), selecting the options **“Educational Use”** and **“Sketchup Make”** which will allow you to download the software for free.
 2. Create a free account on [Sketchfab](https://sketchfab.com/feed) to upload your 3D model.
+#### Instructions and additional materials
+* [Handout with step-by-step instructions](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout1_exercise.pdf)
+* [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
+* [Textures for the 3D modelling exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/blob/master/EkklesiasterionTextures%20COMPLETE.zip)
