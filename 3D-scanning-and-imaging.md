@@ -25,8 +25,10 @@ This class will introduce 3D imaging, i.e. the process of creating three dimensi
 ### Other resources
 
 * Barmpoutis, A., Bozia, E., Wagman, R.S. (2010). “A Novel Framework for 3D reconstruction and analysis of ancient inscriptions.” Journal of Machine Vision and Applications 21(6). 989-998. Available: http://www.digitalworlds.ufl.edu/angelos/publications.php?full=1&abstract=30
+* Campagnolo, A, Giacometti, A, MacDonald, L, Mahony, S, Terras, M and Gibson, A. 2016. "Cultural Heritage Destruction: Experiments with Parchment and Multispectral Imaging." In: Bodard, G & Romanello, M (eds.) _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_, Pp. 121–146. London: Ubiquity Press. Available: <http://dx.doi.org/10.5334/bat.h>
 * R. Kadobayashi et al. (2004), “Comparison and Evaluation of Laser Scanning and Photogrammetry and Their Combined Use for Digital Recording of Cultural Heritage.” _ISPRS Congress_, pp. 401-07. Available: http://www.cartesia.es/geodoc/isprs2004/comm5/papers/586.pdf
 * T. Schenk (2005), "Introduction to Photogrammetry." Available: http://libvolume3.xyz/civil/btech/semester7/photogrammetryandremotesensing/photogrammetry/photogrammetrynotes1.pdf
+* Tarte, S M. 2016. "Of Features and Models: A Reflexive Account of Interdisciplinarity across Image Processing, Papyrology, and Trauma Surgery." In: Bodard, G & Romanello, M (eds.) _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_, Pp. 103–120. London: Ubiquity Press. Available: <http://dx.doi.org/10.5334/bat.g>
 * Wulff, R., Sedlazeck, A., & Koch, R. (2009). "3d reconstruction of archaeological trenches from photographs." In _2nd Scientific Computing and Cultural Heritage workshop_ (SCCH09), Heidelberg, Germany, November (pp. 16-18). Available: https://www.geomar.de/fileadmin/personal/fb2/mg/ajordt/3d_rec_from_photographs.pdf
 
 ### Essay title
