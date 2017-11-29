@@ -6,7 +6,7 @@
 
 **YouTube link**: https://youtu.be/NZK1yoXdAVY
 
-**Slides**: tba
+**Slides**: [Photogrammetry Tips](https://github.com/valeriavitale/Sunoikisis3D/blob/master/Sunoikisis17_3Dimg.pdf)
 
 ### Outline
 
