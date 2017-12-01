@@ -10,7 +10,7 @@
 
 ### Outline
 
-...
+In this session we introduce some of the technical background to 3D printing for cultural heritage, including the research value of designing and printing 3D objects, some pedagogical possibilities for handling 3D objects (especially when originals are not available). We discuss some of the decisions that need to be made when choosing to 3D print an object or model, and offer a practical demonstration of editing and preparing a digital file for printing.
 
 ### Seminar reading
 
@@ -28,4 +28,4 @@
 
 ### Exercise
 
-...
+Using one of the objects you produced using photogrammetry or CAD in the last few weeks, prepare a file for 3D printing this object at a suitable scale. Pay attention to the surface of the object, the level plane, any supports needed, and so forth. Ask your local tutor for advice on software appropriate for local 3D printing facilities. (The CraftWare tool used in the demonstration will work for the CraftBot 3D printer at the Institute of Classical Studies. Other printers may have their own preferred tools and formats.)
