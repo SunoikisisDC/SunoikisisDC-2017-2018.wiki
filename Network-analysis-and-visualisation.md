@@ -18,6 +18,9 @@
 
 ### Other resources
 
+* Scheidel, Walter (2013). "The shape of the Roman world." Available: http://orbis.stanford.edu/assets/Scheidel_59.pdf
+* Miranda, Pedro J., Murilo S. Baptista, and Sandro E. de S. Pinto. "Analysis of communities in a mythological social network." arXiv preprint arXiv:1306.2537 (2013). Available: https://arxiv.org/pdf/1306.2537.pdf
+* Brughmans, Tom, and Matt Peeples. “Trends in Archaeological Network Research: A Bibliometric Analysis.” Journal of Historical Network Research; Vol 1 No 1 (2017): Inaugural Issue, 2017. https://doi.org/10.25517/jhnr.v1i1.10. https://jhnr.uni.lu/index.php/jhnr/article/view/10/5
 * Harris Cline, Diane (2012). "Six Degrees of Alexander: Social Network Analysis as a Tool for Ancient History." _Ancient History Bulletin_ 26, 59‐69. Available: <http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf>
 * Diane and Eric Cline, "Text Messages, Tablets, and Social Networks: The ‘Small World’ of the Amarna Letters", _There and Back Again - the Crossroads II. Proceedings of an International Conference Held in Prague, September 15-18, 2014_, 2015, 17–44.
 * G. Fertig(ed.), _Social Networks, Political Institutions, and Rural Societies_ (Turnhout, 2015), 281–304
