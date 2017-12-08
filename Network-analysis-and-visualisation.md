@@ -16,7 +16,7 @@
 
 ...
 
-### Other resources
+### Other reading
 
 * Scheidel, Walter (2013). "The shape of the Roman world." Available: http://orbis.stanford.edu/assets/Scheidel_59.pdf
 * Miranda, Pedro J., Murilo S. Baptista, and Sandro E. de S. Pinto. "Analysis of communities in a mythological social network." arXiv preprint arXiv:1306.2537 (2013). Available: https://arxiv.org/pdf/1306.2537.pdf
@@ -29,7 +29,10 @@
 * Claire Lemercier, “Formal Network Methods in History: Why and How?” Available: https://hal.archives-ouvertes.fr/halshs-00521527/document
 * Easley, David, and Jon Kleinberg. “Networks, Crowds, and Markets: Reasoning About a Highly Connected World,” 2010. https://www.cs.cornell.edu/home/kleinber/networks-book/, with the full download here: https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book.pdf. This book is a pretty excellent review of networks theory (with some game theory as well). 
 * Weingart, Scott. “Demystifying Networks, Parts I & II.” Journal of Digital Humanities 1, no. 1 (2011). http://journalofdigitalhumanities.org/1-1/demystifying-networks-by-scott-weingart/
-* Weingart, Scott. “Networks Demystified 8: When Networks Are Inappropriate.” the scottbot irregular, November 5, 2013. http://scottbot.net/networks-demystified-8-when-networks-are-inappropriate/ 
+* Weingart, Scott. “Networks Demystified 8: When Networks Are Inappropriate.” the scottbot irregular, November 5, 2013. http://scottbot.net/networks-demystified-8-when-networks-are-inappropriate/
+
+### Other resources
+
 * Journal of Historical Network Research:  https://jhnr.uni.lu/index.php/jhnr/index. (The first issue is free to access; hopefully the future ones will be as well.)
 * Trismegistos Networks. “Networks for Articles.” http://www.trismegistos.org/network/articles
 
