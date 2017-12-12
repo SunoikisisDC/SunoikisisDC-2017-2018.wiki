@@ -11,7 +11,7 @@
 ### Outline
 
 * Ryan Horne: Introduction to Networks and Gephi; Geography and Networks
-* Yanne Broux: Network Analysis and Historical Persons
+* Yanne Broux: Applications of network analysis: people, names, text dates, and editors
 
 ### Seminar reading
 
