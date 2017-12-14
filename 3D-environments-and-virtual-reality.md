@@ -2,7 +2,7 @@
 
 **Session 14: 3D environments and virtual reality**
 
-**Convenors**: Gabriel Bodard, Valeria Vitale (University of London), Matthew Nicholls (University of Reading), Tom Flynn (Sketchfab)
+**Convenors**: Valeria Vitale (University of London), Matthew Nicholls (University of Reading), Tom Flynn (Sketchfab)
 
 **YouTube link**: https://youtu.be/aj2BJW6cyac
 
