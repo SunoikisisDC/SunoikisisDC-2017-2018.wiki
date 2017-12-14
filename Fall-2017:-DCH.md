@@ -15,7 +15,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 11. Nov 30. [3D modelling and design](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-modelling-and-design) (Thomas Flynn, Graeme Earl, Valeria Vitale)
 12. Dec 7. [3D printing](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-printing) (Gabriel Bodard, Philip Carter, Tyler Jo Smith)
 13. Dec 14. [Network analysis and visualisation](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Network-analysis-and-visualisation) (Yanne Broux, Ryan Horne)
-14. Jan 11. [3D environments and virtual reality](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-environments-and-virtual-reality) (Gabriel Bodard, Matthew Nicholls, Valeria Vitale)
+14. Jan 11. [3D environments and virtual reality](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-environments-and-virtual-reality) (Tom Flynn, Matthew Nicholls, Valeria Vitale)
 
 ## Description
 
