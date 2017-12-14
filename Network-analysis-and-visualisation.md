@@ -6,7 +6,8 @@
 
 **YouTube link**: https://youtu.be/9-eE6BvSovo
 
-**Slides**: tba
+**Slides**: Yanne Broux, Applications of network analysis:
+http://docdro.id/Bp6ASnM
 
 ### Outline
 
