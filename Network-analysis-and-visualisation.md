@@ -42,7 +42,7 @@ http://docdro.id/Bp6ASnM
 ...
 
 ### Exercise
-1. Following the instructions below, download a graph file of your Facebook network, pop it into Gephi, and play around with some of it’s features:
+1. Following the instructions below, download a graph file of your Facebook network, pop it into Gephi, and play around with some of its features:
 https://persuasionradio.wordpress.com/2010/05/06/using-netvizz-gephi-to-analyze-a-facebook-network/ (the process is explained step-by-step in the embedded slideshow) 
 
 2. Martin Grandjean also has a great introduction to Gephi on his blog, with two data sets concerning Europe’s League of Nations in the 1920’s. Try to construct the networks as indicated:
