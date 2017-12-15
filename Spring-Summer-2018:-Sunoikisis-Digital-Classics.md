@@ -1,0 +1,19 @@
+All sessions Thursdays, 17:00–18:15 Central European Time (UTC+1)
+
+### Spring 2018 (January–March; chaired by Gabriel Bodard)
+
+NB: __draft__ programme
+
+1. January 25: Translation alignment (Maryam Foradi, Gabriel Bodard, Monica Berti, Franziska Näther)
+2. February 1: Collaborative editing/resources (Gabriel Bodard, Lucia Vannini, Emma Bridges)
+3. Feb 8: Markup 1 (Gabriel Bodard, Martina Filosa, Monica Berti)
+4. Feb 15: Text annotation (Chiara Palladino, Gabriel Bodard)
+5. Feb 22: Markup 2 (Gabriel Bodard, Simona Stoyanova, Lucia Vannini)
+6. Mar 1: Treebanking 1 (Polina Yordanova, Marja Vierros)
+7. Mar 8: Treebanking 2 (Francesco Mambrini, Dag Haug)
+8. Mar 15: Python 1/NER (Francesco Mambrini, Simona Stoyanova)
+9. Mar 22: Python 2/Lemmata+morphology (Matteo Romanello, Barbara McGillivray)
+
+### Summer 2018 (April–July; chaired by Monica Berti)
+
+* programme tbd
