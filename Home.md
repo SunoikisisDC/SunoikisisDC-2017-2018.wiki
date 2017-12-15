@@ -9,4 +9,4 @@
 
 * [Fall 2017: Sunoikisis DCH (led by Gabriel Bodard, Tom Elliott and Rada Varga)](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Fall-2017:-DCH)
 * [Fall 2017: Tufts Digital Classics Club (led by Chiara Palladino)](https://github.com/ChiaraPalladino/TuftsDCC/wiki)
-* Spring/Summer 2018: Sunoikisis Digital Classics (led by Monica Berti and Gabriel Bodard)
+* [Spring/Summer 2018: Sunoikisis Digital Classics](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Spring-Summer-2018:-Sunoikisis-Digital-Classics) (led by Monica Berti and Gabriel Bodard)
