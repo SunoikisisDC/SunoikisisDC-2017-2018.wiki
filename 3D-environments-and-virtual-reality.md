@@ -27,6 +27,7 @@ We will look at tools for easily and freely sharing 3D content online, including
  * Guidi, G., Russo, M., Angheleddu, D., & Zolese, P. (2012, September). A virtual connection between past and present: The digital revival of Cham's Architecture (Vietnam). In Virtual Systems and Multimedia (VSMM), 2012 18th International Conference on (pp. 361-368). IEEE. Available https://pdfs.semanticscholar.org/c20b/07513d2da7fd28c3f995ed381282206f7e0e.pdf
 * Zhou, F., Duh, H. B. L., & Billinghurst, M. (2008, September). Trends in augmented reality tracking, interaction and display: A review of ten years of ISMAR. In Proceedings of the 7th IEEE/ACM International Symposium on Mixed and Augmented Reality (pp. 193-202). IEEE Computer Society. Available https://ai2-s2-pdfs.s3.amazonaws.com/21e6/8e600eb6ae82c31700b3da293e236207bd19.pdf
  * Griffin, T., Giberson, J., Lee, S. H. M., Guttentag, D., Kandaurova, M., Sergueeva, K., & Dimanche, F. (2017). Virtual reality and implications for destination marketing. Available http://scholarworks.umass.edu/cgi/viewcontent.cgi?article=2103&context=ttra
+ * Noh, Z., Sunar, M. S., & Pan, Z. (2009, August). A review on augmented reality for virtual heritage system. In International Conference on Technologies for E-Learning and Digital Entertainment (pp. 50-61). Springer, Berlin, Heidelberg. Available https://ai2-s2-pdfs.s3.amazonaws.com/21e6/8e600eb6ae82c31700b3da293e236207bd19.pdf
 
 ### Other resources
 
