@@ -14,6 +14,8 @@ We will look at tools for easily and freely sharing 3D content online, including
 
 ### Seminar reading
 
+ * Gabellone, F. (2009). Ancient contexts and Virtual Reality: From reconstructive study to the construction of knowledge models. Journal of Cultural Heritage, 10, e112-e117. Available http://itlab.ibam.cnr.it/new_itlab/wp-content/uploads/2015/12/Ancient-contest.pdf
+ * Noh, Z., Sunar, M. S., & Pan, Z. (2009, August). A review on augmented reality for virtual heritage system. In International Conference on Technologies for E-Learning and Digital Entertainment (pp. 50-61). Springer, Berlin, Heidelberg. Available https://ai2-s2-pdfs.s3.amazonaws.com/21e6/8e600eb6ae82c31700b3da293e236207bd19.pdf
 
 #### Further readings
 
@@ -22,12 +24,9 @@ We will look at tools for easily and freely sharing 3D content online, including
  * Favro, D. (2006) In the eyes of the beholder: Virtual Reality Recreations and academia. Journal of Roman Archaeology Supplementary Series Number 61(2006): 321-334.
  * Fernández-Palacios, B. Jiménez, A. Rizzi, and F. Remondino. 'Etruscans in 3D - Surveying and 3D Modeling for a Better Access and Understanding of Heritage', Virtual Archaeology Review, vol. 4/no. 8, (2013), pp. 85-89 esp. sections 3 and 4: https://polipapers.upv.es/index.php/var/article/view/4324/4465
  * N. Michalaidou, Benefits and problems through the application of 3D technologies in archaeology: recording, visualisation, representation and reconstruction, Scientific Culture, 1, 3, 2015, pp37-45. 
-
- * Gabellone, F. (2009). Ancient contexts and Virtual Reality: From reconstructive study to the construction of knowledge models. Journal of Cultural Heritage, 10, e112-e117. Available http://itlab.ibam.cnr.it/new_itlab/wp-content/uploads/2015/12/Ancient-contest.pdf
  * Guidi, G., Russo, M., Angheleddu, D., & Zolese, P. (2012, September). A virtual connection between past and present: The digital revival of Cham's Architecture (Vietnam). In Virtual Systems and Multimedia (VSMM), 2012 18th International Conference on (pp. 361-368). IEEE. Available https://pdfs.semanticscholar.org/c20b/07513d2da7fd28c3f995ed381282206f7e0e.pdf
 * Zhou, F., Duh, H. B. L., & Billinghurst, M. (2008, September). Trends in augmented reality tracking, interaction and display: A review of ten years of ISMAR. In Proceedings of the 7th IEEE/ACM International Symposium on Mixed and Augmented Reality (pp. 193-202). IEEE Computer Society. Available https://ai2-s2-pdfs.s3.amazonaws.com/21e6/8e600eb6ae82c31700b3da293e236207bd19.pdf
  * Griffin, T., Giberson, J., Lee, S. H. M., Guttentag, D., Kandaurova, M., Sergueeva, K., & Dimanche, F. (2017). Virtual reality and implications for destination marketing. Available http://scholarworks.umass.edu/cgi/viewcontent.cgi?article=2103&context=ttra
- * Noh, Z., Sunar, M. S., & Pan, Z. (2009, August). A review on augmented reality for virtual heritage system. In International Conference on Technologies for E-Learning and Digital Entertainment (pp. 50-61). Springer, Berlin, Heidelberg. Available https://ai2-s2-pdfs.s3.amazonaws.com/21e6/8e600eb6ae82c31700b3da293e236207bd19.pdf
 
 ### Other resources
 
