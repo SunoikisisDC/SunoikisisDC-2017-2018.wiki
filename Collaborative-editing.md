@@ -1,6 +1,6 @@
 # Sunoikisis Digital Classics Spring/Summer 2018
 
-## Session 2: Collaborative editing
+## Session 2. Collaborative editing
 
 **Thursday Feb 1, 2018, 16h00-17h15 Greenwich Mean Time**
 
