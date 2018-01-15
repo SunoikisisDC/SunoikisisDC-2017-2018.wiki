@@ -1,6 +1,6 @@
 # Sunoikisis Digital Classics Spring/Summer 2018
 
-## Session 4. Translation alignment
+## Session 4. Text annotation
 
 **Thursday Feb 15, 2018, 16h00-17h15 Greenwich Mean Time**
 
