@@ -5,7 +5,7 @@ All sessions Thursdays, 17:00–18:15 Central European Time (UTC+1)
 NB: __draft__ programme
 
 1. [January 25: Translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Translation-alignment) (Maryam Foradi, Gabriel Bodard, Monica Berti, Franziska Naether)
-2. February 1: Collaborative editing/resources (Gabriel Bodard, Lucia Vannini, Emma Bridges)
+2. [February 1: Collaborative editing/resources](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Collaborative-editing) (Gabriel Bodard, Lucia Vannini, Emma Bridges)
 3. Feb 8: Markup 1 (Gabriel Bodard, Martina Filosa, Monica Berti)
 4. Feb 15: Text annotation (Chiara Palladino, Gabriel Bodard)
 5. Feb 22: Markup 2 (Gabriel Bodard, Simona Stoyanova, Lucia Vannini)
