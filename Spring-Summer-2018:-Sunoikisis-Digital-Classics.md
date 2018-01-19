@@ -22,7 +22,7 @@ NB: __draft__ programme
 2. April 19
 3. April 26
 4. May 3
-5. May 10: NO CLASS (recess)
+5. May 10: NO CLASS (recess in Leipzig)
 6. May 17
 7. May 24
 8. May 31
