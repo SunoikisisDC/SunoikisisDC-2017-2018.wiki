@@ -16,4 +16,18 @@ NB: __draft__ programme
 
 ### Summer 2018 (April–July; chaired by Monica Berti)
 
-* programme tbd
+NB: __draft__ programme
+
+1. April 12
+2. April 19
+3. April 26
+4. May 3
+5. May 10: NO CLASS (recess)
+6. May 17
+7. May 24
+8. May 31
+9. June 7
+10. June 14
+11. June 21
+12. June 28
+13. July 5
