@@ -18,7 +18,7 @@ NB: __draft__ programme
 
 NB: __draft__ programme
 
-1. April 12: Linked Ancient World Data (Hugh Cayless, Valeria Vitale)
+1. [April 12: Linked Ancient World Data](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Linked-Ancient-World-Data) (Hugh Cayless, Valeria Vitale)
 2. April 19
 3. April 26
 4. May 3
