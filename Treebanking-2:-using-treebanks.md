@@ -16,7 +16,7 @@ tba
 
 ### Seminar readings
 
-* tba
+* Dag Haug (2015). "Treebanks in historical linguistic research." In Carlotta Viti (ed.), _Perspectives on Historical Syntax_, Benjamins, 188-202. Preprint available: http://folk.uio.no/daghaug/historical-treebanks.pdf
 
 ### Other resources
 
