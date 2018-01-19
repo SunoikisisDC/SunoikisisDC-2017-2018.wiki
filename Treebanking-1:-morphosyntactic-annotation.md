@@ -16,7 +16,7 @@ tba
 
 ### Seminar readings
 
-* ...
+* Mambrini, F. (2016). "The Ancient Greek Dependency Treebank: Linguistic Annotation in a Teaching Environment." In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber_. London: Ubiquity Press. Available: https://doi.org/10.5334/bat.f
 
 ### Other resources
 
