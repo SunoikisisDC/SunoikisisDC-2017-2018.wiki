@@ -2,7 +2,7 @@
 
 ## Session 1. Linked Ancient World Data
 
-**Thursday April 12, 2018, 17h00-18h15 CET**
+**Thursday April 12, 2018, 17h00-18h15 CEST**
 
 **Convenors**: Hugh Cayless (Duke University), Valeria Vitale (Institute of Classical Studies)
 
