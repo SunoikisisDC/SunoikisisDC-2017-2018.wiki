@@ -4,7 +4,7 @@
 
 **Thursday January 25, 2018, 16h00-17h15 Greenwich Mean Time**
 
-**Convenors**: Maryam Foradi (Leipzig), Gabriel Bodard (Institute of Classical Studies)
+**Convenors**: Maryam Foradi, Tariq Yousef (Leipzig), Gabriel Bodard (Institute of Classical Studies)
 
 **YouTube link**: tba
 
