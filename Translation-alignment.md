@@ -12,7 +12,12 @@
 
 ### Description
 
-tba
+1. Translation: Definition, Theories, Semantics; translation of Hafez
+1. Computer aided translation: presenting software, translation memories and its application for translators
+1. Machine translation and word alignment
+1. Presenting Ugarit
+1. Presenting Perseids
+1. Presenting Hafez dynamic lexicon and exercise
 
 ### Seminar readings
 
@@ -33,4 +38,10 @@ tba
 
 ### Exercise
 
-tba
+##### exercise 1
+
+* Take a passage of Greek or Latin (5-10 lines) and align it to the English (or other modern) translation. Think about the problems with alignment discussed in this session, including granularity, untranslated words and glosses, differences in grammar, and report on how useful this process was in analysing the nature, intent, and accuracy of the translation.
+
+##### exercise 2 (optional)
+
+* ...
