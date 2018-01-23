@@ -33,7 +33,7 @@ on the First Homily of Gregory of Nazianzus." _Journal of Data Mining and Digita
 
 ### Essay title
 
-tba
+With reference to a particular ancient/modern language pair, discuss the value of digital translation alignment for (a) pedagogy and language learning, and (b) literary or linguistic analysis of texts.
 
 ### Exercise
 
