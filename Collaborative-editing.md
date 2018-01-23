@@ -27,8 +27,8 @@ In ths session we shall discuss collaborative editing in the production of digit
 * Graham, S (2015). ‘Mapping the structure of the archaeological web.’ _Internet Archaeology_ 39. Available: http://intarch.ac.uk/journal/issue39/1/graham.html#7
 * Jones, L and R Nevell (2016). ‘Plagued by doubt and misinformation: the need for evidence-based use of historical disease images’, _The Lancet: Infectious Diseases_ 16. Available: https://www.sciencedirect.com/science/article/pii/S1473309916301190 [PAYWALLED]
 * Shyong, T. K. L., Uduwage, A., Dong, Z., Sen, S., Musicant, D.R., Terveen, L. and Riedl, J. (2011). ‘WP:Clubhouse? An exploration of Wikipedia’s gender imbalance.’ _WikiSym ’11: Proceedings of the 7th International Symposium on Wikis and Open Collaboration_. Available: https://dl.acm.org/citation.cfm?doid=2038558.2038560 [PAYWALLED]
-* Joshua D. Sosin (2010). "Digital Papyrology." _Congress of the International Association of Papyrologists_, 19 August 2010, Geneva. Available: http://www.stoa.org/archives/1263
-* Terras, M. 2016. "Crowdsourcing in the Digital Humanities." In _New Companion to Digital Humanities_, edited by S. Schreibman, R. Siemens, and J. Unsworth, 420-438. Chichester: Wiley Blackwell. Pre-proof available: <http://discovery.ucl.ac.uk/1447269/1/
+* Sosin, J. D. (2010). "Digital Papyrology." _Congress of the International Association of Papyrologists_, 19 August 2010, Geneva. Available: http://www.stoa.org/archives/1263
+* Terras, M. 2016. "Crowdsourcing in the Digital Humanities." In _New Companion to Digital Humanities_, edited by S. Schreibman, R. Siemens, and J. Unsworth, 420-438. Chichester: Wiley Blackwell. Pre-proof available: http://discovery.ucl.ac.uk/1447269/1/
 * Wagner, C.; Garcia, D.; Jadidi, M.; Strohmaier, M. (2015). "It's a Man's Wikipedia? Assessing Gender Inequality in an Online Encyclopedia." _International AAAI Conference on Web and Social Media, North America, apr. 2015_. Available: https://www.aaai.org/ocs/index.php/ICWSM/ICWSM15/paper/view/10585
 
 ### Essay title
