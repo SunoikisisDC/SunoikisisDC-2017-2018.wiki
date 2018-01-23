@@ -36,7 +36,9 @@ on the First Homily of Gregory of Nazianzus." _Journal of Data Mining and Digita
 This seminar assumes that you already have some familiarity with:
 
 a) Persian language and Early New Persian language
+
 b) Hafez
+
 c) Sufism
 
 ### Essay title
