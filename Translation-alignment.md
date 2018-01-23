@@ -31,6 +31,14 @@ on the First Homily of Gregory of Nazianzus." _Journal of Data Mining and Digita
 * Lucia Cocci (2009), "CAT Tools for Beginners." _Translation Journal._ Available: http://translationjournal.net/journal/50caten.htm
 * Rada Mihalcea & Ted Pedersen (2003). "An Evaluation Exercise for Word Alignment." _Proceedings of the HLT-NAACL 2003 Workshop on Building and Using Parallel Texts,_ 1–10. Available: http://www.aclweb.org/anthology/W03-0301
 
+### Prerequisite
+
+This seminar assumes that you already have some familiarity with:
+
+a) Persian language and Early New Persian language
+b) Hafez
+c) Sufism
+
 ### Essay title
 
 tba
