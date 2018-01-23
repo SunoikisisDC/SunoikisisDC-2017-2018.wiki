@@ -17,6 +17,7 @@ tba
 ### Seminar readings
 
 * Dag Haug (2015). "Treebanks in historical linguistic research." In Carlotta Viti (ed.), _Perspectives on Historical Syntax_, Benjamins, 188-202. Preprint available: http://folk.uio.no/daghaug/historical-treebanks.pdf
+* D. Neel Smith (2016). "Morphological Analysis of Historical Languages." _Bulletin of the Institute of Classical Studies_ 59-2, pp. 89-102. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12040.x/epdf
 
 ### Other resources
 
