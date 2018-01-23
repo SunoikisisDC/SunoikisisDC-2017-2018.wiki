@@ -43,6 +43,8 @@ With particular reference to this useful guideline for authoring Wikipedia pages
 
 **Either** create a new page on a topic of classical interest (see suggestions below), **or** try to improve an existing page that is marked as a "stub" or has significant problems identified on the talk page, paying attention to Wikipedia's rules and practices. We will discuss issues in the seminar, and keep an eye on your page over the next few weeks to see how the Wikipedia community interacts with it (if at all).
 
+If you don't already have a Wikipedia account you can find instructions on how to create one [here](https://en.wikipedia.org/wiki/Wikipedia:Why_create_an_account%3F).
+
 Some suggested pages to work with:
 
 1. [WCC listing of biographies of women classicists that need creating or improving](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Aims) — note that some pages in the "to add" section may have been added since the list was compiled (those where the link is still in red have yet to be created). Items with names in brackets beside them have been claimed, so are probably being worked on already.
