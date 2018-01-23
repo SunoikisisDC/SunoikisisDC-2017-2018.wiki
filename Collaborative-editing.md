@@ -16,12 +16,12 @@ In ths session we shall discuss collaborative editing in the production of digit
 
 ### Seminar readings
 
+* Blackwell, C., and Martin, T. 2009. "Technology, Collaboration, and Undergraduate Research". In _Changing the Center of Gravity: Transforming Classical Studies Through Cyberinfrastructure_, edited by G. Crane and M. Terras. _Digital Humanities Quarterly_ 3 (1). Available: <http://www.digitalhumanities.org/dhq/vol/3/1/000024/000024.html> 
 * Brusuelas, J. 2016. "Engaging Greek: Ancient Lives." In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber._ London: Ubiquity Press. Pp. 187–204. Available: <https://doi.org/10.5334/bat.k>
 
 ### Other resources
 
 * Almas, B., and M.-C. Beaulieu. 2016. "The Perseids Platform: Scholarship for all!" In Bodard-Romanello 2016, 171-186. Available: <https://doi.org/10.5334/bat.j>
-* Blackwell, C., and Martin, T. 2009. "Technology, Collaboration, and Undergraduate Research". In _Changing the Center of Gravity: Transforming Classical Studies Through Cyberinfrastructure_, edited by G. Crane and M. Terras. _Digital Humanities Quarterly_ 3 (1). Available: <http://www.digitalhumanities.org/dhq/vol/3/1/000024/000024.html> 
 * Bodard G. & Juan Garcés (2009), "Open Source Critical Editions: A Rationale." In Deegan & Sutherland, _Text Editing, Print, and the Digital World_, Ashgate Press. Pp. 84-98. Available: <http://www.stoa.org/wordpress/wp-content/uploads/2010/09/Bodard-Garces_2009_Open-source-digital-editions.pdf>
 * Dunn, S., and Hedges, M. 2012. _Crowd-Sourcing Scoping Study: Engaging the Crowd with Humanities Research._ Swindon, UK: Arts and Humanities Research Council. Available: <http://crowds.cerch.kcl.ac.uk/wp-content/uploads/2012/12/Crowdsourcing-connected-communities.pdf>
 * Graham, S (2015). ‘Mapping the structure of the archaeological web.’ _Internet Archaeology_ 39. Available: http://intarch.ac.uk/journal/issue39/1/graham.html#7
