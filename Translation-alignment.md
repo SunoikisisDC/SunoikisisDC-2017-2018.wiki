@@ -31,16 +31,6 @@ on the First Homily of Gregory of Nazianzus." _Journal of Data Mining and Digita
 * Lucia Cocci (2009), "CAT Tools for Beginners." _Translation Journal._ Available: http://translationjournal.net/journal/50caten.htm
 * Rada Mihalcea & Ted Pedersen (2003). "An Evaluation Exercise for Word Alignment." _Proceedings of the HLT-NAACL 2003 Workshop on Building and Using Parallel Texts,_ 1–10. Available: http://www.aclweb.org/anthology/W03-0301
 
-### Prerequisite
-
-This seminar assumes that you already have some familiarity with:
-
-a) Persian language and Early New Persian language
-
-b) Hafez
-
-c) Sufism
-
 ### Essay title
 
 tba
@@ -55,3 +45,9 @@ tba
 
 * Use this [link](http://ugarit.ialigner.com/text.php?id=24985) to find the aligned English translation of Hafez and the Latin translation of the same poem. Align the Persian and Latin translation with the help of English alignment. Think about the meaning and part-of-speeches and compare the source and target text. What is the used translation strategy? Name the Persian grammatical features you have observed by doing this exercise.
 You can find the PDF file of the Latin translation [here](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/1st%20Session%20-%20Translation%20Alignment/Hafez-FirstPoem.pdf)
+
+It may help with this exercise if you already have some familiarity with:
+
+1. Persian language and Early New Persian language
+2. Hafez
+3. Sufism
