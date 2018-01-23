@@ -12,7 +12,7 @@
 
 ### Description
 
-tba
+In ths session we shall discuss collaborative editing in the production of digital classical texts, under three main headings: (1) issues around synchronous and asynchronous collaboration, credit and attribution, and licensing of editions for transformative use; (2) crowd-sourcing, "community-sourcing," and the pedagogical value of student work in academic resource creation; (3) academic issues around editing Wikipedia, the community and the audience, efforts to improve representation in the world of the Wiki.
 
 ### Seminar readings
 
