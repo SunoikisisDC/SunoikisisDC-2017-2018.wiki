@@ -13,10 +13,11 @@
 ### Description
 
 1. Translation: history, definition and theories
-1. Computer aided translation: presenting software, translation memories and its application for translators
+1. Computer-aided translation: presenting software, translation memories and its application for translators
 1. Machine translation and word alignment
 1. Presenting Ugarit
 1. Presenting Perseids
+1. Using translation alignment in research and language pedagogy
 1. Translating Hafez
 1. Presenting Hafez dynamic lexicon and exercise
 
@@ -49,6 +50,6 @@ You can find the PDF file of the Latin translation [here](https://github.com/Sun
 
 It may help with this exercise if you already have some familiarity with:
 
-1. Persian language and Early New Persian language
-2. Hafez
-3. Sufism
+1. [Persian language and Early New Persian language](http://www.iranicaonline.org/articles/persian-language-1-early-new-persian)
+2. [Hafez](http://www.iranicaonline.org/articles/hafez-i)
+3. [Sufism](https://www.britannica.com/topic/Sufism)
