@@ -43,4 +43,4 @@ tba
 
 ##### exercise 2 (optional)
 
-* ...
+* Use this link (http://ugarit.ialigner.com/text.php?id=24985) to find the aligned English translation of Hafez and the Latin translation of the same poem. Align the Persian and Latin translation with the help of English alignment. Think about the meaning and part-of-speeches and compare the source and target text. What is the used translation strategy? Name the Persian grammatical features you have observed by doing this exercise.
