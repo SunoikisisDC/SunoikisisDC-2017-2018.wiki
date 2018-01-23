@@ -27,6 +27,7 @@ tba
 * Jones, L and R Nevell (2016). ‘Plagued by doubt and misinformation: the need for evidence-based use of historical disease images’, _The Lancet: Infectious Diseases_ 16. Available: https://www.sciencedirect.com/science/article/pii/S1473309916301190 [PAYWALLED]
 * Shyong, T. K. L., Uduwage, A., Dong, Z., Sen, S., Musicant, D.R., Terveen, L. and Riedl, J. (2011). ‘WP:Clubhouse? An exploration of Wikipedia’s gender imbalance.’ _WikiSym ’11: Proceedings of the 7th International Symposium on Wikis and Open Collaboration_. Available: https://dl.acm.org/citation.cfm?doid=2038558.2038560 [PAYWALLED]
 * Joshua D. Sosin (2010). "Digital Papyrology." _Congress of the International Association of Papyrologists_, 19 August 2010, Geneva. Available: http://www.stoa.org/archives/1263
+* Wagner, C.; Garcia, D.; Jadidi, M.; Strohmaier, M. (2015). "It's a Man's Wikipedia? Assessing Gender Inequality in an Online Encyclopedia." _International AAAI Conference on Web and Social Media, North America, apr. 2015_. Available: https://www.aaai.org/ocs/index.php/ICWSM/ICWSM15/paper/view/10585
 
 ### Essay title
 
@@ -34,4 +35,14 @@ tba
 
 ### Exercise
 
+With particular reference to this useful guideline for authoring Wikipedia pages:
+
 * Logan DW, Sandal M, Gardner PP, Manske M, Bateman A (2010). ‘Ten Simple Rules for Editing Wikipedia.’ _PLoS Computational Biology_ 6(9). Available: http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000941
+
+**Either** create a new page on a topic of classical interest (see suggestions below), **or** try to improve an existing page that is marked as a "stub" or has significant problems identified on the talk page, paying attention to Wikipedia's rules and practices. We will discuss issues in the seminar, and keep an eye on your page over the next few weeks to see how the Wikipedia community interacts with it (if at all).
+
+Some suggested pages to work with:
+
+1. [WCC listing of biographies of women classicists that need creating or improving](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Aims) — note that some pages in the "to add" section may have been added since the list was compiled. Items with names in brackets beside them have been claimed, so are probably be worked on already.
+2. Lists of sub pages on: [Greek mythology](https://en.wikipedia.org/wiki/Category:Greek_mythology_stubs); [Ancient Roman mythology](https://en.wikipedia.org/wiki/Category:Ancient_Roman_mythology_stubs); [Ancient Greece](https://en.wikipedia.org/wiki/Category:Ancient_Greece_stubs); [Ancient Rome](https://en.wikipedia.org/wiki/Category:Ancient_Rome_stubs); Ancient Greek writers](https://en.wikipedia.org/wiki/Category:Ancient_Greek_writer_stubs) etc.
+3. Pages with problems (look at the **talk** pages): tba
