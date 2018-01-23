@@ -12,11 +12,12 @@
 
 ### Description
 
-1. Translation: Definition, Theories, Semantics; translation of Hafez
+1. Translation: history, definition and theories
 1. Computer aided translation: presenting software, translation memories and its application for translators
 1. Machine translation and word alignment
 1. Presenting Ugarit
 1. Presenting Perseids
+1. Translating Hafez
 1. Presenting Hafez dynamic lexicon and exercise
 
 ### Seminar readings
