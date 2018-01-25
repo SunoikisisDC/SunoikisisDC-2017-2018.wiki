@@ -41,7 +41,7 @@ With reference to a particular ancient/modern language pair, discuss the value o
 
 ##### exercise 1
 
-* Take a passage of Greek or Latin (5-10 lines) and align it to the English (or other modern) translation. Think about the problems with alignment discussed in this session, including granularity, untranslated words and glosses, differences in grammar, and report on how useful this process was in analysing the nature, intent, and accuracy of the translation.
+* Take a passage of Greek or Latin (5-10 lines) and align it to the English (or other modern) translation using the **[Perseids text alignment tool](http://sites.tufts.edu/perseids/)**. Think about the problems with alignment discussed in this session, including granularity, untranslated words and glosses, differences in grammar, and report on how useful this process was in analysing the nature, intent, and accuracy of the translation.
 
 ##### exercise 2 (optional)
 
