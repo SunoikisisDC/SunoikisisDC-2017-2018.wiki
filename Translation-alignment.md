@@ -6,7 +6,7 @@
 
 **Convenors**: Maryam Foradi, Tariq Yousef (Leipzig), Saman Rezaie (Tehran), Gabriel Bodard (Institute of Classical Studies)
 
-**YouTube link**: https://youtu.be/pc7BQ0T6wMw
+**YouTube link**: (first part) https://youtu.be/pc7BQ0T6wMw ; (second part) https://youtu.be/-jMAh2ANmwc
 
 **Slides**: tba
 
