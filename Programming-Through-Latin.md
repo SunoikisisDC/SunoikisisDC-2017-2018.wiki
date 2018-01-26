@@ -4,7 +4,7 @@
 
 **Thursday May 31, 2018, 17h00-18h15 CEST**
 
-**Convenors**: Eleni Bozia and Angelos Barmpoutis (University of Florida
+**Convenors**: Eleni Bozia and Angelos Barmpoutis (University of Florida)
 
 **YouTube link**: tba
 
