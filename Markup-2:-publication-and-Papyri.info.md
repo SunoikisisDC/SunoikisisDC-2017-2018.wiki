@@ -32,7 +32,7 @@ tba
 * Julia Flanders & Charlotte Roueché, 'Introduction for Epigraphers', online at http://www.stoa.org/epidoc/gl/latest/intro-eps.html
 * Silvia Orlandi, Raffaella Santucci, Vittore Casarosa, Pietro Maria Liuzzo (eds.), Information Technologies for Epigraphy and Cultural Heritage. Proceedings of the first EAGLE International Conference, Rome, 2014. On line at: http://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf
 * Charlotte Roueché, 'Digitizing Inscribed Texts', in Text Editing, Print and the Digital World (Ashgate, 2008) pp. 159–168.
-* Joshua D. Sosin, 'Digital Papyrology', Congress of the International Association of Papyrologists, 19 August 2010, Geneva. Available: http://www.stoa.org/archives/1263 (accessed 2011-01-06)
+* Joshua D. Sosin, 'Digital Papyrology', Congress of the International Association of Papyrologists, 19 August 2010, Geneva. Available: http://www.stoa.org/archives/1263 (accessed 2018-01-26)
 * Charlotte Tupman, 'Contextual epigraphy and XML: digital publication and its application to the study of inscribed funerary monuments', in (eds. Bodard & Mahony) Digital Research in the Study of Classical Antiquity (Ashgate, 2010), pp. 73–86.
 * Daniel A. Werning (2016), 'Towards guidelines for TEI encoding of text artefacts in Egyptology'. In Monica Berti (ed.), Epigraphy Edit-a-thon. Editing chronological and geographic data in ancient inscriptions. Leipzig, April 20-22, 2016.
 
