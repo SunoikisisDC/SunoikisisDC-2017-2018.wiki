@@ -1,4 +1,29 @@
-# June 7: Mastering Greek and Latin words and phrases with Sophocles' Aiax as a digital corpus
-Neven Jovanović (nevenjovanovic), Department of Classical Philology, Faculty of Humanities and Social Sciences, University of Zagreb; [orcid.org/0000-0002-9119-399X](http://orcid.org/0000-0002-9119-399X)
+# Sunoikisis Digital Classics Spring/Summer 2018
 
-TBA
+## Session 8. Mastering Greek and Latin words and phrases with Sophocles' Aiax as a digital corpus
+
+**Thursday June 7, 2018, 17h00-18h15 CEST**
+
+**Convenors**: Neven Jovanović (University of Zagreb)
+
+**YouTube link**: tba
+
+**Slides**: tba
+
+### Description
+
+tba
+
+### Seminar readings
+
+* tba
+
+### Other resources
+
+### Essay title
+
+tba
+
+### Exercise
+
+tba
