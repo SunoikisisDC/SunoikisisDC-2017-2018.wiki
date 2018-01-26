@@ -12,7 +12,7 @@
 
 ### Description
 
-tba
+This session will introduce the concept of scholarly annotation: adding information or commentary, internally or externally to a text, including examples from XML-tagging of names and places, the use of tools such as Perseids and Recogito. We shall discuss the new W3 standard for Web Annotations, and some tools for the creation and re-use of scholarly annotations.
 
 ### Seminar readings
 
@@ -26,7 +26,7 @@ tba
 
 ### Essay title
 
-tba
+* Look at two different approaches to scholarly annotation of texts, and compare the tools and their functionality. Discuss how these differences reflect the different agendas of the teams and projects that created them, and what shortcomings might be addressed by different design approaches. Does specific functionality suffer from the more generic approach?
 
 ### Exercise
 
