@@ -25,7 +25,7 @@ NB: __draft__ programme
 5. May 10: NO CLASS (recess in Leipzig)
 6. May 17
 7. May 24
-8. May 31
+8. [May 31: Programming Through Latin](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Programming-Through-Latin) (Eleni Bozia and Angelos Barmpoutis)
 9. [June 7: Mastering Greek and Latin words and phrases with Sophocles' Aiax as a digital corpus](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Mastering-Greek-Latin-words-phrases) (Neven Jovanović)
 10. June 14
 11. June 21
