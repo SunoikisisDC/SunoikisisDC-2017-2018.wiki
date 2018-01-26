@@ -22,12 +22,14 @@ NB: __draft__ programme
 2. [April 19: The Classical Language Toolkit (CLTK)](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/The-Classical-Language-Toolkit-(CLTK)) (Patrick J. Burns)
 3. April 26
 4. [May 3: Linguistic Annotation](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Linguistic-Annotation) (Eleni Bozia and Anise D'Orange Ferreira)
-5. May 10: NO CLASS (recess in Leipzig)
-6. May 17
-7. May 24
-8. [May 31: Programming Through Latin](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Programming-Through-Latin) (Eleni Bozia and Angelos Barmpoutis)
-9. [June 7: Mastering Greek and Latin words and phrases with Sophocles' Aiax as a digital corpus](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Mastering-Greek-Latin-words-phrases) (Neven Jovanović)
-10. June 14
-11. June 21
-12. June 28
-13. July 5
+
+May 10: NO CLASS (recess in Leipzig)
+
+5. May 17
+6. May 24
+7. [May 31: Programming Through Latin](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Programming-Through-Latin) (Eleni Bozia and Angelos Barmpoutis)
+8. [June 7: Mastering Greek and Latin words and phrases with Sophocles' Aiax as a digital corpus](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Mastering-Greek-Latin-words-phrases) (Neven Jovanović)
+9. June 14
+10. June 21
+11. June 28
+12. July 5
