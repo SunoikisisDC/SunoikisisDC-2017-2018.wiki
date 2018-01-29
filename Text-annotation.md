@@ -23,6 +23,9 @@ This session will introduce the concept of scholarly annotation: adding informat
 
 * David Nadeau (2007), "A survey of named entity recognition and classification", _Linguisticae Investigationes_. Available: http://www.islab.ece.ntua.gr/attachments/article/71/NER-SURVEY.pdf
 * Rainer Simon, Elton Barker, et al. (2015). “Linking early geospatial documents, one place at a time: annotation of geographic documents with Recogito.” _e-Perimetron_ 10.2, pp. 49–59. Available: http://oro.open.ac.uk/43613/1/Simon_et_al.pdf
+* "Annotation is now a web standard" (2017). https://web.hypothes.is/blog/annotation-is-now-a-web-standard/
+* Thabet Slimani (2013). "Semantic Annotation: the Mainstay of Semantic Web", International Journal of Computer Applications Technology and Research 2, no. 6 (December 10, 2013): 763–70. Available: https://pdfs.semanticscholar.org/7436/101039931d2fb1ad4f0904fc425c0661a92e.pdf
+* Eyal Oren et al. (2006), What Are Semantic Annotations?, Relatório técnico. DERI Galway. Available: http://www.siegfried-handschuh.net/pub/2006/whatissemannot2006.pdf 
 
 ### Essay title
 
