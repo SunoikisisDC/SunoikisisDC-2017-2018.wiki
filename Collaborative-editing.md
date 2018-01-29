@@ -1,4 +1,4 @@
-# Sunoikisis Digital Classics Spring/Summer 2018
+[here](https://en.wikipedia.org/wiki/File:New_Editing_WP_booklet_v4.pdf)# Sunoikisis Digital Classics Spring/Summer 2018
 
 ## Session 2. Collaborative editing
 
@@ -43,7 +43,7 @@ With particular reference to this useful guideline for authoring Wikipedia pages
 
 **Either** create a new page on a topic of classical interest (see suggestions below), **or** try to improve an existing page that is marked as a "stub" or has significant problems identified on the talk page, paying attention to Wikipedia's rules and practices. We will discuss issues in the seminar, and keep an eye on your page over the next few weeks to see how the Wikipedia community interacts with it (if at all).
 
-If you don't already have a Wikipedia account you can find instructions on how to create one [here](https://en.wikipedia.org/wiki/Wikipedia:Why_create_an_account%3F). There's also a guide to the basics of editing Wikipedia [here] (https://en.wikipedia.org/wiki/File:New_Editing_WP_booklet_v4.pdf).
+If you don't already have a Wikipedia account you can find instructions on how to create one [here](https://en.wikipedia.org/wiki/Wikipedia:Why_create_an_account%3F). There's also a guide to the basics of editing Wikipedia [here](https://en.wikipedia.org/wiki/File:New_Editing_WP_booklet_v4.pdf).
 
 Some suggested pages to work with:
 
