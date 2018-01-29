@@ -1,4 +1,4 @@
-[here](https://en.wikipedia.org/wiki/File:New_Editing_WP_booklet_v4.pdf)# Sunoikisis Digital Classics Spring/Summer 2018
+# Sunoikisis Digital Classics Spring/Summer 2018
 
 ## Session 2. Collaborative editing
 
