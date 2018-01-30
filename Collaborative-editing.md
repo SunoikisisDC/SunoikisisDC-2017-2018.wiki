@@ -6,7 +6,7 @@
 
 **Convenors**: Gabriel Bodard, Emma Bridges, Lucia Vannini (Institute of Classical Studies)
 
-**YouTube link**: tba
+**YouTube link**: https://youtu.be/hAdByjGN2L0
 
 **Slides**: tba
 
