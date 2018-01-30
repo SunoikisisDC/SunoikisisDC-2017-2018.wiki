@@ -6,7 +6,7 @@
 
 **Convenors**: Gabriel Bodard (Institute of Classical Studies), Monica Berti (Leipzig), Martina Filosa (Köln)
 
-**YouTube link**: tba
+**YouTube link**: https://youtu.be/NuwHT_jw50k
 
 **Slides**: tba
 
