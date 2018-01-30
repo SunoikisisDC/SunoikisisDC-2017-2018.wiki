@@ -6,7 +6,7 @@
 
 **Convenors**: Gabriel Bodard (Institute of Classical Studies), Chiara Palladino (Leipzig & Bari)
 
-**YouTube link**: tba
+**YouTube link**: https://youtu.be/mTjZFRpc34M
 
 **Slides**: tba
 
