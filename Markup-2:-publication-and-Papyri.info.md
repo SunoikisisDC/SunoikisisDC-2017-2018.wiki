@@ -30,8 +30,8 @@ tba
 * Dee, S, Foradi, M and Šarić, F. 2016. "Learning By Doing: Learning to Implement the TEI Guidelines Through Digital Classics Publication." In: Bodard, G & Romanello, M (eds.) Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement, Pp. 15–32. London: Ubiquity Press. DOI: https://dx.doi.org/10.5334/bat.b
 * Julia Flanders & Charlotte Roueché, 'Introduction for Epigraphers', online at http://www.stoa.org/epidoc/gl/latest/intro-eps.html
 * Silvia Orlandi, Raffaella Santucci, Vittore Casarosa, Pietro Maria Liuzzo (eds.), ''Information Technologies for Epigraphy and Cultural Heritage.'' Proceedings of the first EAGLE International Conference, Rome, 2014. On line at: http://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf
-* Charlotte Roueché, 'Digitizing Inscribed Texts', in ''Text Editing, Print and the Digital World'' (Ashgate, 2008) pp. 159–168.
 * Nicola Reggiani (2017). _Digital Papyrology I: Methods, Tools and Trends_. Berlin/Boston: De Gruyter. Available: <https://www.degruyter.com/view/product/486978>. See esp. ch. 8, "From Textual Databases to Digital Scholarship". Available: <https://www.degruyter.com/downloadpdf/books/9783110547474/9783110547474-008/9783110547474-008.pdf>.
+* Charlotte Roueché, 'Digitizing Inscribed Texts', in ''Text Editing, Print and the Digital World'' (Ashgate, 2008) pp. 159–168.
 * Daniel A. Werning (2016), 'Towards guidelines for TEI encoding of text artefacts in Egyptology'. In Monica Berti (ed.), ''Epigraphy Edit-a-thon. Editing chronological and geographic data in ancient inscriptions.'' Leipzig, April 20-22, 2016.
 
 ### Essay title
