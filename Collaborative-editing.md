@@ -8,7 +8,7 @@
 
 **YouTube link**: https://youtu.be/hAdByjGN2L0
 
-**Slides**: tba
+**Slides**: https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Session_2_Collaborative_editing_slides.pdf
 
 ### Description
 
