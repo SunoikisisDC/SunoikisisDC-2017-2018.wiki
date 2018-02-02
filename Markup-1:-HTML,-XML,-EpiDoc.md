@@ -12,7 +12,10 @@
 
 ### Description
 
-tba
+In this session will will discuss markup languages with a focus on HTML, XML, and EpiDoc. The session is complementary to [Markup 2 (Feb. 22)](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Markup-2:-publication-and-Papyri.info).
+1. In the first part we will introduce markup languages describing the difference among presentational markup, procedural markup, and descriptive markup. We will also briefly introduce recent lightweight markup languages, as for example Markdown.
+2. ... 
+
 
 ### Seminar readings
 
