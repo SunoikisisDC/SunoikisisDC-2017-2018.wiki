@@ -1,6 +1,6 @@
 # Sunoikisis Digital Classics Spring/Summer 2018
 
-## Session 9. Python 2: Morphological tagging
+## Session 9. Python 2: Part of Speech tagging and lemmatisation
 
 **Thursday March 22, 2018, 16h00-17h15 Greenwich Mean Time**
 
