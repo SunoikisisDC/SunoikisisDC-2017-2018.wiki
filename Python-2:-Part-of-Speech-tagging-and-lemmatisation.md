@@ -4,7 +4,7 @@
 
 **Thursday March 22, 2018, 16h00-17h15 Greenwich Mean Time**
 
-**Convenors**: Barbara McGillivray (Alan Turing Institute), Matteo Romanello (Lausanne)
+**Convenors**: Barbara McGillivray (The Alan Turing Institute / University of Cambridge), Matteo Romanello (Lausanne)
 
 **YouTube link**: tba
 
