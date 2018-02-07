@@ -14,8 +14,8 @@
 
 In this session we will discuss markup languages with a focus on HTML, XML, and EpiDoc. The session is complementary to [Markup 2 (Feb. 22)](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Markup-2:-publication-and-Papyri.info).
 1. In the first part we will introduce markup languages describing the difference among presentational markup, procedural markup, and descriptive markup. We will also briefly introduce recent lightweight markup languages, as for example Markdown.
-2. ... 
-
+2. The second section will take a step back and look at pre-digital, arbitrary markup schemes, and what the underlying information the marks are attempting to communicate. How does digital markup build on and convert the semantics of these schemes to machine-readable form?
+3. The final section will show some structural and semantic markup in a digital text edition, focusing on the layout of text and demonstrating the use of the Oxygen XML editor.
 
 ### Seminar readings
 
@@ -34,4 +34,5 @@ tba
 
 ### Exercise
 
-tba
+1. Please install the [Oxygen XML editor](http://oxygenxml.com/) and register for a demo license. This will allow you to use this software for free for 30 days, but thereafter you would have to pay to continue to use it.
+2. …
