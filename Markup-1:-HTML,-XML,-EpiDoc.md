@@ -8,7 +8,7 @@
 
 **YouTube link**: https://youtu.be/NuwHT_jw50k
 
-**Slides**: tba
+**Slides**: [Part 1](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Session_2_Markup1_part1.pdf)
 
 ### Description
 
