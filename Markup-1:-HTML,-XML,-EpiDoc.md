@@ -35,4 +35,5 @@ tba
 ### Exercise
 
 1. Please install the [Oxygen XML editor](http://oxygenxml.com/) and register for a demo license. This will allow you to use this software for free for 30 days, but thereafter you would have to pay to continue to use it.
-2. …
+2. Choose a short ancient or other primary source, either in the original language or in English translation, and transcribe this text into an empty XML file. Without applying any existing schema, add XML tags to structure and annotate your document, choosing those features that you believe are important and worth recording.
+3. Think about issues including: presentational, procedural and descriptive features of your encoding; the scalability of this exercise; whether anyone else would understand your markup (and if that matters); unique features against interoperability. What choices might you make differently with a different kind of text?
