@@ -6,7 +6,7 @@
 
 **Convenors**: Polina Yordanova (Sofia & London), Marja Vierros (Helsinki)
 
-**YouTube link**: tba
+**YouTube link**: https://youtu.be/nmPx7pl-36Q
 
 **Slides**: tba
 
