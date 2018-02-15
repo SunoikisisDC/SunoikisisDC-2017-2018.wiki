@@ -6,7 +6,7 @@
 
 **Convenors**: Gabriel Bodard, Simona Stoyanova, Lucia Vannini (Institute of Classical Studies)
 
-**YouTube link**: tba
+**YouTube link**: https://youtu.be/EzVYg7q_HM8
 
 **Slides**: tba
 
