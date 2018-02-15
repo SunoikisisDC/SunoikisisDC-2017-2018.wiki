@@ -4,7 +4,7 @@
 
 **Thursday Feb 15, 2018, 16h00-17h15 Greenwich Mean Time**
 
-**Convenors**: Gabriel Bodard (Institute of Classical Studies), Chiara Palladino (Leipzig & Bari)
+**Convenors**: Gabriel Bodard (Institute of Classical Studies), Monica Berti (Leipzig)
 
 **YouTube link**: https://youtu.be/mTjZFRpc34M
 
@@ -33,4 +33,4 @@ This session will introduce the concept of scholarly annotation: adding informat
 
 ### Exercise
 
-tba
+Create an account on [hypothes.is](http://hypothes.is) and use the browser-based annotation tool to add comments and entity references to an online version of an ancient text (e.g. a classical text—in the original or translation—from the [Perseus Hopper](http://www.perseus.tufts.edu/hopper/). What sorts of decisions do you make about what to annotate and how to link entities to external sources? What can you do with the annotations once you have created them?
