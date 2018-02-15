@@ -6,7 +6,7 @@
 
 **Convenors**: Dag Haug (Oslo), Francesco Mambrini (DAI, Berlin)
 
-**YouTube link**: tba
+**YouTube link**: https://youtu.be/fYaUMVfCwms
 
 **Slides**: tba
 
