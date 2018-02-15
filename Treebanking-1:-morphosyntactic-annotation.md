@@ -12,7 +12,7 @@
 
 ### Description
 
-tba
+This lecture gives an introduction to morphosyntactic annotation of Ancient Greek and Latin according to the Dependency Grammar. We present how to annotate Greek and Latin texts with the Arethusa tool in the Perseids platform.
 
 ### Seminar readings
 
