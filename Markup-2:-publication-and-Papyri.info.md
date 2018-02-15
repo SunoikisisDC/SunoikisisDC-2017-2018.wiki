@@ -12,7 +12,7 @@
 
 ### Description
 
-tba
+In this session we will illustrate the alignment between Leiden Conventions for epigraphic and papyrological transcription, and TEI (Text Encoding Initiative) XML, as recommended by the EpiDoc Collaborative, and give concrete examples of features that need to be disambiguated in XML. We shall then show the use of the Papyrological Editor as a "tags-free" EpiDoc editing environment, and propose an exercise to encode some editorial corrections from Berichtigungsliste XII in the Papyri.info interface.
 
 ### Seminar readings
 
