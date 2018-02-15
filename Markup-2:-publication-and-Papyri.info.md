@@ -1,6 +1,6 @@
 # Sunoikisis Digital Classics Spring/Summer 2018
 
-## Session 5. Markup 2: publication and Papyri.info
+## Session 5. Markup 2: EpiDoc and Papyri.info
 
 **Thursday Feb 22, 2018, 16h00-17h15 Greenwich Mean Time**
 
