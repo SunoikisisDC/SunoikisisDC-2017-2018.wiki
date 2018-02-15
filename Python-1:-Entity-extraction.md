@@ -6,7 +6,7 @@
 
 **Convenors**: Francesco Mambrini (DAI, Berlin), Simona Stoyanova (Institute of Classical Studies)
 
-**YouTube link**: tba
+**YouTube link**: https://youtu.be/99_TaiqIc2Q
 
 **Slides**: tba
 
