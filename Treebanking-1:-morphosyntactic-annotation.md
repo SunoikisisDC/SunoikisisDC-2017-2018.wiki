@@ -12,7 +12,7 @@
 
 ### Description
 
-This lecture gives an introduction to morphosyntactic annotation of Ancient Greek and Latin according to the Dependency Grammar. We present how to annotate Greek and Latin texts with the Arethusa tool in the Perseids platform.
+This lecture gives an introduction to morphosyntactic annotation of Ancient Greek and Latin according to the Dependency Grammar. We will demonstrate how to annotate Greek and Latin texts with the Arethusa tool in the Perseids platform, and also show the Sematia tool for the parallel annotation of diplomatic and restored papyrological texts.
 
 ### Seminar readings
 
