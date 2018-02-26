@@ -17,6 +17,7 @@ This lecture gives an introduction to morphosyntactic annotation of Ancient Gree
 ### Seminar readings
 
 * Mambrini, F. (2016). "The Ancient Greek Dependency Treebank: Linguistic Annotation in a Teaching Environment." In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber_. London: Ubiquity Press. Available: https://doi.org/10.5334/bat.f
+* Nicola Reggiani (2017). _Digital Papyrology I: Methods, Tools and Trends._ (Berlin/Boston: De Gruyter), ch. 7.1, "Quantitative Analysis of Textual Data: Past and Future of Computational Linguistics Applied to Papyrology". Available: https://www.degruyter.com/downloadpdf/books/9783110547474/9783110547474-007/9783110547474-007.pdf
 
 ### Other resources
 
