@@ -23,6 +23,7 @@ This lecture gives an introduction to morphosyntactic annotation of Ancient Gree
 * Celano, Giuseppe G. A. 2014. Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0. https://github.com/PerseusDL/treebank_data/edit/master/AGDT2/guidelines (only <a href="https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md" target="_blank">Chapter 3</a>, including analysis of the hyperlinked examples)
 * Bamman David & al. 2008. Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3). http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf (only p. 3-21; 24; 26)
 * Universal Dependencies: http://universaldependencies.github.io/docs/#language-en (In particular: Introduction and Syntax: General Principles)
+* Vierros, Marja and Erik Henriksson. 2017. Preprocessing Greek Papyri for Linguistic Annotation. Journal of Data Mining and Digital Humanities. Special Issue on Computer-Aided Processing of Intertextuality in Ancient Languages, edited by Marco Büchler and Laurence Mellerin. Available: http://jdmdh.episciences.org/paper/view/id/1385
 
 ### Essay title
 
