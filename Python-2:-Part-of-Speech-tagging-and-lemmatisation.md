@@ -31,7 +31,7 @@ The hands-on examples will mostly rely on the [Classical Language Toolkit](https
 
 ### Required readings
 
-* Barbara McGillivray (2013). _Methods in Latin Computational Linguistics_. Leiden: Brill (Chapters 1 and 2), available for the students of this course [here](https://drive.google.com/file/d/0BzocAohSpt3-RHJ4d3BJSzAtMlE/view?usp=sharing)
+* Barbara McGillivray (2014). _Methods in Latin Computational Linguistics_. Leiden: Brill (Chapters 1 and 2), available for the students of this course [here](https://drive.google.com/file/d/0BzocAohSpt3-RHJ4d3BJSzAtMlE/view?usp=sharing)
 * Helmut Schmid (1994). Probabilistic Part-of-Speech Tagging Using Decision Trees. _Proceedings of International Conference on New Methods in Language Processing, Manchester, UK_. Available: [http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/data/tree-tagger1.pdf](http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/data/tree-tagger1.pdf)
 
 ### Other resources
