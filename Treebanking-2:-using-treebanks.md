@@ -13,6 +13,7 @@
 ### Description
 
 We will start with an introduction to regular expressions. Then we look at use cases for treebanks and learn how to query them in the INESS tool (http://iness.uib.no) using regular expressions.
+In the last part of the lecture, we will discuss about methods to query the [Ancient Greek and Latin Dependency Treebanks](https://perseusdl.github.io/treebank_data/) using the related technologies mentioned in the project's website and the (still experimental) [gAGDT](https://github.com/francescomambrini/gAGDT).
 
 ### Seminar readings
 
