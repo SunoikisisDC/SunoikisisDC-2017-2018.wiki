@@ -17,7 +17,7 @@ This session will introduce the concept of scholarly annotation: adding informat
 ### Seminar readings
 
 * Almas B. & Beaulieu M. (2016). "The Perseids Platform: Scholarship for all!" In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber_. Ubiquity Press. Available: https://doi.org/10.5334/bat.j
-* Palladino, C. (2016), "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." _Bulletin of the Institute of Classical Studies_, 59: 56–70. doi:10.1111/j.2041-5370.2016.12038.x
+* Palladino, C. (2016), "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." _Bulletin of the Institute of Classical Studies_, 59: 56–70. Available: http://10.1111/j.2041-5370.2016.12038.x
 
 ### Other resources
 
