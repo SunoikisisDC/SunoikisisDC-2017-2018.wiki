@@ -14,6 +14,11 @@
 
 This lecture gives an introduction to morphosyntactic annotation of Ancient Greek and Latin according to the Dependency Grammar. We will demonstrate how to annotate Greek and Latin texts with the Arethusa tool in the Perseids platform, and also show the [Sematia](https://sematia.hum.helsinki.fi/) tool for the parallel annotation of diplomatic and restored papyrological texts.
 
+### Class outline:
+1. Introduction to Treebanking (10 minutes, MV)
+1. Treebanking with Arethusa - annotation demo, Greek (35 minutes, PY)
+1. Sematia - annotating papyri and ostraca, Latin (15 minutes, MV)
+
 ### Seminar readings
 
 * Mambrini, F. (2016). "The Ancient Greek Dependency Treebank: Linguistic Annotation in a Teaching Environment." In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber_. London: Ubiquity Press. Available: https://doi.org/10.5334/bat.f
@@ -48,7 +53,9 @@ https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.
 * Example sentences:
     * Greek:
 
-    ...
+1. τῇ δὲ ὑστεραίᾳ ἐπορεύοντο διὰ τοῦ πεδίου καὶ Τισσαφέρνης εἵπετο.
+1. “Ἀλλ' , ὦ οὗτος , σοί γε , κἂν θῦλαξ γένῃ , οὐ προσελεύσομαι”. 
+1. προσέταξεν δὲ καὶ τοὺς καταπορευομένους ἔκ τε τῶν μαχίμων καὶ τῶν ἄλλων τῶν ἀλλότρια φρονησάντων ἐν τοῖς κατὰ τὴν ταραχὴν καιροῖς κατελθόντας μένειν ἐπὶ τῶν ἰδίων κτήσεων.
 
     * Latin:
 
