@@ -77,6 +77,8 @@ services2.perseids.org/llt/treebank/diff/html?backend=perseids&reviewable[]=XXXX
 
 44899 - Aesop's fable treebanked
 
+### More texts at: http://cts.perseids.org/
+
 ### SEMATIA ENTRY AND ANNOTATION - Optional exercise, where you can contribute to the scholarly community
 
 Choose a Greek or Latin papyrus, ostracon, or tablet (any of your liking or from the lists provided below) which is available in the Papyrological Navigator (http://papyri.info). It is preferred that you have the possibility to check also the original edition (translations also help), you can ask your tutor/Marja for a scan). Then add the papyrus to Sematia portal as instructed in class, add writer metadata if possible, and then annotate both layers in the Arethusa annotation environment according to the Treebanking Guidelines (you need to have a Perseids account set up already at http://sosol.perseids.org/sosol/). When Standard and Original layers are identical, you can use copy-paste in the xml, but remember to consider all the differences between the layers. Then submit the annotations to the Sematia board. If you are new to Treebanking, you might want to start with a relatively short and not-so-fragmentary papyrus.
