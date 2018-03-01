@@ -36,9 +36,9 @@ This lecture gives an introduction to morphosyntactic annotation of Ancient Gree
 * Celano, Giuseppe G.A., Gregory Crane, Saeed Majidi. 2016. Part of Speech Tagging for Ancient Greek. Available: https://www.degruyter.com/view/j/opli.2016.2.issue-1/opli-2016-0020/opli-2016-0020.xml
 * Vierros, Marja and Erik Henriksson. 2017. "Preprocessing Greek Papyri for Linguistic Annotation." _Journal of Data Mining and Digital Humanities._ Special Issue on Computer-Aided Processing of Intertextuality in Ancient Languages, edited by Marco Büchler and Laurence Mellerin. Available: http://jdmdh.episciences.org/paper/view/id/1385
 
-### Essay title
+### Essay
 
-tba
+Discuss what benefits treebanking of ancient texts can have from the points of view of the annotator (student and/or researcher) and the research community. Consider pedagogical value, attention to detail and understanding dependency grammar in relation to constituency grammar and the different ways grammar is taught in the classrooms.
 
 ### Annotation Guidelines
 * Ancient Greek: 
@@ -46,7 +46,7 @@ https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_gu
 * Latin:
 https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf
 
-### Exercise
+### Exercises
 
 * Create an account in Perseids http://sosol.perseids.org/sosol/, log-in and create a new treebank annotation.
 
@@ -58,14 +58,6 @@ https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.
 1. “ Ἀλλ' , ὦ οὗτος , σοί γε , κἂν θῦλαξ γένῃ , οὐ προσελεύσομαι ”. 
 1. προσέταξεν δὲ καὶ τοὺς καταπορευομένους ἔκ τε τῶν μαχίμων καὶ τῶν ἄλλων τῶν ἀλλότρια φρονησάντων ἐν τοῖς κατὰ τὴν ταραχὴν καιροῖς κατελθόντας μένειν ἐπὶ τῶν ἰδίων κτήσεων.
 
-    * Latin:
-
-    Antistius Flaccus Calinio suo salutem. a Raima te, frater, saluto et indico tibi diis volentibus aquam copiosissimam crevisse ydreuma unde non minimam securitatem te consecuturum spero. bene vale, frater carissime. iii idus Iunias.
-
-    - English (translation - MV):
-
-Antistius Flaccus to his Calinius, greetings. From Raima, brother, I salute you and I tell you that, gods willing, the well has filled with plenty of water, from which a great security will follow to you, I hope. Be well, dearest brother. Third day before the Ides of June.
-
 * Homework:
     * Ἀλώπηξ καὶ πίθηκος βασιλεὺς αἱρεθείς. Ἐν συνόδῳ τῶν ἀλόγων ζῴων πίθηκος ὀρχησάμενος καὶ εὐδοκιμήσας βασιλεὺς ὑπ' αὐτῶν ἐχειροτονήθη. Ἀλώπηξ δὲ αὐτῷ φθονήσασα, ὡς ἐθεάσατο ἔν τινι πάγῃ κρέας κείμενον, ἀγαγοῦσα αὐτὸν ἐνταῦθα ἔλεγεν ὡς εὑροῦσα θησαυρὸν αὐτὴ μὲν οὐκ ἐχρήσατο, γέρας δὲ αὐτῷ τῆς βασιλείας τετήρηκε, καὶ παρῄνει αὐτῷ λαμβάνειν. Τοῦ δὲ ἀτημελήτως ἐπελθόντος καὶ ὑπὸ τῆς πάγης συλληφθέντος, αἰτιωμένου τε τὴν ἀλώπεκα ὡς ἐνεδρεύσασαν αὐτῷ, ἐκείνη ἔφη· " Ὦ πίθηκε, σὺ δὲ τοιαύτην μωρίαν ἔχων τῶν ἀλόγων ζῴων βασιλεύεις;" Οὕτως οἱ τοῖς πράγμασιν ἀπερισκέπτως ἐπιχειροῦντες ἐπὶ τῷ δυστυχεῖν καὶ γέλωτα ὀφλισκάνουσιν.
 
@@ -75,7 +67,7 @@ Antistius Flaccus to his Calinius, greetings. From Raima, brother, I salute you 
 (Translation of Phaedrus 1.1. by Christopher Smart, A. M., 1913; The Wolf and the Lamb. *You may want to modernise the English first and/or annotate syntax only*)
 
 
-### Comparison tools
+#### Comparison tools
 
 http://l-processor.org:8984/i-agldt
 
@@ -84,3 +76,39 @@ services2.perseids.org/llt/treebank/diff/html?backend=perseids&reviewable[]=XXXX
 53075 - example sentences
 
 44899 - Aesop's fable treebanked
+
+### SEMATIA ENTRY AND ANNOTATION - Optional exercise, where you can contribute to the scholarly community
+
+Choose a Greek or Latin papyrus, ostracon, or tablet (any of your liking or from the lists provided below) which is available in the Papyrological Navigator (http://papyri.info). It is preferred that you have the possibility to check also the original edition (translations also help), you can ask your tutor/Marja for a scan). Then add the papyrus to Sematia portal as instructed in class, add writer metadata if possible, and then annotate both layers in the Arethusa annotation environment according to the Treebanking Guidelines (you need to have a Perseids account set up already at http://sosol.perseids.org/sosol/). When Standard and Original layers are identical, you can use copy-paste in the xml, but remember to consider all the differences between the layers. Then submit the annotations to the Sematia board. If you are new to Treebanking, you might want to start with a relatively short and not-so-fragmentary papyrus.
+(NB. several people cannot edit the same text in Sematia)
+
+##### Suggestions of Greek papyri to be annotated:
+
+* bgu.1.100  = Trismegistos 8875 (letter from Komon to Pekysis)
+* bgu.3.701  = Trismegistos 28077 (letter to the sitologoi od Karanis)
+* p.cair.zen.2.59224  = Trismegistos 869 (fragment of a letter to Zenon from Teos)
+* p.col.3.10  = Trismegistos 1731 (letter from Mnasistratos to Zenon)
+* p.col.3.16 = Trismegistos 1736 (letter of Charoppas to Zenon about vine crop survey)
+* p.mich.1.6 = Trismegistos 1912 (letter from Sostratos to Zenon)
+* p.mich.1.97 = Trismegistos 1996 (memorandum to Zenon)
+* p.mich.mchl.23  = Trismegistos 40933 (letter from Nilos to Nemesion)
+* p.oslo.2.50 = Trismegistos 25904 (letter from Severus to Limnaios)
+* p.zen.pestm.67  = Trismegistos 1898 (letter of introduction to Zenon)
+
+##### Suggestions of Latin papyri to be annotated:
+
+* c.ep.lat.242 = Trismegistos 17309 (official letter)
+* chla.4.269 = Trismegistos 20419 (request for a guardian)
+* c.ep.lat.177 = Trismegistos 21149 (letter of recommendation)
+* c. ep.lat.219 = Trismegistos 29894 (private letter, fragmentary)
+* chla.6.315 = Trismegistos 44782 (lettres circulaires)
+* o.berenike.2.123 = Trismegistos 89148 (remains of a letter of recommendation)
+
+### Exercise using Sematia Tools: searching linguistic structures
+In https://sematia.hum.helsinki.fi/tools/, you can perform simple queries from treebanked papyri and ostraca (from the limited corpus that has been annotated at the moment). The search fields use Regular expressions. For the exercise, think about how you could find the following:
+1. different case used in the original text than what the editor suggests to be the standard
+1. some linguistic structure, like the genitive absolute or accusative with infinitive
+1. certain words in certain functions, e.g. the verb 'send' as an object (or the head of a subordinate clause acting as an object)
+
+Test them!
+
