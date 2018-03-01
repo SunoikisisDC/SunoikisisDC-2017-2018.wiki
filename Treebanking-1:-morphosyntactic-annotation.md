@@ -55,7 +55,7 @@ https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.
 
 1. τῇ δὲ ὑστεραίᾳ ἐπορεύοντο διὰ τοῦ πεδίου καὶ Τισσαφέρνης εἵπετο.
 1. ἦν τις ἐν τῇ στρατιᾷ Ξενοφῶν Ἀθηναῖος , ὃς οὔτε στρατηγὸς οὔτε στρατιώτης ὢν συνηκολούθει.
-1. “ Ἀλλ' , ὦ οὗτος , σοί γε , κἂν θῦλαξ γένῃ , οὐ προσελεύσομαι”. 
+1. “ Ἀλλ' , ὦ οὗτος , σοί γε , κἂν θῦλαξ γένῃ , οὐ προσελεύσομαι ”. 
 1. προσέταξεν δὲ καὶ τοὺς καταπορευομένους ἔκ τε τῶν μαχίμων καὶ τῶν ἄλλων τῶν ἀλλότρια φρονησάντων ἐν τοῖς κατὰ τὴν ταραχὴν καιροῖς κατελθόντας μένειν ἐπὶ τῶν ἰδίων κτήσεων.
 
     * Latin:
@@ -73,3 +73,14 @@ Antistius Flaccus to his Calinius, greetings. From Raima, brother, I salute you 
 
     * By thirst incited, to the brook The Wolf and Lamb themselves betook. The Wolf high up the current drank, The Lamb far lower down the bank. Then, bent his ravenous maw to cram, The Wolf took umbrage at the Lamb. "How dare you trouble all the flood, And mingle my good drink with mud?" "Sir," says the Lambkin, sore afraid, "How should I act, as you upbraid? The thing you mention cannot be, The stream descends from you to me." Abash'd by facts, says he, " I know 'Tis now exact six months ago You strove my honest fame to blot"- "Six months ago, sir, I was not." "Then 'twas th' old ram thy sire," he cried, And so he tore him, till he died. To those this fable I address Who are determined to oppress, And trump up any false pretence, But they will injure innocence.
 (Translation of Phaedrus 1.1. by Christopher Smart, A. M., 1913; The Wolf and the Lamb. *You may want to modernise the English first and/or annotate syntax only*)
+
+
+### Comparison tools
+
+http://l-processor.org:8984/i-agldt
+
+services2.perseids.org/llt/treebank/diff/html?backend=perseids&reviewable[]=XXXXX&gold=XXXXX
+
+53075 - example sentences
+
+44899 - Aesop's fable treebanked
