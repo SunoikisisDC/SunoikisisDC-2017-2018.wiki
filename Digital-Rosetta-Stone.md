@@ -4,7 +4,7 @@
 
 **Thursday July 5, 2018, 17h00-18h15 CEST**
 
-**Convenors**: Miriam Amin, Monica Berti, Josephine Hensel and Fanziska Naether (University of Leipzig)
+**Convenors**: Miriam Amin, Monica Berti, Josephine Hensel and Franziska Naether (University of Leipzig)
 
 **YouTube link**: tba
 
