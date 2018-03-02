@@ -30,4 +30,4 @@ May 10: NO CLASS (recess in Leipzig)
 9. June 14
 10. [June 21: Digital Papyrology](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Digital-Papyrology) (Nicola Reggiani, Lucia Vannini, Marja Vierros)
 11. June 28
-12. July 5
+12. [July 5: The Digital Rosetta Stone Project](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Digital-Rosetta-Stone) (Miriam Amin, Monica Berti, Josephine Hensel, Franziska Naether)
