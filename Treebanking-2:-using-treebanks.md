@@ -30,4 +30,11 @@ tba
 
 ### Exercise
 
-tba
+Regular expressions: 
+1) Match all inflectional forms of filia
+2) Match all participles (and as little else as possible)
+
+INESS queries: start with the query we developed in the class and 
+1) change it so that we also find pronominal subjects and objects
+2) change it so we only look at word order in complement clauses
+3) more advanced exercises in the final slide
