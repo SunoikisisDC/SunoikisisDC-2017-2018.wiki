@@ -38,3 +38,13 @@ INESS queries: start with the query we developed in the class and
 1) change it so that we also find pronominal subjects and objects
 2) change it so we only look at word order in complement clauses
 3) more advanced exercises in the final slide
+
+AGDT queries:
+Mambrini and Passarotti 2016 (see above on "Other Resources") discuss the verb-subject number agreement with multiple coordinated subjects. The article shows that in Greek singular verbs with multiple coordinated subjects is not only allowed but numerically predominant over "resolved" (plural/dual) agreement.
+
+How would you replicate the queries to study this issue? **Hint**: you need to set the following constraints:
+* A verb governing at least 2 coordinated subjects. This translates to a dependency chain of: `verb > conj > subject`
+* the verb must have a testable number feature: this excludes some forms; which ones?
+* The study also shows that there is a difference between "and-" and "or-" coordinators; you might want to limit the query to the most frequent "and"-conjunction (καί); **bonus question**: it is best to use the `lemma` feature even if καί is an invariable; why?
+
+Try to replicate these queries using [Structural Search](http://www.iliados.com/) and (**optional**) the [gAGDT](https://github.com/francescomambrini/gAGDT)
