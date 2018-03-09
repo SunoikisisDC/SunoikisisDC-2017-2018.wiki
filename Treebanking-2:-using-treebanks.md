@@ -8,7 +8,7 @@
 
 **YouTube link**: https://youtu.be/fYaUMVfCwms
 
-**Slides**: tba
+**Slides**: [Dag](http://folk.uio.no/daghaug/slides.pdf)
 
 ### Description
 
