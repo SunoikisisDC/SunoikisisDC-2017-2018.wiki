@@ -18,7 +18,7 @@ NB: __draft__ programme
 
 1. [April 12: Linked Ancient World Data](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Linked-Ancient-World-Data) (Hugh Cayless, Valeria Vitale)
 2. [April 19: The Classical Language Toolkit (CLTK)](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/The-Classical-Language-Toolkit-(CLTK)) (Patrick J. Burns)
-3. April 26
+3. [April 26: The Scaife Digital Library Viewer](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/The-Scaife-Digital-Library-Viewer) (James Tauber)
 4. [May 3: Linguistic Annotation](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Linguistic-Annotation) (Eleni Bozia and Anise D'Orange Ferreira)
 
 May 10: NO CLASS (recess in Leipzig)
