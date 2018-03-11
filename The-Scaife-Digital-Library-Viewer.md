@@ -4,7 +4,7 @@
 
 **Thursday April 26, 2018, 17h00-18h15 CEST**
 
-**Convenors**: James Tauber (Eldarion)
+**Convenor**: James Tauber (Eldarion)
 
 **YouTube link**: tba
 
