@@ -27,7 +27,7 @@ May 10: NO CLASS (recess in Leipzig)
 6. [May 24: Digital Prosopography](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Digital-Prosopography) (Rada Varga and Gabriel Bodard)
 7. [May 31: Programming Through Latin](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Programming-Through-Latin) (Eleni Bozia and Angelos Barmpoutis)
 8. [June 7: Mastering Sanskrit and Latin words and phrases with Bhagavad Gita as a digital corpus](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Mastering-Greek-Latin-words-phrases) (Neven Jovanović, Mia Stubičar, Ana Vragolović)
-9. June 14
+9. June 14: Open Persian (Maryam Foradi)
 10. [June 21: Digital Papyrology](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Digital-Papyrology) (Nicola Reggiani, Lucia Vannini, Marja Vierros)
 11. June 28
 12. [July 5: The Digital Rosetta Stone Project](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Digital-Rosetta-Stone) (Miriam Amin, Monica Berti, Josephine Hensel, Franziska Naether)
