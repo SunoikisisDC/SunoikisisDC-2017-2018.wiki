@@ -10,6 +10,7 @@
 
 **Jupyter notebooks**:
 - [Introduction to Python.ipynb](https://github.com/simonastoyanova/SunoikisisDC_Python/blob/master/SunoikisisPythonI.ipynb)
+- [Practice texts and files used in teaching notebook](https://github.com/simonastoyanova/SunoikisisDC_Python)
 
 ### Description
 
