@@ -11,7 +11,7 @@
 **Jupyter notebooks**:
 - [Introduction to Python.ipynb](https://github.com/simonastoyanova/SunoikisisDC_Python/blob/master/SunoikisisPythonI.ipynb)
 - [Practice texts and files used in teaching notebook](https://github.com/simonastoyanova/SunoikisisDC_Python)
-- [Introduction to Named-Entity Recognition using Python](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Python-1:-Entity-extraction)
+- [Introduction to Named-Entity Recognition using Python](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Sunoikisis%20DC%20-%20WS17-18.%20Named%20Entity%20Extraction.ipynb)
 
 ### Description
 
