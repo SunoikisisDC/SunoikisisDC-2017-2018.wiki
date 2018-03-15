@@ -8,7 +8,7 @@
 
 **YouTube link**: https://youtu.be/nmPx7pl-36Q
 
-**Slides**: tba
+**Slides**: [Slides PDF](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/raw/master/Session_6_Treebanks_I.pdf)
 
 ### Description
 
