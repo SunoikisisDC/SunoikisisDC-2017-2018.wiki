@@ -8,7 +8,8 @@
 
 **YouTube link**: https://youtu.be/99_TaiqIc2Q
 
-**Slides**: tba
+**Jupyter notebooks**:
+- [Introduction to Python.ipynb](https://github.com/simonastoyanova/SunoikisisDC_Python/blob/master/SunoikisisPythonI.ipynb)
 
 ### Description
 
