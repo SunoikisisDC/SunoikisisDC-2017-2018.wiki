@@ -42,4 +42,8 @@ tba
 
 ### Exercise
 
-tba
+Following closely on the code discussed during the lecture, write a Python script that performs Named-Entity Recognition on a Latin text of your choice. Your script must implement a binary classification (`Entity, O`, where `O` means "not a named entity") and must execute the following tasks:
+* Read a text of your choice from the Latin Library
+* Apply our `baseline` classification of Entity (using the `istitle` string method)
+* Apply the `CLTK` entity classifier
+* print (or alternatively: write to an output file) the tokens + the two annotations in parallel; every line must have the structure: `token baseline_annotation cltk_annotation` 
