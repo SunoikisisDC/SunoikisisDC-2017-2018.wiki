@@ -8,7 +8,7 @@
 
 **YouTube link**: (first part) https://youtu.be/pc7BQ0T6wMw ; (second part) https://youtu.be/-jMAh2ANmwc
 
-**Slides**: https://docs.google.com/presentation/d/1zXlotZIj4OGTedlK0PzZe1oqRXE1wkGJC-TJ4acDg90/edit?usp=sharing
+**Slides**: http://bit.do/SunoikisisSummer2018Session1
 
 ### Description
 
