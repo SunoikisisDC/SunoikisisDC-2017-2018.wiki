@@ -10,7 +10,7 @@
 
 **Slides**: tba
 
-**Jupyter notebook**: tba
+**Jupyter notebook**: https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Session_9_PoSTagging_Lemmatization.ipynb
 
 ### Description
 
