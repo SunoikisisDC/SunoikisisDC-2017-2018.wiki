@@ -8,7 +8,7 @@
 
 **YouTube link**: https://www.youtube.com/watch?v=Vj_klkncihg&feature=youtu.be
 
-**Slides**: tba
+**Slides**: https://drive.google.com/open?id=1fV_kFqZCdMyGVVqFnuT_y2umTlfp2wiC
 
 **Jupyter notebook**: https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Session_9_PoSTagging_Lemmatization.ipynb
 
