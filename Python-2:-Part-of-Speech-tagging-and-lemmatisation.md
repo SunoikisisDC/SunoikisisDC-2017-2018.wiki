@@ -6,7 +6,7 @@
 
 **Convenors**: Barbara McGillivray (The Alan Turing Institute / University of Cambridge), Matteo Romanello (École polytechnique fédérale de Lausanne)
 
-**YouTube link**: https://youtu.be/Vj_klkncihg
+**YouTube link**: https://www.youtube.com/watch?v=Vj_klkncihg&feature=youtu.be
 
 **Slides**: tba
 
