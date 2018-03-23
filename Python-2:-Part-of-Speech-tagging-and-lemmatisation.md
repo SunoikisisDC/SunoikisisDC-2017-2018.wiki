@@ -38,10 +38,13 @@ The hands-on examples will mostly rely on the [Classical Language Toolkit](https
 
 * tba
 
-### Essay title
-
-tba
-
 ### Exercise
 
-tba
+- install Jupyter and all necessary libraries using [these instructions](./9th_session_PoSTagging_Lemmatization/INSTALL.md)
+- prepare a corpus of Ancient Greek (by re-running code above)
+    - use Perseus data
+    - convert the data (TEI/XML + Betacode => Plain Text + UTF-8)
+    - create a `PlaintextCorpusReader`
+- pick a specific work in the corpus (e.g. one you are particularly familiar with)
+- lemmatize using CLTK (see documentation for Greek lemmatization)
+- and finally... spot the lemmatization errors!
