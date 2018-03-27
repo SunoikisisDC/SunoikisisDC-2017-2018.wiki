@@ -1,6 +1,6 @@
 # Sunoikisis Digital Classics Spring/Summer 2018
 
-## Session 11. Linked Ancient World Data
+## Session 11. 3D Modelling
 
 **Thursday June 28, 2018, 17h00-18h15 CEST**
 
