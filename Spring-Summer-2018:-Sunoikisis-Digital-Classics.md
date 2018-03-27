@@ -14,8 +14,6 @@ All sessions Thursdays, 17:00–18:15 Central European Time (UTC+1)
 
 ### Summer 2018 (April–July; chaired by Monica Berti)
 
-NB: __draft__ programme
-
 1. [April 12: Linked Ancient World Data](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Linked-Ancient-World-Data) (Hugh Cayless, Valeria Vitale)
 2. [April 19: The Classical Language Toolkit (CLTK)](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/The-Classical-Language-Toolkit-(CLTK)) (Patrick J. Burns)
 3. [April 26: The Scaife Digital Library Viewer](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/The-Scaife-Digital-Library-Viewer) (James Tauber)
