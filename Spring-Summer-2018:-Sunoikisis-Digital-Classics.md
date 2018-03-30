@@ -12,7 +12,7 @@ All sessions Thursdays, 17:00–18:15 Central European Time (UTC+1)
 8. [March 15: Python 1/NER](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Python-1:-Entity-extraction) (Francesco Mambrini, Simona Stoyanova)
 9. [March 22: Python 2/PoS tagging and lemmatisation](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Python-2:-Part-of-Speech-tagging-and-lemmatisation) (Barbara McGillivray, Matteo Romanello)
 
-### Summer 2018 (April–July; chaired by Monica Berti)
+### Summer 2018 (April–July; chaired by Monica Berti and Gregory R. Crane)
 
 1. [April 12: Linked Ancient World Data](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Linked-Ancient-World-Data) (Hugh Cayless, Valeria Vitale)
 2. [April 19: The Classical Language Toolkit (CLTK)](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/The-Classical-Language-Toolkit-(CLTK)) (Patrick J. Burns)
