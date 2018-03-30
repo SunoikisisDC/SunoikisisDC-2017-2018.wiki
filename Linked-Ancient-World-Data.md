@@ -6,7 +6,7 @@
 
 **Convenors**: Hugh Cayless (Duke University), Valeria Vitale (Institute of Classical Studies)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=Pcs6vJjjsjY
 
 **Slides**: tba
 
