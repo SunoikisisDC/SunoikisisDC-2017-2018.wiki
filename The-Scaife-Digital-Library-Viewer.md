@@ -6,7 +6,7 @@
 
 **Convenor**: James Tauber (Eldarion)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=NFiNYEDxr-0
 
 **Slides**: tba
 
