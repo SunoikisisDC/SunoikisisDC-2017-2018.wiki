@@ -6,7 +6,7 @@
 
 **Convenors**: Patrick J. Burns (New York University, Institute for the Study of the Ancient World)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=ADFt6yWgEKI
 
 **Slides**: tba
 
