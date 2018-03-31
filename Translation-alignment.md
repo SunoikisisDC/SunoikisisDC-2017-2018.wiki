@@ -8,7 +8,7 @@
 
 **YouTube link**: (first part) https://youtu.be/pc7BQ0T6wMw ; (second part) https://youtu.be/-jMAh2ANmwc
 
-**Slides**: https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Session_1_TranslationAlignment.pdf
+**Slides**: https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Spring%202018%20-%20Slides%20and%20Materials/Session_1_TranslationAlignment.pdf
 
 ### Description
 
