@@ -8,7 +8,7 @@
 
 **YouTube link**: https://youtu.be/fYaUMVfCwms
 
-**Slides**: [Dag](http://folk.uio.no/daghaug/slides.pdf) + [Francesco](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Spring%202018%20-%20Slides%20and%20Materials/Session_7_Treebanks_II_Mambrini.pdf)
+**Slides**: [Dag Haug](http://folk.uio.no/daghaug/slides.pdf) + [Francesco Mambrini](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Spring%202018%20-%20Slides%20and%20Materials/Session_7_Treebanks_II_Mambrini.pdf)
 
 ### Description
 
