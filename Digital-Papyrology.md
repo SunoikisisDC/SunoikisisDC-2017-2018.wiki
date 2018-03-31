@@ -6,7 +6,7 @@
 
 **Convenors**: Nicola Reggiani (University of Parma), Lucia Vannini (Institute of Classical Studies, London), and Marja Vierros (University of Helsinki)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=XVcXuj-S72A
 
 **Slides**: tba
 
