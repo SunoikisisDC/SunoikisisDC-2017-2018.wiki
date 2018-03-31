@@ -38,7 +38,7 @@ The hands-on examples will mostly rely on the [Classical Language Toolkit](https
 
 ### Exercise
 
-- install Jupyter and all necessary libraries using [these instructions](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/tree/master/Spring%202018%20-%20Slides%20and%20Materials/Session_9_PoSTagging_Lemmatization)
+- install Jupyter and all necessary libraries using [these instructions](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Spring%202018%20-%20Slides%20and%20Materials/Session_9_PoSTagging_Lemmatization/INSTALL.md)
 - prepare a corpus of Ancient Greek (by re-running code above)
     - use Perseus data
     - convert the data (TEI/XML + Betacode => Plain Text + UTF-8)
