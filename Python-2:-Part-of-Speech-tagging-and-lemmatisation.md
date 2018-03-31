@@ -10,8 +10,7 @@
 
 **Slides**: https://drive.google.com/open?id=1fV_kFqZCdMyGVVqFnuT_y2umTlfp2wiC
 
-**Jupyter notebook**: https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Session_9_PoSTagging_Lemmatization.ipynb
-
+[**Jupyter notebook**](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Spring%202018%20-%20Slides%20and%20Materials/Session_9_PoSTagging_Lemmatization.ipynb)
 ### Description
 
 This lecture gives an introduction to two types of morphological annotation: **Part of Speech tagging** and **lemmatisation**, for both Ancient Greek and Latin texts. 
