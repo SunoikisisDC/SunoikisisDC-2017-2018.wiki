@@ -6,7 +6,7 @@
 
 **Convenors**: Miriam Amin, Monica Berti, Josephine Hensel and Franziska Naether (University of Leipzig)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=s2zHi1OiN-A
 
 **Slides**: tba
 
