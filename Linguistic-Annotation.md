@@ -6,7 +6,7 @@
 
 **Convenors**: Eleni Bozia (University of Florida) and Anise D'Orange Ferreira (UNESP, Brazil)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=vaXs-0Z67Ec
 
 **Slides**: tba
 
