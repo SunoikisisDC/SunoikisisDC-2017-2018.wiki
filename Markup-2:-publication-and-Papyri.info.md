@@ -8,7 +8,7 @@
 
 **YouTube link**: https://youtu.be/EzVYg7q_HM8
 
-**Slides**: tba
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Spring%202018%20-%20Slides%20and%20Materials/Session_5_Markup_II.pdf)
 
 ### Description
 
