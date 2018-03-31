@@ -6,7 +6,7 @@
 
 **Convenors**: Chiara Palladino (University of Leipzig) and Valeria Vitale (Institute of Classical Studies)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=boRwP2TFiic
 
 **Slides**: tba
 
