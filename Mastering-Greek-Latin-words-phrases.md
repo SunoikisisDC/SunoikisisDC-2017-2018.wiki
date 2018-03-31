@@ -6,7 +6,7 @@
 
 **Convenors**: [Neven Jovanović](http://orcid.org/0000-0002-9119-399X), Mia Stubičar, Ana Vragolović (University of Zagreb)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=2KiMAAouoMY
 
 **Slides**: tba
 
