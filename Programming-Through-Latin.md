@@ -6,7 +6,7 @@
 
 **Convenors**: Eleni Bozia and Angelos Barmpoutis (University of Florida)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=Vgec-8ILUd8
 
 **Slides**: tba
 
