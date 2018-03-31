@@ -31,4 +31,4 @@ May 10: NO CLASS (recess in Leipzig)
 12. [July 5: The Digital Rosetta Stone Project](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Digital-Rosetta-Stone) (Miriam Amin, Monica Berti, Josephine Hensel, Franziska Naether)
 
 ***
-\* Leipzig Students: please get in touch with Monica Berti (monica.berti@uni-leipzig.de) for information about classes and exams.
+\* Leipzig Students: please email Monica Berti (monica.berti@uni-leipzig.de) for information about classes and exams.
