@@ -6,7 +6,7 @@
 
 **Convenors**: Maryam Foradi (University of Leipzig)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=i0yzg4W0XvQ
 
 **Slides**: tba
 
