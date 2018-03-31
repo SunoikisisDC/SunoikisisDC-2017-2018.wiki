@@ -30,4 +30,5 @@ May 10: NO CLASS (recess in Leipzig)
 11. [June 28: 3D Modelling](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/3D-Modelling) (Valeria Vitale and Zena Khamash)
 12. [July 5: The Digital Rosetta Stone Project](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Digital-Rosetta-Stone) (Miriam Amin, Monica Berti, Josephine Hensel, Franziska Naether)
 
-* For Students in Leipzig: please get in touch with Monica Berti (monica.berti@uni-leipzig.de) for information about classes and exams.
+***
+\* Leipzig Students: please get in touch with Monica Berti (monica.berti@uni-leipzig.de) for information about classes and exams.
