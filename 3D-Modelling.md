@@ -6,7 +6,7 @@
 
 **Convenors**: Valeria Vitale (Institute of Classical Studies) and Zena Khamash
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=1UmrVRzFvVE
 
 **Slides**: tba
 
