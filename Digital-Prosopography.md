@@ -6,7 +6,7 @@
 
 **Convenors**: Rada Varga (Babes-Bolyai University) and Gabriel Bodard (Institute of Classical Studies)
 
-**YouTube link**: tba
+**YouTube link**: https://www.youtube.com/watch?v=zpzLxLcXtCo
 
 **Slides**: tba
 
