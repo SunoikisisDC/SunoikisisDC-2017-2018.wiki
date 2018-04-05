@@ -17,7 +17,7 @@ Class outline:
 * URIs and List of authorities
 * RDF triples and ontologies
 * Using and querying LOD
-* LOD for the Ancient World: how to use connected information in your research. The examples of Pelagios, the Portable Antiquities Scheme (PAS), Papyri,info, Nomisma.org, Ariadne and EAGLE.
+* LOD for the Ancient World: how to use connected information in your research. The examples of Pelagios, the Portable Antiquities Scheme (PAS), Papyri.info, Nomisma.org, Ariadne and EAGLE.
 
 ### Seminar readings
 * Isaksen, Leif; Simon, Rainer; Barker, Elton T. E. and de Soto Canamares, Pau (2014). Pelagios and
