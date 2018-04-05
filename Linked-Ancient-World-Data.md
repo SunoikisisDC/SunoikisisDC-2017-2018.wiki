@@ -12,13 +12,18 @@
 
 ### Description
 
-tba
+Class outline:
+
 
 ### Seminar readings
+* Isaksen, Leif; Simon, Rainer; Barker, Elton T. E. and de Soto Canamares, Pau (2014). Pelagios and
+the emerging graph of ancient world data. In: WebSci ’14: Proceedings of the 2014 ACM conference on Web
+science, ACM, pp. 197–201. (available: http://oro.open.ac.uk/43658/1/2014_Isaksen_Barker_etal_Pelagios_WebSci.pdf)
 
-* tba
+* Pett, D. E. (2014). Linking Portable Antiquities to a Wider Web. Elliott, T., Heath, S., and Muccigrosso, J.(2014).“Current Practice in Linked Open Data for the Ancient World.” New York: ISAW Papers, 7. (available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/pett/)
 
 ### Other resources
+* Linked Data: Guides and Tutorials http://linkeddata.org/guides-and-tutorials
 
 ### Essay title
 
