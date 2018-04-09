@@ -38,6 +38,7 @@ By way of conclusion, I will give an overview of the [CLTK’s contributor guide
 * [CLTK Installation](http://docs.cltk.org/en/latest/installation.html). [NB: You will not be required to install CLTK to participate during the session.]
 * [CLTK Docs](http://docs.cltk.org/en/latest/index.html)
 * DIYClassics ["Getting Started with Python/CLTK for Historical Languages"](https://diyclassics.github.io/getting-started-with-cltk/)
+* ["Q&A with Kyle P. Johnson and Luke Hollis of the Classical Language Toolkit"](https://kleos.chs.harvard.edu/?p=5836) in *Kleos@CHS:The official news bulletin of the Center for Hellenic Studies*.
 
 ### Exercises
 
