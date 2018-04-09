@@ -29,7 +29,9 @@ By way of conclusion, I will give an overview of the [CLTK’s contributor guide
 
 ### Seminar readings
 
-* tba
+* Bird, S., E. Klein, and E. Loper. 2014. *Natural Language Processing with Python: Analyzing Text with the Natural Language Toolkit*. Sebastopol, CA. [Preface](http://www.nltk.org/book/ch00.html) and [Chapter 1](https://www.nltk.org/book/ch01.html). [NB: You can skim the code-heavy sections of Ch. 1—I will cover Python basics in the session. Still, it would be a good idea to have seen what the working code looks like and, most importantly, to get a sense of what is possible with the text processing in Python.]
+* Walsh, B. and S. Horowitz. 2017. *Introduction to Text Analysis: A Coursebook*. [https://legacy.gitbook.com/book/bmw9t/introduction-to-text-analysis/details](https://legacy.gitbook.com/book/bmw9t/introduction-to-text-analysis/details). Specifically, [Why Read with a Computer](https://bmw9t.gitbooks.io/introduction-to-text-analysis/content/issues/why-read-with-a-computer.html), [Close Reading and Sources](https://bmw9t.gitbooks.io/introduction-to-text-analysis/content/close-reading/close-reading.html), and [How Computers Read Texts](https://bmw9t.gitbooks.io/introduction-to-text-analysis/content/cyborg-readers/computer-reading.html).
+* Underwood, T. 2015. "Seven ways humanists are using computers to understand text." *The Stone and the Shell* blog, [https://tedunderwood.com/2015/06/04/seven-ways-humanists-are-using-computers-to-understand-text/](https://tedunderwood.com/2015/06/04/seven-ways-humanists-are-using-computers-to-understand-text/)
 
 ### Other resources
 
