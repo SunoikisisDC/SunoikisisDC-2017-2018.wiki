@@ -33,12 +33,12 @@ By way of conclusion, I will give an overview of the [CLTK’s contributor guide
 * Walsh, B. and S. Horowitz. 2017. *Introduction to Text Analysis: A Coursebook*. [https://legacy.gitbook.com/book/bmw9t/introduction-to-text-analysis/details](https://legacy.gitbook.com/book/bmw9t/introduction-to-text-analysis/details). Specifically, [Why Read with a Computer](https://bmw9t.gitbooks.io/introduction-to-text-analysis/content/issues/why-read-with-a-computer.html), [Close Reading and Sources](https://bmw9t.gitbooks.io/introduction-to-text-analysis/content/close-reading/close-reading.html), and [How Computers Read Texts](https://bmw9t.gitbooks.io/introduction-to-text-analysis/content/cyborg-readers/computer-reading.html).
 * Underwood, T. 2015. "Seven ways humanists are using computers to understand text." *The Stone and the Shell* blog, [https://tedunderwood.com/2015/06/04/seven-ways-humanists-are-using-computers-to-understand-text/](https://tedunderwood.com/2015/06/04/seven-ways-humanists-are-using-computers-to-understand-text/)
 
-### Other resources
+### Links and other resources
 
-### Essay title
+* [CLTK Installation](http://docs.cltk.org/en/latest/installation.html). [NB: You will not be required to install CLTK to participate during the session.]
+* [CLTK Docs](http://docs.cltk.org/en/latest/index.html)
+* DIYClassics ["Getting Started with Python/CLTK for Historical Languages"](https://diyclassics.github.io/getting-started-with-cltk/)
 
-tba
+### Exercises
 
-### Exercise
-
-tba
+* [CLTK Beginners' Exercises](https://github.com/cltk/cltk/wiki/Beginners%27-exercises). [NB: This is meant primarily for interested students looking for next steps with CLTK after the session.]
