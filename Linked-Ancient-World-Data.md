@@ -17,7 +17,7 @@ Class outline:
 * URIs and Authority Lists
 * RDF and Data
 * Using and querying LOD
-* LOD for the Ancient World: how to use connected information in your research. The examples of Pelagios, the Portable Antiquities Scheme (PAS), Papyri.info, Nomisma.org, CLAROS and EAGLE.
+* LOD for the Ancient World: how to use connected information in your research. The examples of Pelagios, Papyri.info, Open Context, Nomisma.org, CLAROS and Ariadne.
 
 ### Seminar readings
 #### Read
@@ -34,7 +34,7 @@ science*, ACM (2014), pp. 197–201. (available: http://oro.open.ac.uk/43658/1/2
 
 ### Essay title
 
-tba
+Compare the benefits and limitations of the light-weight approach to Linked Open Data and more complex and detailed models such as, for example, the CIDOC-CRM. What each of them offers in terms of usability, accuracy and longer-term preservation, especially in the field of classical studies? 
 
 ### Exercise
 
