@@ -8,7 +8,7 @@
 
 **YouTube link**: https://www.youtube.com/watch?v=Pcs6vJjjsjY
 
-**Slides**: tba
+**Slides**: [Linked Ancient World Data](https://docs.google.com/presentation/d/1QCEDYGYaJlE7P9XdeEIJecfcB2fYOOGGwpD7RlxkvBg/edit?usp=sharing)
 
 ### Description
 
