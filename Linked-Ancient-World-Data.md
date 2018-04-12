@@ -21,11 +21,10 @@ Class outline:
 
 ### Seminar readings
 #### Read
-* Noble, Keir, *Against Linked Open Data* (2017). (available: https://medium.com/@drkeir/against-linked-open-data-502a53b62fb7)
-
 * Isaksen, Leif, Rainer Simon, Elton T. E. Barker, and Pau de Soto Canamares, "Pelagios and
 the emerging graph of ancient world data." In: *WebSci ’14: Proceedings of the 2014 ACM conference on Web
 science*, ACM (2014), pp. 197–201. (available: http://oro.open.ac.uk/43658/1/2014_Isaksen_Barker_etal_Pelagios_WebSci.pdf)
+* Noble, Keir, *Against Linked Open Data* (2017). (available: https://medium.com/@drkeir/against-linked-open-data-502a53b62fb7)
 
 #### Skim
 * Berners-Lee, Tim, *Linked Data*, 2006. (available: https://www.w3.org/DesignIssues/LinkedData.html)
