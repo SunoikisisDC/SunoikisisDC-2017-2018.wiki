@@ -34,11 +34,11 @@ science*, ACM (2014), pp. 197–201. (available: http://oro.open.ac.uk/43658/1/2
 
 ### Essay title
 
-Compare the benefits and limitations of the light-weight approach to Linked Open Data and more complex and detailed models such as, for example, the CIDOC-CRM. What each of them offers in terms of usability, accuracy and longer-term preservation, especially in the field of classical studies? 
+Compare the benefits and limitations of the light-weight approach to Linked Open Data with more complex and detailed models such as, for example, the CIDOC-CRM. What does each of them offer in terms of usability, accuracy and longer-term preservation, especially in the field of classical studies? 
 
 ### Exercise
 
-Choose one of the LOD projects we discussed, and perform a dozen queries via their search interfaces, according to your own research interests. Try to differentiate your approach searching, for example, for dates, places, types of objects and keywords. Analyse the results, trying different filters (for example by area, by period, or by provenance). Do you notice any trend in the data? Do you think they may suggest some phenomenon that could be further investigated? What kind of information you would have liked to query but was not available?
+Choose one of the LOD projects we discussed, and perform a dozen queries via their search interfaces, according to your own research interests. Try to differentiate your approach searching, for example, for dates, places, types of objects and keywords. Analyse the results, trying different filters (for example by area, by period, or by provenance). Do you notice any trend in the data? Do you think they may suggest some phenomenon that could be further investigated? What kind of information would you have liked to query but was not available?
 
 **Optional**:
 Choose a short text and identify all the references to people and/or places. Following the guidelines of the simple [LAWD ontology](https://github.com/lawdi/LAWD), try to express what you know (or don’t know) about those people and places in RDF format. Don't forget to disambiguate the entities against lists of authorities (like [VIAF](https://viaf.org/) for people or [Pleiades](https://pleiades.stoa.org/) for places). Feel free to use other ontologies in combination, or to mint mock new relationships, if you can’t find what you need in the existing ontologies, but remember to name your new mock ontology and use the chosen prefix consistently. As an alternative, you can try describing a number of ancient artefacts, looking at the example of the Rosetta Stone in the British Museum that we discussed during the class.
