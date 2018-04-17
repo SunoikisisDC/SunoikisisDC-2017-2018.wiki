@@ -10,7 +10,7 @@
 
 **Slides**: tba
 
-**Notebook**: [https://mybinder.org/v2/gh/diyclassics/sunoikisisdc-cltk/master?filepath=cltk-pipeline.ipynb]
+**Notebook**: https://mybinder.org/v2/gh/diyclassics/sunoikisisdc-cltk/master?filepath=cltk-pipeline.ipynb
 
 ### Description
 
