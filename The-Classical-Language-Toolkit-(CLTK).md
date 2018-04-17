@@ -10,6 +10,8 @@
 
 **Slides**: tba
 
+**Notebook**: [https://mybinder.org/v2/gh/diyclassics/sunoikisisdc-cltk/master?filepath=cltk-pipeline.ipynb]
+
 ### Description
 
 The [Classical Language Toolkit](http://cltk.org/) (CLTK) is a free and open-source [Python](https://www.python.org/) package that offers text analysis and natural language processing (NLP) support for the languages of Ancient, Classical, and Medieval Eurasia. Language-specific tokenizers, lemmatizers, POS-taggers, morphological parsers, etc. are available, under development, or in the feature-request list for several historical languages; Latin and Greek functionality are currently most complete.
