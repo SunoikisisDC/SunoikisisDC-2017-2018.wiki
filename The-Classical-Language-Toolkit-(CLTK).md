@@ -8,7 +8,7 @@
 
 **YouTube link**: https://www.youtube.com/watch?v=ADFt6yWgEKI
 
-**Slides**: tba
+**Slides**: http://bit.ly/sunoikisisdc-2018-cltk-slides
 
 **Notebook**: https://mybinder.org/v2/gh/diyclassics/sunoikisisdc-cltk/master?filepath=cltk-pipeline.ipynb
 
