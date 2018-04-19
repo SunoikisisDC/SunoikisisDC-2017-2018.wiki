@@ -25,7 +25,7 @@ In this SunoikisisDC session, I will use the CLTK to demonstrate a typical NLP p
 5. POS-Tagging
 6. Creating & visualizing frequency distributions
 
-This pipeline will be presented in a series of interactive [Jupyter Notebooks](http://jupyter.org/) through [Binder](https://mybinder.org/) (Link will be available on Fri. Apr. 13). 
+This pipeline will be presented in a series of interactive [Jupyter Notebooks](http://jupyter.org/) through [Binder](https://mybinder.org/).
 
 By way of conclusion, I will give an overview of the [CLTK’s contributor guidelines](https://github.com/cltk/cltk/wiki/Quickstart-for-contributors) and workflows using GitHub. The project is under active development and there are many opportunities for students in classical languages and related fields to contribute new tools (or improve existing ones!) for Latin and Greek, but even more so for the CLTK’s ever growing list of supported languages.
 
