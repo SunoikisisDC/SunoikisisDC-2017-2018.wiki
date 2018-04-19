@@ -44,4 +44,5 @@ By way of conclusion, I will give an overview of the [CLTK’s contributor guide
 
 ### Exercises
 
-* [CLTK Beginners' Exercises](https://github.com/cltk/cltk/wiki/Beginners%27-exercises). [NB: This is meant primarily for interested students looking for next steps with CLTK after the session.]
+* Pick a text of your own from the Latin Library and take it through the same text analysis pipeline. Take note of any "errors" or irregularities in the results, e.g. an incorrect lemmatization or a dubious POS tag. Also describe how the frequency distribution for your text compares to my example from Cicero—do the same words appear in the top 10? top 25? Does the curve in the frequency plot look the same? NB: If you do not work in Latin, you can try a text in any language supported by CLTK. If you go this route, it would be particularly interesting to document difficulties, dead ends, and again "errors" or irregularities that you notice. Any questions about the process can be added to the GitHub "Issues" page for this presentation: https://github.com/diyclassics/sunoikisisdc-cltk/issues.
+* If you are interested in more resources for working with CLTK, see the [CLTK Beginners' Exercises](https://github.com/cltk/cltk/wiki/Beginners%27-exercises). [NB: This is meant primarily for interested students looking for next steps with CLTK after the session.]
