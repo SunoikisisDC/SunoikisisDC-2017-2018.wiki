@@ -4,7 +4,7 @@
 
 **Thursday June 21, 2018, 17h00-18h15 CEST**
 
-**Convenors**: Nicola Reggiani (University of Parma), Lucia Vannini (Institute of Classical Studies, London), and Marja Vierros (University of Helsinki)
+**Convenors**: Nicola Reggiani (University of Parma) and Marja Vierros (University of Helsinki)
 
 **YouTube link**: https://www.youtube.com/watch?v=XVcXuj-S72A
 
