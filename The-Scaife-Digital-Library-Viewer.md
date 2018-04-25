@@ -12,18 +12,31 @@
 
 ### Description
 
-tba
+The Scaife Viewer is a new open-source reading environment for the Perseus
+Digital Library, developed as part of the Open Greek and Latin Project.
+This seminar will provide a tour of the Scaife Viewer, explain the
+underlying architecture and technologies used, describe how texts
+can be prepared for inclusion, and how people can contribute to the code.
 
-### Seminar readings
+### Outline
 
-* tba
+* History and Motivation
+* UI Tour Part 1
+* The Text Pipeline
+* CTS, CapiTainS, and Nautilus
+* Architectural Overview
+* UI tour part 2
+* The Widget Architecture
+* Techologies used
+* Some code examples
+* How to Contribute
+* Roadmap for Future Work
 
-### Other resources
+### Links
 
-### Essay title
-
-tba
-
-### Exercise
-
-tba
+* [Open Greek and Latin Project](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/)
+* [Scaife Viewer](https://scaife.perseus.org/)
+* [About the Scaife Viewer](https://scaife.perseus.org/about/)
+* [CapiTainS Guidelines](http://capitains.org/pages/guidelines)
+* [Scaife Viewer Source Code](https://github.com/scaife-viewer/scaife-viewer)
+* [Ways to Contribute](https://github.com/scaife-viewer/scaife-viewer/wiki/Ways-to-Contribute)
