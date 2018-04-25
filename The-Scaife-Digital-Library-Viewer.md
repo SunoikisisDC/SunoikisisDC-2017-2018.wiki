@@ -27,7 +27,7 @@ can be prepared for inclusion, and how people can contribute to the code.
 * Architectural Overview
 * UI tour part 2
 * The Widget Architecture
-* Techologies used
+* Technologies used
 * Some code examples
 * How to Contribute
 * Roadmap for Future Work
