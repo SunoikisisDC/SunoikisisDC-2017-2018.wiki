@@ -40,12 +40,19 @@ Gonzalez, S. B., Passarotti, M. (2014) “Challenges in Enhancing the Index Thom
 Case Studies of Stylometric Research
 
 •	Authorship of Ronald Reagan’s Radio Addresses
+http://www.stat.columbia.edu/~gelman/stuff_for_blog/Airoldi_PS_Final.pdf
 •	“Double Falsehood”
+http://www.latimes.com/science/sciencenow/la-sci-sn-shakespeare-play-linguistic-analysis-20150410-story.html
 •	The Style of Numbers behind a Number of Styles
+https://web.archive.org/web/20060630113842/chronicle.com/temp/reprint.php?id=4fvlt82gn640d1rp48srbpjsvlzhmyrs
 •	Making Hit Music into Science
-•	Forensic Linguistics
+http://news.bbc.co.uk/2/hi/5083986.stm?ls
+•	Forensic Linguistic
+http://uir.unisa.ac.za/bitstream/handle/10500/13324/dissertation_michell_cs.pdf?sequence=1
 •	Forensic Analysis of Instant Messaging
+http://www.techrepublic.com/resource-library/whitepapers/classification-of-instant-messaging-communications-for-forensics-analysis/
 •	Deception in Instant Messaging
+http://ieeexplore.ieee.org/document/1265079/?tp=&arnumber=1265079&contentType=Conference Publications&sortType=asc_p_Sequence&filter=AND(p_IS_Number:28293)&rowsPerPage=75
 
 
 ### Essay title
