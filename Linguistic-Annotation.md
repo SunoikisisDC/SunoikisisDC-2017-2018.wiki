@@ -20,13 +20,14 @@ Additionally stylometric analysis will be presented against the backdrop of the 
 
 ### Seminar readings
 
-Required Readings:
+**Required Readings:**
+
 A. Bozia, E. 2016. Atticism: The Language of 5th-century Oratory or a Quantifiable Stylistic Phenomenon? Open Linguistics 2.1
 https://www.degruyter.com/view/j/opli.2016.2.issue-1/opli-2016-0029/opli-2016-0029.xml?format=INT
 
 Eder, M. et al. (2013) “Stylometry with R: a suite of tools.” In Digital Humanities 2013 Conference Abstracts. Lincoln 2013, 487-489.
 
-Additional Bibliography:
+**Additional Bibliography:**
 
 Bamman, D., Crane G. (2006) “The Design and Use of a Latin Dependency Treebank. In Proceedings of the Fifth Workshop on Treebanks and Linguistic Theories (TLT 2006). Prague: ÚFAL MFF UK, 67-78.
 
@@ -34,7 +35,7 @@ Bamman, D. & Crane, G. (2010). Corpus Linguistics, Treebanks and the Reinvention
 
 Gonzalez, S. B., Passarotti, M. (2014) “Challenges in Enhancing the Index Thomisticus Treebank with Semantic and Pragmatic Annotation.” In V. Enrich, E. Hinrichs, D. De Kok, P. Osenova, A. Prepiorkowski, eds., Proceedings of the Thirteenth International Workshop on Treebanks and Linguistic Theories (TLT-13). December 12-13, 2014, Tübingen, Germany, Department of Linguistics, University of Tübingen, Germany, 265-270, 2014.
 
-### Other resources
+**### Other resources**
 
 Case Studies of Stylometric Research
 
