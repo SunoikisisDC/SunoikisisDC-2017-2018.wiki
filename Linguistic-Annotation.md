@@ -23,6 +23,7 @@ Additionally stylometric analysis will be presented against the backdrop of the 
 **Required Readings:**
 
 A. Bozia, E. 2016. Atticism: The Language of 5th-century Oratory or a Quantifiable Stylistic Phenomenon? Open Linguistics 2.1
+
 https://www.degruyter.com/view/j/opli.2016.2.issue-1/opli-2016-0029/opli-2016-0029.xml?format=INT
 
 Eder, M. et al. (2013) “Stylometry with R: a suite of tools.” In Digital Humanities 2013 Conference Abstracts. Lincoln 2013, 487-489.
@@ -41,16 +42,22 @@ Case Studies of Stylometric Research
 
 •	Authorship of Ronald Reagan’s Radio Addresses
 http://www.stat.columbia.edu/~gelman/stuff_for_blog/Airoldi_PS_Final.pdf
+
 •	“Double Falsehood”
 http://www.latimes.com/science/sciencenow/la-sci-sn-shakespeare-play-linguistic-analysis-20150410-story.html
+
 •	The Style of Numbers behind a Number of Styles
 https://web.archive.org/web/20060630113842/chronicle.com/temp/reprint.php?id=4fvlt82gn640d1rp48srbpjsvlzhmyrs
+
 •	Making Hit Music into Science
 http://news.bbc.co.uk/2/hi/5083986.stm?ls
+
 •	Forensic Linguistic
 http://uir.unisa.ac.za/bitstream/handle/10500/13324/dissertation_michell_cs.pdf?sequence=1
+
 •	Forensic Analysis of Instant Messaging
 http://www.techrepublic.com/resource-library/whitepapers/classification-of-instant-messaging-communications-for-forensics-analysis/
+
 •	Deception in Instant Messaging
 http://ieeexplore.ieee.org/document/1265079/?tp=&arnumber=1265079&contentType=Conference Publications&sortType=asc_p_Sequence&filter=AND(p_IS_Number:28293)&rowsPerPage=75
 
