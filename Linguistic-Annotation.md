@@ -36,7 +36,7 @@ Bamman, D. & Crane, G. (2010). Corpus Linguistics, Treebanks and the Reinvention
 
 Gonzalez, S. B., Passarotti, M. (2014) “Challenges in Enhancing the Index Thomisticus Treebank with Semantic and Pragmatic Annotation.” In V. Enrich, E. Hinrichs, D. De Kok, P. Osenova, A. Prepiorkowski, eds., Proceedings of the Thirteenth International Workshop on Treebanks and Linguistic Theories (TLT-13). December 12-13, 2014, Tübingen, Germany, Department of Linguistics, University of Tübingen, Germany, 265-270, 2014.
 
-### Other resources**
+**Other resources**
 
 Case Studies of Stylometric Research
 
