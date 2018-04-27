@@ -8,7 +8,7 @@
 
 **YouTube link**: https://www.youtube.com/watch?v=NFiNYEDxr-0
 
-[**Slides**[(https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Summer%202018%20-%20Slides%20and%20Materials/Session_3_Scaife_Digital_Library_Viewer.pdf)
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Summer%202018%20-%20Slides%20and%20Materials/Session_3_Scaife_Digital_Library_Viewer.pdf)
 
 ### Description
 
