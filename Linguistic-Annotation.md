@@ -52,6 +52,8 @@ _______(2003) "Les particules: une classe des mots à suprimer en grec ancien?" 
 
 Gonzalez, S. B., Passarotti, M. (2014) “Challenges in Enhancing the Index Thomisticus Treebank with Semantic and Pragmatic Annotation.” In V. Enrich, E. Hinrichs, D. De Kok, P. Osenova, A. Prepiorkowski, eds., Proceedings of the Thirteenth International Workshop on Treebanks and Linguistic Theories (TLT-13). December 12-13, 2014, Tübingen, Germany, Department of Linguistics, University of Tübingen, Germany, 265-270, 2014.
 
+Mendes, Amália et al. (2016). Modality annotation for Portuguese: from manual annotation to automatic labeling, LiLT, 14 (5): 1-38. <http://repositorio.ul.pt/bitstream/10451/30693/1/Mendes_et_al_Lilt_2016.pdf> (An example of modality annotation for a modern language.)
+
 Palmer, F. R. (1986) _Mood and Modality_. Cambridge. CUP. 
 
 Rooy, Raf Van (2016) The Relevance of Evidentiality for Ancient Greek: Some Explorative Steps through Plato. _Journal of Greek Linguistics_,16 (1): 3–46 <http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01502002>
