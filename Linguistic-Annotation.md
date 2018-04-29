@@ -32,9 +32,9 @@ Eder, M. et al. (2013) “Stylometry with R: a suite of tools.” In Digital Hum
 
 B. « Bibliography about Greek Particles (1935-2010) ​Martín Páez », _Syntaktika_, 2012, 42: 3-43. <http://journals.openedition.org/syntaktika/120>
 
-Duran López, M. 2000. "Las particulas griegas et las funciones de la comunicación", _Revista Española de Linguística,_ 30: 45-76. <https://dialnet.unirioja.es/servlet/articulo?codigo=41378>
+Duran López, M. (2000) "Las particulas griegas et las funciones de la comunicación", _Revista Española de Linguística,_ 30: 45-76. <https://dialnet.unirioja.es/servlet/articulo?codigo=41378>
 
-SIL International 2018. "Epistemic modality". The SIL Glossary of Linguistic Terms.   <https://glossary.sil.org/term/epistemic-modality>.
+SIL International (2018) "Epistemic modality". The SIL Glossary of Linguistic Terms.   <https://glossary.sil.org/term/epistemic-modality>.
 
 **Additional Bibliography:**
 
@@ -42,15 +42,32 @@ Bamman, D., Crane G. (2006) “The Design and Use of a Latin Dependency Treebank
 
 Bamman, D. & Crane, G. (2010). Corpus Linguistics, Treebanks and the Reinvention of Philology. Informatik, 1 p.542-551 Available: http://subs.emis.de/LNI/Proceedings/Proceedings176/558.pdf (Portuguese translation: Linguística de corpus, treebanks e a reinvenção da filologia, In Ferreira (org) Introdução aos textos clássicos na era digital do terceiro milênio. P.19-32 http://www.letraria.net/site/introducao-aos-textos-classicos-na-era-digital-do-terceiro-milenio/)
 
-Denniston, J.D. 1954. _The Greek Particles_. Oxford/Clarendon Press.
+Denniston, J.D. (1954) _The Greek Particles_. Oxford/Clarendon Press.
 
-Duhoux, Y. 1997. "Grec écrit et grec parlé" In Rijksbaron (ed.). _New Approaches to Greek Particles_.  Amsterdam: Brill. 
+Delgado, José M. J. (2014) Adverbios, partículas y marcadores del discurso: αὖ y αὖθις en los historiadores griegos, _Emerita, Revista de Lingüística y Filología Clásica_, LXXXII 2: 223-247
 
-_______2003. "Les particules: une classe des mots à suprimer en grec ancien?" In Crespo et al. (eds) _Word Classes and Related Topics in Ancient Greek_. Louvain: Peeters. p.519-536.
+Duhoux, Y. (1997) "Grec écrit et grec parlé" In Rijksbaron (ed.). _New Approaches to Greek Particles_.  Amsterdam: Brill. 
+
+_______(2003) "Les particules: une classe des mots à suprimer en grec ancien?" In Crespo et al. (eds) _Word Classes and Related Topics in Ancient Greek_. Louvain: Peeters. p.519-536.
 
 Gonzalez, S. B., Passarotti, M. (2014) “Challenges in Enhancing the Index Thomisticus Treebank with Semantic and Pragmatic Annotation.” In V. Enrich, E. Hinrichs, D. De Kok, P. Osenova, A. Prepiorkowski, eds., Proceedings of the Thirteenth International Workshop on Treebanks and Linguistic Theories (TLT-13). December 12-13, 2014, Tübingen, Germany, Department of Linguistics, University of Tübingen, Germany, 265-270, 2014.
 
-Palmer, F. R. 1986. _Mood and Modality_. Cambridge. CUP. 
+Palmer, F. R. (1986) _Mood and Modality_. Cambridge. CUP. 
+
+Rooy, Raf Van (2016) The Relevance of Evidentiality for Ancient Greek: Some Explorative Steps through Plato. _Journal of Greek Linguistics_,16 (1): 3–46 <http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01502002>
+
+Smyth, Herbert Weir (1920) _A Greek Grammar for Schools and Colleges_. New York/Cincinnati/Chicago:
+American Book Company <http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0007>
+
+Thijs, Kees (2017) The Attic particle μήν Intersubjectivity, contrast and polysemy, _Journal of Greek Linguistics_,17 (1): 73-112.<http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01701005>
+
+Older sources available on particles:
+
+- Hoogeveens, H. (1829) _Greek Particles_. Abridged and translated into English by the Rev.John Seager. <https://archive.org/details/greekparticles00hooguoft>
+
+- Misener, G. (1904). The Meaning of ΓΑΡ. Dissertation. The University of Chicago. <https://archive.org/details/meaningofgar00miserich>
+
+- Paley, F.A. (1881) _A Short Treatise on The Greek Particles and Their Combinations According to Attic Usage_. Cambridge: Deighton Bell.<https://archive.org/details/shorttreatiseong00palerich>
 
 **Other resources**
 
