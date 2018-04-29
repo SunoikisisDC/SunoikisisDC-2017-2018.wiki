@@ -57,7 +57,7 @@ Palmer, F. R. (1986) _Mood and Modality_. Cambridge. CUP.
 Rooy, Raf Van (2016) The Relevance of Evidentiality for Ancient Greek: Some Explorative Steps through Plato. _Journal of Greek Linguistics_,16 (1): 3–46 <http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01502002>
 
 Smyth, Herbert Weir (1920) _A Greek Grammar for Schools and Colleges_. New York/Cincinnati/Chicago:
-American Book Company <http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0007>
+American Book Company <http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0007> **See also** [Particles](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0007%3Apart%3D4%3Achapter%3D60)
 
 Thijs, Kees (2017) The Attic particle μήν Intersubjectivity, contrast and polysemy, _Journal of Greek Linguistics_,17 (1): 73-112.<http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01701005>
 
@@ -125,4 +125,4 @@ A. What are the challenges in data querying? Consider aspects of authorial style
 
 A. After exploring the source code of the metric system, try to add an additional metric. Then annotate a few sentences and try to run them through the metric system. Finally, use stylo to rerun the same data and compare the results.
 
-B. i) Smyth in paragraph 1094 describes the particle roles as sentence adverbs. In what kind of existing texts of AGDT and Perseus D.L. Scaife Viewer are we likely to find examples that express certainty?  How are they translated on available texts on Ugarit? Can we notice some differences in their use? ii) If you study Greek, discuss a possible tagset to annotate particles.
+B. i) Smyth in paragraph [1094](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0007:id=s1094) describes the particle roles as sentence adverbs. In what kind of existing texts of AGDT and Perseus D.L. Scaife Viewer are we likely to find examples that express certainty?  How are they translated on available texts on Ugarit? Can we notice some differences in their use? ii) If you study Greek, discuss a possible tagset to annotate particles.
