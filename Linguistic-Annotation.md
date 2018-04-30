@@ -56,6 +56,8 @@ Mendes, Amália et al. (2016). Modality annotation for Portuguese: from manual a
 
 Palmer, F. R. (1986) _Mood and Modality_. Cambridge. CUP. 
 
+Redondo, Moyano (1993). El repertorio de las particulas en griego antiguo, _Veleia_, 10:221-27.
+
 Rooy, Raf Van (2016) The Relevance of Evidentiality for Ancient Greek: Some Explorative Steps through Plato. _Journal of Greek Linguistics_,16 (1): 3–46 <http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01502002>
 
 Smyth, Herbert Weir (1920) _A Greek Grammar for Schools and Colleges_. New York/Cincinnati/Chicago:
