@@ -42,6 +42,8 @@ Bamman, D., Crane G. (2006) “The Design and Use of a Latin Dependency Treebank
 
 Bamman, D. & Crane, G. (2010). Corpus Linguistics, Treebanks and the Reinvention of Philology. Informatik, 1 p.542-551 Available: http://subs.emis.de/LNI/Proceedings/Proceedings176/558.pdf (Portuguese translation: Linguística de corpus, treebanks e a reinvenção da filologia, In Ferreira (org) Introdução aos textos clássicos na era digital do terceiro milênio. P.19-32 http://www.letraria.net/site/introducao-aos-textos-classicos-na-era-digital-do-terceiro-milenio/)
 
+Coulter, George H.   2009. "Greek particles: just a literary phenomenon?" In Bakker, S. & Wakker, G (eds) _Discourse Cohesion in Ancient Greek_. Leiden/Boston: Brill. 
+
 Denniston, J.D. (1954) _The Greek Particles_. Oxford/Clarendon Press.
 
 Delgado, José M. J. (2014) Adverbios, partículas y marcadores del discurso: αὖ y αὖθις en los historiadores griegos, _Emerita, Revista de Lingüística y Filología Clásica_, LXXXII 2: 223-247
