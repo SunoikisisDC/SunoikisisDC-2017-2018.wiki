@@ -77,7 +77,15 @@ Older sources available on particles:
 
 **Other resources**
 
-Case Studies of Stylometric Research
+**Metric System**
+
+http://www.metreex.org
+
+**Stylo R package**
+
+https://sites.google.com/site/computationalstylistics/stylo
+
+**Case Studies of Stylometric Research**
 
 •	Authorship of Ronald Reagan’s Radio Addresses
 http://www.stat.columbia.edu/~gelman/stuff_for_blog/Airoldi_PS_Final.pdf
