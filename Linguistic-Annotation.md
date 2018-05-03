@@ -129,6 +129,6 @@ A. What are the challenges in data querying? Consider aspects of authorial style
 
 ### Exercises
 
-A. After exploring the source code of the metric system, try to add an additional metric. Then annotate a few sentences and try to run them through the metric system. Finally, use stylo to rerun the same data and compare the results.
+A. After exploring the source code of the metric system, try to add an additional metric. Then try to run the sentences through the new metric system. Finally, use stylo to rerun the same data and compare the results.
 
 B. i) Smyth in paragraph [1094](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0007:id=s1094) describes the particle roles as sentence adverbs. In what kind of existing texts of AGDT and Perseus D.L. Scaife Viewer are we likely to find examples that express certainty?  How are they translated on available texts on Ugarit? Can we notice some differences in their use? ii) If you study Greek, discuss a possible tagset to annotate particles.
