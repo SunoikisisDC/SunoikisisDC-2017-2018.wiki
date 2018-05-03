@@ -60,12 +60,12 @@ Palmer, F. R. (1986) _Mood and Modality_. Cambridge. CUP.
 
 Redondo, Moyano (1993). El repertorio de las particulas en griego antiguo, _Veleia_, 10:221-27.
 
-Rooy, Raf Van (2016) The Relevance of Evidentiality for Ancient Greek: Some Explorative Steps through Plato. _Journal of Greek Linguistics_,16 (1): 3–46 <http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01502002>
-
 Smyth, Herbert Weir (1920) _A Greek Grammar for Schools and Colleges_. New York/Cincinnati/Chicago:
 American Book Company <http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0007> **See also** [Particles](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0007%3Apart%3D4%3Achapter%3D60)
 
 Thijs, Kees (2017) The Attic particle μήν Intersubjectivity, contrast and polysemy, _Journal of Greek Linguistics_,17 (1): 73-112.<http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01701005>
+
+Van Rooy, Raf (2016) The Relevance of Evidentiality for Ancient Greek: Some Explorative Steps through Plato. _Journal of Greek Linguistics_,16 (1): 3–46 <http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01502002>
 
 Older sources available on particles:
 
