@@ -11,6 +11,7 @@ B. Greek Particles and Treebank Annotation (Anise D'Orange Ferreira)
 **YouTube link**: https://www.youtube.com/watch?v=vaXs-0Z67Ec
 
 **Slides**: [1. Textual Analysis](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Summer%202018%20-%20Slides%20and%20Materials/Session_4_Textual_Analysis.pdf)
+[2. Particles and Treebank Annotation](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Summer%202018%20-%20Slides%20and%20Materials/Session_4_Textual_Analysis.pdf)
 
 ### Description
 
