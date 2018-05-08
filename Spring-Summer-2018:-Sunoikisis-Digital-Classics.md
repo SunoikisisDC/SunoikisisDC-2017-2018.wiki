@@ -1,5 +1,5 @@
 ### Spring 2018 (January–March; chaired by Gabriel Bodard)
-All sessions Thursdays, 17:00–18:15 Central European Time (UTC+2)
+All sessions Thursdays, 17:00–18:15 Central European Time (UTC+1)
 
 1. [January 25: Translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Translation-alignment) (Maryam Foradi, Tariq Yousef, Gabriel Bodard)
 2. [February 1: Collaborative editing/resources](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Collaborative-editing) (Gabriel Bodard, Emma Bridges, Lucia Vannini)
@@ -13,7 +13,7 @@ All sessions Thursdays, 17:00–18:15 Central European Time (UTC+2)
 
 ***
 ### Summer 2018 (April–July; chaired by Monica Berti and Gregory R. Crane)
-All sessions Thursdays, 17:00–18:15 Central European Summer Time (UTC+1)
+All sessions Thursdays, 17:00–18:15 Central European Summer Time (UTC+2)
 
 1. [April 12: Linked Ancient World Data](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Linked-Ancient-World-Data) (Hugh Cayless, Valeria Vitale)
 2. [April 19: The Classical Language Toolkit (CLTK)](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/The-Classical-Language-Toolkit-(CLTK)) (Patrick J. Burns)
