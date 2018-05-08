@@ -1,5 +1,5 @@
 ### Spring 2018 (January–March; chaired by Gabriel Bodard)
-All sessions Thursdays, 17:00–18:15 Central European Time (UTC+1)
+All sessions Thursdays, 17:00–18:15 Central European Time (UTC+2)
 
 1. [January 25: Translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Translation-alignment) (Maryam Foradi, Tariq Yousef, Gabriel Bodard)
 2. [February 1: Collaborative editing/resources](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Collaborative-editing) (Gabriel Bodard, Emma Bridges, Lucia Vannini)
