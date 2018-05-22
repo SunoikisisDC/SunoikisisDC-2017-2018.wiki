@@ -12,7 +12,9 @@
 
 ### Description
 
-tba
+* Origins and development of prosopography
+* Prosopography as structured data
+* Persons & names annotations
 
 ### Seminar readings
 
