@@ -22,6 +22,12 @@
 
 ### Other resources
 
+•Mark Depauw and Bart Van Beek, “People in Greek Documentary Papyri. First Results of a Research Project”, Journal of Juristic Papyrology 39, 2009, pp. 31-47. Available: http://www.trismegistos.org/ref/depauw_vanbeek.pdf 
+•Bradley, J. (2016), Factoids: A site that introduces Factoid Prosopography. King’s College London. Chapters: "What is factoid prosopography all about?" and "FPO: Factoid Prosopography Ontology."
+•Mark Depauw and Bart Van Beek, “People in Greek Documentary Papyri. First Results of a Research Project”, Journal of Juristic Papyrology 39, 2009, pp. 31-47. Available: http://www.trismegistos.org/ref/depauw_vanbeek.pdf 
+•Koenraad Verboven, Myriam Carlier and Jan Dumolyn, “A Short Manual to the Art of Prosopography”. in : K.S.B. Keats-Rohan (ed.), Prosopography Approaches and Applications: A Handbook, Oxford, 2007, pp. 35-69. Available: http://prosopography.modhist.ox.ac.uk/images/01%20Verboven%20pdf.pdf 
+• Saskia Hin, Dalia Amor Conde and Aadam Lenart, “New light on Roman census papyri through semi-automated record linkage”, Historical Methods: A Journal of Quantitative and Interdisciplinary History, 49:1, 2016, pp. 50-65. 
+
 ### Essay title
 
 tba
