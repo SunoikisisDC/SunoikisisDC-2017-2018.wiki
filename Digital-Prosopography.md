@@ -8,7 +8,7 @@
 
 **YouTube link**: https://www.youtube.com/watch?v=zpzLxLcXtCo
 
-**Slides**: https://docs.google.com/presentation/d/1r4DvQbFaT2MK-3F4wzcYX6Pr1WYyjJh88aUQkJsTpCk/edit#slide=id.g3b51434ca4_5_4
+**Slides**: https://docs.google.com/presentation/d/1r4DvQbFaT2MK-3F4wzcYX6Pr1WYyjJh88aUQkJsTpCk/edit?usp=sharing
 
 ### Description
 
