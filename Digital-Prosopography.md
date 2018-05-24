@@ -8,7 +8,7 @@
 
 **YouTube link**: https://www.youtube.com/watch?v=zpzLxLcXtCo
 
-**Slides**: tba
+**Slides**: https://docs.google.com/presentation/d/1r4DvQbFaT2MK-3F4wzcYX6Pr1WYyjJh88aUQkJsTpCk/edit#slide=id.g3b51434ca4_5_4
 
 ### Description
 
@@ -16,11 +16,10 @@ In this session we will discuss the origins and development of prosopography as 
 
 ### Seminar readings
 
-* tba
+* Bodard, G., Cayless, H., Depauw, M., Isaksen, I., Lawrence, K.F., Rahtz, S.P.Q. (2017). “Standards for Networking Ancient Person-data: Digital approaches to problems in prosopographical space.” _Digital Classics Online_ 3.2 (2017). Available: https://journals.ub.uni-heidelberg.de/index.php/dco/article/viewFile/37975/35966
 
 ### Other resources
 
- * Bodard, G., Cayless, H., Depauw, M., Isaksen, I., Lawrence, K.F., Rahtz, S.P.Q. (2017). “Standards for Networking Ancient Person-data: Digital approaches to problems in prosopographical space.” _Digital Classics Online_ 3.2 (2017). Available: https://journals.ub.uni-heidelberg.de/index.php/dco/article/viewFile/37975/35966
  * Bradley, J. (2016), Factoids: A site that introduces Factoid Prosopography. King’s College London. Chapters: "What is factoid prosopography all about?" and "FPO: Factoid Prosopography Ontology." Available: https://factoid-dighum.kcl.ac.uk/
  * Depauw, Mark and Bart Van Beek, “People in Greek Documentary Papyri. First Results of a Research Project”, Journal of Juristic Papyrology 39, 2009, pp. 31-47. Available: http://www.trismegistos.org/ref/depauw_vanbeek.pdf 
  * Hin, Saskia, Dalia Amor Conde and Aadam Lenart, “New light on Roman census papyri through semi-automated record linkage”, Historical Methods: A Journal of Quantitative and Interdisciplinary History, 49:1, 2016, pp. 50-65. 
