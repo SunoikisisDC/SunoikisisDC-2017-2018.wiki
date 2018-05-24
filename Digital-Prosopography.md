@@ -28,7 +28,7 @@ In this session we will discuss the origins and development of prosopography as 
 
 ### Essay title
 
-tba
+ * With particular reference to at least two of the online prosopographical and onomastic databases mentioned in this session or in the readings, compare and discuss the data structure, usability, and transparency of each site. What does this tell us about the purpose, research goals, and intended audience of the databases.
 
 ### Exercise
 
