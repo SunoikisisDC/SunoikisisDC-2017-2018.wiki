@@ -19,11 +19,11 @@ The key advantages of this text-editing tool are threefold: 1) It enables humani
 
 ### Seminar readings
 
-* Barmpoutis, A. 2018. "Intergating Algebra, Geometry, Music, 3D Art, and Technology using Emoticoding." 2018 Integrated STEM Education Conference (ISEC), Princeton, NJ, pp. 30-33.
-https://doi.org/10.1109/ISECon.2018.8340500 
-
 * Barmpoutis A., Huynh K., Ariet P., Saunders N. (2018) Assessing the Effectiveness of Emoticon-Like Scripting in Computer Programming. In: Ahram T., Karwowski W. (eds) Advances in Human Factors, Software, and Systems Engineering. AHFE 2017. Advances in Intelligent Systems and Computing, vol 598. Springer, Cham.
 https://doi.org/10.1007/978-3-319-60011-6_7
+
+* Barmpoutis, A. 2018. "Intergating Algebra, Geometry, Music, 3D Art, and Technology using Emoticoding." 2018 Integrated STEM Education Conference (ISEC), Princeton, NJ, pp. 30-33.
+https://doi.org/10.1109/ISECon.2018.8340500 
 
 * Mateas, M. 2005. "Procedural Literacy: educating the new media practitioner." On the Horizon 13.2. pp.101-111.
 https://doi.org/10.1108/10748120510608133
