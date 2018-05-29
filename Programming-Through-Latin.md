@@ -10,7 +10,7 @@
 
 **Slides**: tba
 
-### Description
+### 
 
 tba
 
