@@ -8,7 +8,7 @@
 
 **YouTube link**: https://www.youtube.com/watch?v=Vgec-8ILUd8
 
-**Slides**: tba
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Summer%202018%20-%20Slides%20and%20Materials/Session_7_Coding_Through_Latin.pdf)
 
 ### 
 **Outline**
