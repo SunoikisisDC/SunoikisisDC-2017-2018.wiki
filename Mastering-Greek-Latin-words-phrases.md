@@ -8,7 +8,7 @@
 
 **YouTube link**: https://www.youtube.com/watch?v=2KiMAAouoMY
 
-**Slides**: tba
+**Slides**: [PDF](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Summer%202018%20-%20Slides%20and%20Materials/Session_8_Mastering_Sanskrit.pdf)
 
 ### Description
 
