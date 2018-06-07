@@ -39,4 +39,4 @@ We present a classical Sanskrit text, [Bhagavad Gita](http://www.wikidata.org/en
 
 ### Exercise
 
-tba
+Roll your own!
