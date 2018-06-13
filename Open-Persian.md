@@ -16,6 +16,21 @@ In the first part we report about a 3-session workshop conducted in Allameh Taba
 
 In the second part of the session, available translations from Ancient Greek to Persian will be outlined. Then following the introduction of Perses (an online Ancient Greek course for Persian speakers), complications of Teaching and learning Ancient Greek in Persian with their possible solutions will be discussed.
 
+### Outline:
+
+-	Discussing the workshop results held in October 2017
+
+-	Presenting available translations from Ancient Greek to Persian
+
+-	Introducing Perses, an online Ancient Greek course for Persian speakers
+
+-	Discussing complications of Teaching and learning Ancient Greek in Persian
+
+-	Employing alignment for teaching Ancient Greek to Persian speakers
+
+-	Introducing the direct translation of the first sentence in Herodotus into New Persian
+
+
 ### Seminar readings
 
 https://www.britannica.com/topic/Persian-language
