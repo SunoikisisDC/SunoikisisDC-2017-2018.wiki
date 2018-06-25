@@ -27,33 +27,33 @@ This session will give an introduction to a selection of useful digital tools in
 
 ### Other resources
 
-## Readings
+#### Readings
 
-* [Simon Schweitzer: *The text encoding software of the Thesaurus Linguae Aegyptiae*](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201500]
+* [Simon Schweitzer: *The text encoding software of the Thesaurus Linguae Aegyptiae*](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201500)
 * [Simone Gerhards, Simon Schweitzer: *Auf dem Weg zu einem TEI-Austauschformat für ägyptisch-koptische Texte*](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201602)
 * [So Miyagawa: *An intuitive unicode input method for ancient Egyptian hieroglyphic writing applying the input technology of the Japanese writing system*](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201695)
 * BOWMAN, A., *Egypt after the Pharaohs*, London 1986
 * DEPAUW, M., *A Companion to Demotic Studies*, Papyrologica Bruxellensia 28, Bruxelles 1997
 
-## Resources
-* Archaeological Data Service (English, UK/USA)
-* IANUS Data Service (German, Germany); IT-Empfehlungen
-* Course on Digital Egyptology (course material, in German)
-* Old Demotic dictionary: ERICHSEN, W., Demotisches Glossar, Kopenhagen 1954 PDF
-* New Demotic dictionary: JOHNSON, J.H. (ed.), Chicago Demotic Dictionary (CDD)
-* Demotic Grammar: JOHNSON, J.H., The Demotic Verbal System, SAOC 38, Chicago 1976; Second Printing with Corrections 2004
-* Demotic Textbook: JOHNSON, J.H., Thus wrote cOnchsheshonqy. An Introductory Grammar of Demotic, SAOC 45, Chicago 1991(2), 3rd revised edition, Chicago 2000
+#### Resources
+* (Archaeological Data Service (English, UK/USA))[http://archaeologydataservice.ac.uk/]
+* (IANUS Data Service (German, Germany)[https://www.ianus-fdz.de/]; (IT-Empfehlungen)[https://www.ianus-fdz.d/itempfehlungen)
+* [Course on Digital Egyptology (course material, in German)](http://datenportal.ianus-fdz.de//collections/view/2016-00005_DIP)
+* Old Demotic dictionary: [ERICHSEN, W., Demotisches Glossar, Kopenhagen 1954 PDF](https://oi.uchicago.edu/research/publications/demotic-dictionary-oriental-institute-university-chicago)
+* New Demotic dictionary: [JOHNSON, J.H. (ed.), Chicago Demotic Dictionary (CDD)](https://oi.uchicago.edu/research/publications/saoc/saoc-38-demotic-verbal-system)
+* Demotic Grammar: [JOHNSON, J.H., The Demotic Verbal System, SAOC 38, Chicago 1976; Second Printing with Corrections 2004](https://oi.uchicago.edu/research/publications/saoc/saoc-38-demotic-verbal-system)
+* Demotic Textbook: [JOHNSON, J.H., Thus wrote cOnchsheshonqy. An Introductory Grammar of Demotic, SAOC 45, Chicago 1991(2), 3rd revised edition, Chicago 2000](https://oi.uchicago.edu/research/publications/saoc/saoc-45-thus-wrote-onchsheshonqy-introductory-grammar-demotic)
 * International Conference of Demotic Studies: ICDS, in September in Leipzig
-* Greek Loanwords in Egyptian DDGLC Project
-* Font IFAO Grec Unicode
-* Unicode research group for Hieroglyphs; ongoing development
-* JSesh, open source Hieroglyphic editor
-* Course material (in German) (Kursbaustein 5)
+* Greek Loanwords in Egyptian [DDGLC Project](http://research.uni-leipzig.de/ddglc/index.html)
+* [Font IFAO Grec Unicode](www.ifao.egnet.net/publications/publier/outils-ed/polices/)
+* [Unicode research group for Hieroglyphs; ongoing development](http://hieroglyphseverywhere.blogspot.com/)
+* [JSesh, open source Hieroglyphic editor](https://jsesh.qenherkhopeshef.org/)
+* [Course material (in German) (Kursbaustein 5]((http://datenportal.ianus-fdz.de//collections/view/2016-00005_DIP#collection-start)
 * Trismegistos
-* Papyrological Navigator
-* Thesaurus Linguae Aegyptiae (Login required)
-* Papyrus Ebers
-* Demotische Wortliste
+* [Papyrological Navigator](http://papyri.info/)
+* [Thesaurus Linguae Aegyptiae](http://aaew.bbaw.de/tla/) (Login required)
+* [Papyrus Ebers](https://papyrusebers.de/)
+* [Demotische Wortliste](https://www.dwl.aegyptologie.lmu.de/suche.php)
 
 ### Essay title
 
