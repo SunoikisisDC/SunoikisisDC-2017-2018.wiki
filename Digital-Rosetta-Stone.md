@@ -49,7 +49,7 @@ This session will give an introduction to a selection of useful digital tools in
 * [Unicode research group for Hieroglyphs; ongoing development](http://hieroglyphseverywhere.blogspot.com/)
 * [JSesh, open source Hieroglyphic editor](https://jsesh.qenherkhopeshef.org/)
 * [Course material (in German) (Kursbaustein 5]((http://datenportal.ianus-fdz.de//collections/view/2016-00005_DIP#collection-start)
-* Trismegistos
+* [Trismegistos](https://www.trismegistos.org/)
 * [Papyrological Navigator](http://papyri.info/)
 * [Thesaurus Linguae Aegyptiae](http://aaew.bbaw.de/tla/) (Login required)
 * [Papyrus Ebers](https://papyrusebers.de/)
