@@ -12,7 +12,7 @@
 
 ### Description
 
-tba
+This class will present some of the most popular 3D approaches to ancient cultural heritage and discuss how they can enhance the study, preservation and promotion of historical artefacts. We will clarify the meaning of key technical terms such as “3D modelling” or “virtual reality” and explain how they relate to each other. Last, the class will focus on the idea of objectivity and will try to deconstruct the myth of “perfect reconstructions”. In the exercise, we will show how to use one of the most affordable and easy-to-learn 3D technologies—photogrammetry—creating 3D models of existing objects from two-dimensional photographs.
 
 ### Seminar readings
 
