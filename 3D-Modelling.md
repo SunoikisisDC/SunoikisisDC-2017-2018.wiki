@@ -29,7 +29,7 @@ This class will present some of the most popular 3D approaches to ancient cultur
 
 * Gabellone, F. (2009). Ancient contexts and Virtual Reality: From reconstructive study to the construction of knowledge models. Journal of Cultural Heritage, 10, e112-e117. Available http://itlab.ibam.cnr.it/new_itlab/wp-content/uploads/2015/12/Ancient-contest.pdf
 
-* Step by step guide for uploading to Sketchfab, adding styles and annotations
+* [Step by step guide for uploading to Sketchfab, adding styles and annotations](https://goo.gl/EiLwMN)
 
 
 ### Essay title
@@ -39,4 +39,4 @@ In your opinion, what makes a 3D visualisation of cultural heritage successful? 
 ### Exercise
 
 Choose an object that meets the requirements explained in the tutorial (i.e. it is not transparent or glossy, can be photograph from any angle and so on). Take a sufficient number of photos, according to the complexity of the object's shape (minimum 35, preferably more). 
-Go to the Agisoft Photoscan website and download the professional version from http://www.agisoft.com/downloads/installer. Then request a 30 days trial at http://www.agisoft.com/downloads/request-trial. You can also use the software in demo version, but won’t be able to save or export your 3D files. Follow the instructions  and produce a textured 3D model from your photographs. When you are happy with the result, you may want to upload your model on Sketchfab. Here you can find some tips on how to make the most of Sketchfab tools and options.
+Go to the Agisoft Photoscan website and download the professional version from http://www.agisoft.com/downloads/installer. Then request a 30 days trial at http://www.agisoft.com/downloads/request-trial. You can also use the software in demo version, but won’t be able to save or export your 3D files. Follow the [instructions](https://drive.google.com/file/d/1_EreoxahJnceHkcV8ALff8umIAS5QrIw/view)  and produce a textured 3D model from your photographs. When you are happy with the result, you may want to upload your model on Sketchfab. Here you can find some tips on how to make the most of Sketchfab tools and options.
