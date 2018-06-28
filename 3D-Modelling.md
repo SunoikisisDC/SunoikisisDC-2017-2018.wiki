@@ -4,7 +4,7 @@
 
 **Thursday June 28, 2018, 17h00-18h15 CEST**
 
-**Convenors**: Valeria Vitale (Institute of Classical Studies)
+**Convenor**: Valeria Vitale (Institute of Classical Studies)
 
 **YouTube link**: https://www.youtube.com/watch?v=1UmrVRzFvVE
 
