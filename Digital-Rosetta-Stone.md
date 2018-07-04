@@ -39,7 +39,7 @@ This session will give an introduction to a selection of useful digital tools in
 * [Archaeological Data Service (English, UK/USA](http://archaeologydataservice.ac.uk/)
 * [IANUS Data Service (German, Germany)](https://www.ianus-fdz.de/); [IT-Empfehlungen](https://www.ianus-fdz.de/it-empfehlungen/)
 * [Course on Digital Egyptology (course material, in German)](http://datenportal.ianus-fdz.de/pages/collectionView.jsp?dipId=1666072)
-* Old Demotic dictionary: [ERICHSEN, W., *Demotisches Glossar*, Kopenhagen 1954 PDF](https://katalog.ub.uni-leipzig.de/Record/0013713343#holdings)
+* Old Demotic dictionary: [ERICHSEN, W., *Demotisches Glossar*, Kopenhagen 1954 (PDF)](https://katalog.ub.uni-leipzig.de/Record/0013713343#holdings)
 * New Demotic dictionary: [JOHNSON, J.H. (ed.), *Chicago Demotic Dictionary* (CDD)](https://oi.uchicago.edu/research/publications/demotic-dictionary-oriental-institute-university-chicago)
 * Demotic Grammar: [JOHNSON, J.H., *The Demotic Verbal System*, SAOC 38, Chicago 1976; Second Printing with Corrections 2004](https://oi.uchicago.edu/research/publications/saoc/saoc-38-demotic-verbal-system)
 * Demotic Textbook: [JOHNSON, J.H., *Thus wrote cOnchsheshonqy. An Introductory Grammar of Demotic*, SAOC 45, Chicago 1991(2), 3rd revised edition, Chicago 2000](https://oi.uchicago.edu/research/publications/saoc/saoc-45-thus-wrote-onchsheshonqy-introductory-grammar-demotic)
