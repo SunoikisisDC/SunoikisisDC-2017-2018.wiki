@@ -37,7 +37,7 @@ This session will give an introduction to a selection of useful digital tools in
 
 #### Resources
 * [Archaeological Data Service (English, UK/USA](http://archaeologydataservice.ac.uk/)
-* [IANUS Data Service (German, Germany)](https://www.ianus-fdz.de/); [IT-Empfehlungen](https://www.ianus-fdz.d/itempfehlungen)
+* [IANUS Data Service (German, Germany)](https://www.ianus-fdz.de/); [IT-Empfehlungen](https://www.ianus-fdz.de/itempfehlungen)
 * [Course on Digital Egyptology (course material, in German)](http://datenportal.ianus-fdz.de//collections/view/2016-00005_DIP)
 * Old Demotic dictionary: [ERICHSEN, W., Demotisches Glossar, Kopenhagen 1954 PDF](https://oi.uchicago.edu/research/publications/demotic-dictionary-oriental-institute-university-chicago)
 * New Demotic dictionary: [JOHNSON, J.H. (ed.), Chicago Demotic Dictionary (CDD)](https://oi.uchicago.edu/research/publications/saoc/saoc-38-demotic-verbal-system)
