@@ -29,7 +29,7 @@ This session will give an introduction to a selection of useful digital tools in
 
 #### Readings
 
-* [Simon Schweitzer: *The text encoding software of the Thesaurus Linguae Aegyptiae*](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201500)
+* [Simon Schweitzer: *The text encoding software of the Thesaurus Linguae Aegyptiae*](http://ul.qucosa.de/landing-page/?tx_dlf%5Bid%5D=http%3A%2F%2Ful.qucosa.de%2Fapi%2Fqucosa%253A14671%2Fmets%2F&cHash=75186bd0b69520a6dc735a8a903f983c)
 * [Simone Gerhards, Simon Schweitzer: *Auf dem Weg zu einem TEI-Austauschformat für ägyptisch-koptische Texte*](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201602)
 * [So Miyagawa: *An intuitive unicode input method for ancient Egyptian hieroglyphic writing applying the input technology of the Japanese writing system*](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201695)
 * BOWMAN, A., *Egypt after the Pharaohs*, London 1986
