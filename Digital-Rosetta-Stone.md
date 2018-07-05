@@ -8,7 +8,7 @@
 
 **YouTube link**: https://www.youtube.com/watch?v=s2zHi1OiN-A
 
-**Slides**: tba
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Summer%202018%20-%20Slides%20and%20Materials/Session_12_Digital_Rosetta_Stone.pdf)
 
 ### Description
 
