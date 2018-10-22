@@ -22,10 +22,6 @@ In this session we introduce some of the technical background to 3D printing for
 * G. Beale, & P. Reilly (2014), "Additive Archaeology: The Spirit of Virtual Archaeology Reprinted." Proceedings 1st CAA GR Conference, Rethymno, Crete, Greece 2014. Available: https://eprints.soton.ac.uk/374358/1/Reilly-libre.pdf
 * David P. Smith (2016). "Active learning in the lecture theatre using 3D printed objects." _F1000Research_ 2016, 5:61. Available: https://dx.doi.org/10.12688%2Ff1000research.7632.2
 
-### Essay title
-
-...
-
 ### Exercise
 
 Using one of the objects you produced using photogrammetry or CAD in the last few weeks, prepare a file for 3D printing this object at a suitable scale. Pay attention to the surface of the object, the level plane, any supports needed, and so forth. Ask your local tutor for advice on software appropriate for local 3D printing facilities. (The CraftWare tool used in the demonstration will work for the CraftBot 3D printer at the Institute of Classical Studies. Other printers may have their own preferred tools and formats.)
