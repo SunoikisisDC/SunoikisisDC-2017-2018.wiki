@@ -1,6 +1,6 @@
 ## Welcome to the SunoikisisDC-2017-2018 wiki!
 
-* [SunoikisisDC Google+ Community](https://plus.google.com/communities/111554347732292682282)
+* [SunoikisisDC Google+ Community](https://plus.google.com/communities/111554347732292682282) (no longer available after April 2, 2019)
 * [SunoikisisDC Google Group](https://groups.google.com/forum/#!forum/sunoikisisdc)
 * [SunoikisisDC YouTube Channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw)
 
