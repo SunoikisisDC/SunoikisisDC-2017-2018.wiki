@@ -2,7 +2,7 @@
 
 **Session 1: Overview: Cultural Heritage and Digital Humanities**
 
-**Convenors**: Monica Berti, Gabriel Bodard, Simona Stoyanova, Rada Varga
+**Convenors**: Monica Berti, Gabriel Bodard, Simona Stoyanova, Rada Varga, Valeria Vitale
 
 **YouTube link**: https://youtu.be/zhopWh6M0mo
 
