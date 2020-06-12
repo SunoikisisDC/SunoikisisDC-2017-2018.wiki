@@ -8,7 +8,7 @@
 
 **YouTube link**: https://youtu.be/EzVYg7q_HM8
 
-[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Spring%202018%20-%20Slides%20and%20Materials/Session_5_Markup_II.pdf)
+**Slides**: [PDF](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/blob/master/Spring%202018%20-%20Slides%20and%20Materials/Session_5_Markup_II.pdf)
 
 ### Description
 
@@ -31,10 +31,6 @@ In this session we will illustrate the alignment between Leiden Conventions for 
 * Silvia Orlandi, Raffaella Santucci, Vittore Casarosa, Pietro Maria Liuzzo (eds.), ''Information Technologies for Epigraphy and Cultural Heritage.'' Proceedings of the first EAGLE International Conference, Rome, 2014. On line at: http://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf
 * Charlotte Roueché, 'Digitizing Inscribed Texts', in ''Text Editing, Print and the Digital World'' (Ashgate, 2008) pp. 159–168.
 * Daniel A. Werning (2016), 'Towards guidelines for TEI encoding of text artefacts in Egyptology'. In Monica Berti (ed.), _Epigraphy Edit-a-thon. Editing chronological and geographic data in ancient inscriptions._ Leipzig, April 20-22, 2016.
-
-### Essay title
-
-tba
 
 ### Exercise
 
